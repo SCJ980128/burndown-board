@@ -16,7 +16,7 @@
   },
   "schema_version": 1,
   "as_of": "2026-11-29",
-  "snapshot": "4a6caeb2a45a7341dab7a64c52866aef89f23ac9",
+  "snapshot": "466af8289abc02c0de9fa50d1210f0a372ed3589",
   "issues": [
     {
       "severity": "warning",
@@ -316,15 +316,6 @@
       "message": "新增 3h；补录 11/28 周末实际投入，核对 R31 打印资料并记录样件实测证据缺口。；理想线基线保持不变。"
     },
     {
-      "severity": "info",
-      "code": "SCOPE_ADDED",
-      "day": 5,
-      "member": "weihua",
-      "task": "S02-D05-R34-WEIHUA",
-      "path": "",
-      "message": "新增 3h；补录 11/29 周末实际投入，确认三处胶面，归档 R34 单盘 3MF。；理想线基线保持不变。"
-    },
-    {
       "severity": "warning",
       "code": "FORMAT_MARKDOWN_TABLE",
       "day": 5,
@@ -359,6 +350,51 @@
       "task": "",
       "path": "",
       "message": "2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "SCOPE_ADDED",
+      "day": 6,
+      "member": "weihua",
+      "task": "S02-D06-R34-WEIHUA",
+      "path": "",
+      "message": "新增 3h；补录 11/29 周末实际投入，确认三处胶面，归档 R34 单盘 3MF。；理想线基线保持不变。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 6,
+      "member": "weihua",
+      "task": "",
+      "path": "daily-scrum/S02/Day06-weihua.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "fangzhi",
+      "task": "",
+      "path": "",
+      "message": "2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "zhengge",
+      "task": "",
+      "path": "",
+      "message": "2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "yifan",
+      "task": "",
+      "path": "",
+      "message": "2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。"
     }
   ],
   "series": [
@@ -454,8 +490,12 @@
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "no_submission",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "fangzhi",
+        "zhengge",
+        "yifan"
+      ]
     },
     {
       "day": 8,
@@ -745,11 +785,26 @@
       "member": "weihua",
       "path": "daily-scrum/S02/Day05-weihua.md",
       "valid": true,
-      "sha256": "ac2ca04ba6c656da096135b4f4609455046f30c5c379ae75796faf94759f6174",
+      "sha256": "9b15dcbb0f23f57e512a3ce4ea86903b7ed842520df76887ff306fa020c27bdb",
+      "expected_task_count": 15,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-29",
+      "member": "weihua",
+      "path": "daily-scrum/S02/Day06-weihua.md",
+      "valid": true,
+      "sha256": "96fc7cdc3cf84452ba62404b4fea36cb9c9a0a11b01e765318d3eaa67800ec90",
       "expected_task_count": 16,
       "present": true,
       "parsed": true,
-      "submitted_task_count": 2,
+      "submitted_task_count": 1,
       "format_repairs": [
         "FORMAT_MARKDOWN_TABLE"
       ]
@@ -1093,11 +1148,11 @@
       "scope_reason": "补录 11/28 周末实际投入，核对 R31 打印资料并记录样件实测证据缺口。"
     },
     {
-      "id": "S02-D05-R34-WEIHUA",
+      "id": "S02-D06-R34-WEIHUA",
       "owner": "weihua",
       "name": "R34 外壳复核与 Bambu Studio 工程交付",
       "initial_hours": 3,
-      "added_day": 5,
+      "added_day": 6,
       "scope_reason": "补录 11/29 周末实际投入，确认三处胶面，归档 R34 单盘 3MF。"
     }
   ],
@@ -1427,10 +1482,10 @@
           "path": "daily-scrum/S02/Day05-weihua.md",
           "date": "2026-11-28",
           "present": true,
-          "sha256": "ac2ca04ba6c656da096135b4f4609455046f30c5c379ae75796faf94759f6174",
+          "sha256": "9b15dcbb0f23f57e512a3ce4ea86903b7ed842520df76887ff306fa020c27bdb",
           "valid": false,
           "expected_task_count": 0,
-          "submitted_task_count": 2,
+          "submitted_task_count": 1,
           "remaining_task_count": 0,
           "spent_task_count": 0,
           "excluded_tasks": [],
@@ -1450,9 +1505,26 @@
     {
       "day": 7,
       "date": "2026-11-29",
-      "entries": {},
+      "entries": {
+        "weihua": {
+          "day": 6,
+          "member": "weihua",
+          "path": "daily-scrum/S02/Day06-weihua.md",
+          "date": "2026-11-29",
+          "present": true,
+          "sha256": "96fc7cdc3cf84452ba62404b4fea36cb9c9a0a11b01e765318d3eaa67800ec90",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
       "active_days": {
-        "weihua": 5,
+        "weihua": 6,
         "fangzhi": 0,
         "zhengge": 5,
         "yifan": 5
@@ -1465,7 +1537,7 @@
       "date": "2026-11-30",
       "entries": {},
       "active_days": {
-        "weihua": 5,
+        "weihua": 6,
         "fangzhi": 0,
         "zhengge": 5,
         "yifan": 5
@@ -1478,7 +1550,7 @@
       "date": "2026-12-01",
       "entries": {},
       "active_days": {
-        "weihua": 5,
+        "weihua": 6,
         "fangzhi": 0,
         "zhengge": 5,
         "yifan": 5
@@ -1491,7 +1563,7 @@
       "date": "2026-12-02",
       "entries": {},
       "active_days": {
-        "weihua": 5,
+        "weihua": 6,
         "fangzhi": 0,
         "zhengge": 5,
         "yifan": 5
@@ -1504,7 +1576,7 @@
       "date": "2026-12-03",
       "entries": {},
       "active_days": {
-        "weihua": 5,
+        "weihua": 6,
         "fangzhi": 0,
         "zhengge": 5,
         "yifan": 5
@@ -1517,7 +1589,7 @@
       "date": "2026-12-04",
       "entries": {},
       "active_days": {
-        "weihua": 5,
+        "weihua": 6,
         "fangzhi": 0,
         "zhengge": 5,
         "yifan": 5
@@ -1530,7 +1602,7 @@
       "date": "2026-12-05",
       "entries": {},
       "active_days": {
-        "weihua": 5,
+        "weihua": 6,
         "fangzhi": 0,
         "zhengge": 5,
         "yifan": 5
@@ -1543,7 +1615,7 @@
       "date": "2026-12-06",
       "entries": {},
       "active_days": {
-        "weihua": 5,
+        "weihua": 6,
         "fangzhi": 0,
         "zhengge": 5,
         "yifan": 5
@@ -1557,7 +1629,7 @@
     "complete_days": 0,
     "complete_dates": [],
     "member_days": {
-      "weihua": 5,
+      "weihua": 6,
       "fangzhi": 0,
       "zhengge": 5,
       "yifan": 5
@@ -1566,7 +1638,7 @@
     "deadline_reached": false,
     "status": "in_progress"
   },
-  "plan_sha256": "6701dc9d572cf8a57da1e20700b80520ab96fd525d668f4c9d3a28d8bce8b29f",
+  "plan_sha256": "52abf2112252d274bb514152ce27b9fd38544eda805ff84296f4fa3241efc234",
   "display_series": [
     {
       "day": 0,
@@ -3340,8 +3412,8 @@
       "date": "2026-11-28",
       "ideal_remaining": 96.0,
       "remaining_hours": 81.0,
-      "reported_spent_hours": 45.0,
-      "reported_daily_spent": 6.0,
+      "reported_spent_hours": 42.0,
+      "reported_daily_spent": 3.0,
       "status": "unverified",
       "remaining_quality": "estimated",
       "spent_quality": "partial",
@@ -3383,8 +3455,8 @@
         "S02-D10-YIFAN",
         "S02-D10-ZHENGGE"
       ],
-      "observed_remaining_tasks": 12,
-      "eligible_tasks": 48,
+      "observed_remaining_tasks": 11,
+      "eligible_tasks": 47,
       "remaining_sources": [
         {
           "id": "S02-D01-CLASS-WEIHUA",
@@ -3549,13 +3621,6 @@
         },
         {
           "id": "S02-D05-PRINT-WEIHUA",
-          "hours": 0.0,
-          "observed_day": 5,
-          "path": "daily-scrum/S02/Day05-weihua.md",
-          "carried": false
-        },
-        {
-          "id": "S02-D05-R34-WEIHUA",
           "hours": 0.0,
           "observed_day": 5,
           "path": "daily-scrum/S02/Day05-weihua.md",
@@ -3735,61 +3800,50 @@
       "ideal_remaining": 96.0,
       "remaining_hours": 81.0,
       "reported_spent_hours": 45.0,
-      "reported_daily_spent": null,
-      "status": "carried",
-      "remaining_quality": "carried",
+      "reported_daily_spent": 3.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
       "spent_quality": "partial",
       "carried_tasks": [
         "S02-D01-CLASS-WEIHUA",
         "S02-D01-CLASS-YIFAN",
         "S02-D01-FANGZHI",
-        "S02-D01-WEIHUA",
         "S02-D01-YIFAN",
         "S02-D01-ZHENGGE",
         "S02-D02-CAD-WEIHUA",
         "S02-D02-FANGZHI",
         "S02-D02-PLAY-YIFAN",
-        "S02-D02-WEIHUA",
         "S02-D02-YIFAN",
         "S02-D02-ZHENGGE",
         "S02-D03-CAD-WEIHUA",
         "S02-D03-FANGZHI",
-        "S02-D03-WEIHUA",
         "S02-D03-YIFAN",
         "S02-D03-ZHENGGE",
         "S02-D04-CAD-WEIHUA",
         "S02-D04-FANGZHI",
-        "S02-D04-WEIHUA",
         "S02-D04-YIFAN",
         "S02-D04-ZHENGGE",
         "S02-D05-FANGZHI",
         "S02-D05-PRINT-WEIHUA",
-        "S02-D05-R34-WEIHUA",
-        "S02-D05-WEIHUA",
         "S02-D05-YIFAN",
         "S02-D05-ZHENGGE",
         "S02-D06-FANGZHI",
-        "S02-D06-WEIHUA",
         "S02-D06-YIFAN",
         "S02-D06-ZHENGGE",
         "S02-D07-FANGZHI",
-        "S02-D07-WEIHUA",
         "S02-D07-YIFAN",
         "S02-D07-ZHENGGE",
         "S02-D08-FANGZHI",
-        "S02-D08-WEIHUA",
         "S02-D08-YIFAN",
         "S02-D08-ZHENGGE",
         "S02-D09-FANGZHI",
-        "S02-D09-WEIHUA",
         "S02-D09-YIFAN",
         "S02-D09-ZHENGGE",
         "S02-D10-FANGZHI",
-        "S02-D10-WEIHUA",
         "S02-D10-YIFAN",
         "S02-D10-ZHENGGE"
       ],
-      "observed_remaining_tasks": 0,
+      "observed_remaining_tasks": 11,
       "eligible_tasks": 48,
       "remaining_sources": [
         {
@@ -3818,7 +3872,7 @@
           "hours": 3,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D01-YIFAN",
@@ -3860,7 +3914,7 @@
           "hours": 3,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D02-YIFAN",
@@ -3895,7 +3949,7 @@
           "hours": 3,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D03-YIFAN",
@@ -3930,7 +3984,7 @@
           "hours": 2,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D04-YIFAN",
@@ -3961,18 +4015,11 @@
           "carried": true
         },
         {
-          "id": "S02-D05-R34-WEIHUA",
-          "hours": 0.0,
-          "observed_day": 5,
-          "path": "daily-scrum/S02/Day05-weihua.md",
-          "carried": true
-        },
-        {
           "id": "S02-D05-WEIHUA",
           "hours": 2,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D05-YIFAN",
@@ -3996,11 +4043,18 @@
           "carried": true
         },
         {
+          "id": "S02-D06-R34-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-weihua.md",
+          "carried": false
+        },
+        {
           "id": "S02-D06-WEIHUA",
           "hours": 2,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D06-YIFAN",
@@ -4028,7 +4082,7 @@
           "hours": 3,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D07-YIFAN",
@@ -4056,7 +4110,7 @@
           "hours": 2,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D08-YIFAN",
@@ -4084,7 +4138,7 @@
           "hours": 2,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D09-YIFAN",
@@ -4112,7 +4166,7 @@
           "hours": 2,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-D10-YIFAN",
@@ -4129,7 +4183,11 @@
           "carried": true
         }
       ],
-      "excluded_members": []
+      "excluded_members": [
+        "fangzhi",
+        "zhengge",
+        "yifan"
+      ]
     },
     {
       "day": 8,
@@ -4475,10 +4533,26 @@
       "member": "weihua",
       "path": "daily-scrum/S02/Day05-weihua.md",
       "present": true,
-      "sha256": "ac2ca04ba6c656da096135b4f4609455046f30c5c379ae75796faf94759f6174",
+      "sha256": "9b15dcbb0f23f57e512a3ce4ea86903b7ed842520df76887ff306fa020c27bdb",
+      "valid": true,
+      "expected_task_count": 15,
+      "submitted_task_count": 1,
+      "remaining_task_count": 15,
+      "spent_task_count": 15,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-29",
+      "member": "weihua",
+      "path": "daily-scrum/S02/Day06-weihua.md",
+      "present": true,
+      "sha256": "96fc7cdc3cf84452ba62404b4fea36cb9c9a0a11b01e765318d3eaa67800ec90",
       "valid": true,
       "expected_task_count": 16,
-      "submitted_task_count": 2,
+      "submitted_task_count": 1,
       "remaining_task_count": 16,
       "spent_task_count": 16,
       "excluded_tasks": [],
@@ -4824,16 +4898,16 @@
       "scope_reason": "补录 11/28 周末实际投入，核对 R31 打印资料并记录样件实测证据缺口。"
     },
     {
-      "id": "S02-D05-R34-WEIHUA",
+      "id": "S02-D06-R34-WEIHUA",
       "owner": "weihua",
       "name": "R34 外壳复核与 Bambu Studio 工程交付",
       "initial_hours": 3,
-      "added_day": 5,
+      "added_day": 6,
       "scope_reason": "补录 11/29 周末实际投入，确认三处胶面，归档 R34 单盘 3MF。"
     }
   ],
   "display_plan_verified": true,
   "display_notes": [],
-  "fetched_at_utc": "2026-11-29T11:43:42.914895+00:00",
-  "generated_at_utc": "2026-11-29T11:43:45.599103+00:00"
+  "fetched_at_utc": "2026-11-29T12:21:38.935060+00:00",
+  "generated_at_utc": "2026-11-29T12:21:42.215705+00:00"
 }

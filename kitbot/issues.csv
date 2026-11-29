@@ -32,8 +32,12 @@ info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-27 尚未见该成员日报，保留�
 warning,FORMAT_MARKDOWN_TABLE,5,zhengge,,daily-scrum/S02/Day05-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
 warning,FORMAT_MARKDOWN_TABLE,5,yifan,,daily-scrum/S02/Day05-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
 info,SCOPE_ADDED,5,weihua,S02-D05-PRINT-WEIHUA,,新增 3h；补录 11/28 周末实际投入，核对 R31 打印资料并记录样件实测证据缺口。；理想线基线保持不变。
-info,SCOPE_ADDED,5,weihua,S02-D05-R34-WEIHUA,,新增 3h；补录 11/29 周末实际投入，确认三处胶面，归档 R34 单盘 3MF。；理想线基线保持不变。
 warning,FORMAT_MARKDOWN_TABLE,5,weihua,,daily-scrum/S02/Day05-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
 info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
 info,PARTIAL_SUBMISSION,,zhengge,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
 info,PARTIAL_SUBMISSION,,yifan,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,SCOPE_ADDED,6,weihua,S02-D06-R34-WEIHUA,,新增 3h；补录 11/29 周末实际投入，确认三处胶面，归档 R34 单盘 3MF。；理想线基线保持不变。
+warning,FORMAT_MARKDOWN_TABLE,6,weihua,,daily-scrum/S02/Day06-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,zhengge,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,yifan,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
