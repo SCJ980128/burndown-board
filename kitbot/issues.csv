@@ -3,8 +3,37 @@ warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基�
 warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
 warning,FORMAT_PLAN_OWNER_NAME,,,,sprint-plan.md,计划中的负责人姓名/别名已自动映射为标准成员代号。
 info,SCOPE_ADDED,1,weihua,S02-D01-CLASS-WEIHUA,,新增 3h；Day01 补录本人实际课程投入，使用邝伟华的 3h 预留工时。；理想线基线保持不变。
+info,SCOPE_ADDED,1,yifan,S02-D01-CLASS-YIFAN,,新增 3h；Day01 补录本人实际课程投入。；理想线基线保持不变。
 warning,FORMAT_MARKDOWN_TABLE,1,weihua,,daily-scrum/S02/Day01-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
 info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-23 尚未见该成员日报，保留最近状态；不算每日缺交。
 warning,UNKNOWN_TASK_IGNORED,1,zhengge,S02-D01-CLASS-ZHENGGE,daily-scrum/S02/Day01-zhengge.md,任务 S02-D01-CLASS-ZHENGGE 不在计划基线中，已忽略该条目，保留其余有效数据。
 warning,FORMAT_MARKDOWN_TABLE,1,zhengge,,daily-scrum/S02/Day01-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
-info,PARTIAL_SUBMISSION,,yifan,,,2026-11-23 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,1,yifan,,daily-scrum/S02/Day01-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,SCOPE_ADDED,2,yifan,S02-D02-PLAY-YIFAN,,新增 4h；11-18～11-20 在电脑上做完、还没上真车的陪玩改动（当场换节奏、按这只猫学、手机直播卡、听到猫哈气就停等），Beta 真机演示和试玩摊位要用；按 20 项真车合格线测，没过的修完复测。；理想线基线保持不变。
+info,SCOPE_ADDED,2,weihua,S02-D02-CAD-WEIHUA,,新增 3h；补录 11/24 本人确认的实际建模投入，原测距任务继续待办。；理想线基线保持不变。
+warning,FORMAT_MARKDOWN_TABLE,2,weihua,,daily-scrum/S02/Day02-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,2,zhengge,,daily-scrum/S02/Day02-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,2,yifan,,daily-scrum/S02/Day02-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_EVIDENCE_PATH,2,yifan,S02-D01-YIFAN,daily-scrum/S02/Day02-yifan.md,证据路径 docs/evidence/S02/D02/beta-baseline-yifan.md 第 3 节 已按仓库路径 docs/evidence/S02/D02/beta-baseline-yifan.md 核验。
+info,SCOPE_ADDED,3,weihua,S02-D03-CAD-WEIHUA,,新增 3h；补录 11/25 本人确认的实际建模投入，原锁停与停距任务继续待办。；理想线基线保持不变。
+warning,FORMAT_MARKDOWN_TABLE,3,weihua,,daily-scrum/S02/Day03-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,3,zhengge,,daily-scrum/S02/Day03-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,3,yifan,,daily-scrum/S02/Day03-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_EVIDENCE_PATH,3,yifan,S02-D02-YIFAN,daily-scrum/S02/Day03-yifan.md,证据路径 docs/evidence/S02/D02/fresh-e2e/e2e-record.md 第 1、2、9 步 已按仓库路径 docs/evidence/S02/D02/fresh-e2e/e2e-record.md 核验。
+info,SCOPE_ADDED,4,weihua,S02-D04-CAD-WEIHUA,,新增 3h；记录 11/26 本人确认的实际建模投入及 R31 数字样机提交，原相机与传感器复查继续待办。；理想线基线保持不变。
+warning,FORMAT_MARKDOWN_TABLE,4,weihua,,daily-scrum/S02/Day04-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,4,zhengge,,daily-scrum/S02/Day04-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,4,yifan,,daily-scrum/S02/Day04-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,weihua,,,2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,5,zhengge,,daily-scrum/S02/Day05-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,5,yifan,,daily-scrum/S02/Day05-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,SCOPE_ADDED,5,weihua,S02-D05-PRINT-WEIHUA,,新增 3h；补录 11/28 周末实际投入，核对 R31 打印资料并记录样件实测证据缺口。；理想线基线保持不变。
+info,SCOPE_ADDED,5,weihua,S02-D05-R34-WEIHUA,,新增 3h；补录 11/29 周末实际投入，确认三处胶面，归档 R34 单盘 3MF。；理想线基线保持不变。
+warning,FORMAT_MARKDOWN_TABLE,5,weihua,,daily-scrum/S02/Day05-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,zhengge,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,yifan,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。

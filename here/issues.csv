@@ -11,3 +11,17 @@ error,INVALID_REPORT,1,C,,Beta Test/daily-scrum/Day01-C.md,UX-01: 完成任务�
 info,PARTIAL_SUBMISSION,,A,,,2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。
 warning,FORMAT_MARKDOWN_TABLE,2,B,,Beta Test/daily-scrum/Day02-B.md,已从 Markdown 极简工时表格直接读取日报数据。
 info,PARTIAL_SUBMISSION,,C,,,2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,2,A,,Beta Test/daily-scrum/Day02-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+error,INVALID_REPORT,2,A,,Beta Test/daily-scrum/Day02-A.md,HW-02: 完成任务必须有证据及验证方式
+warning,FORMAT_MARKDOWN_TABLE,3,B,,Beta Test/daily-scrum/Day03-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,C,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,A,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,4,B,,Beta Test/daily-scrum/Day04-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+error,INVALID_REPORT,4,B,,Beta Test/daily-scrum/Day04-B.md,SW-04: 证据文件不存在、为空或不是普通文件：data/recordings/<session>/*.wav
+info,PARTIAL_SUBMISSION,,C,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,3,A,,Beta Test/daily-scrum/Day03-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,B,,,2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,C,,,2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,4,A,,Beta Test/daily-scrum/Day04-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,B,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,C,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。

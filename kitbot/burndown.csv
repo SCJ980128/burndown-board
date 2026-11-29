@@ -1,12 +1,12 @@
 ﻿day,date,ideal_remaining,actual_remaining,actual_spent,daily_spent,status,missing_members
 0,,96,96,0.0,0.0,baseline,
-1,2026-11-23,96.0,,,,incomplete,"fangzhi, yifan"
-2,2026-11-24,96.0,,,,no_submission,
-3,2026-11-25,,,,,future,
-4,2026-11-26,,,,,future,
-5,2026-11-27,,,,,future,
-6,2026-11-28,,,,,future,
-7,2026-11-29,,,,,future,
+1,2026-11-23,96.0,,,,incomplete,fangzhi
+2,2026-11-24,96.0,,,,incomplete,fangzhi
+3,2026-11-25,96.0,,,,incomplete,fangzhi
+4,2026-11-26,96.0,,,,incomplete,fangzhi
+5,2026-11-27,96.0,,,,incomplete,"weihua, fangzhi"
+6,2026-11-28,96.0,,,,incomplete,"fangzhi, zhengge, yifan"
+7,2026-11-29,96.0,,,,no_submission,
 8,2026-11-30,,,,,future,
 9,2026-12-01,,,,,future,
 10,2026-12-02,,,,,future,

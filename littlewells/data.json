@@ -13,8 +13,8 @@
     "B": "王语涵"
   },
   "schema_version": 1,
-  "as_of": "2026-11-24",
-  "snapshot": "941cfcc0047e7ae4355cf031a91c83626d88e1a8",
+  "as_of": "2026-11-29",
+  "snapshot": "9615c3a2384f97d4f723d25ec4285f46e10b372e",
   "issues": [
     {
       "severity": "warning",
@@ -60,6 +60,114 @@
       "task": "",
       "path": "Sprint/daily-scrum/Day01-B.md",
       "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 2,
+      "member": "A",
+      "task": "",
+      "path": "Sprint/daily-scrum/Day02-A.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 2,
+      "member": "B",
+      "task": "",
+      "path": "Sprint/daily-scrum/Day02-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 3,
+      "member": "A",
+      "task": "",
+      "path": "Sprint/daily-scrum/Day03-A.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 3,
+      "member": "A",
+      "task": "T01",
+      "path": "Sprint/daily-scrum/Day03-A.md",
+      "message": "证据路径 evidence/T01.md 已按仓库路径 Sprint/evidence/T01.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 3,
+      "member": "B",
+      "task": "",
+      "path": "Sprint/daily-scrum/Day03-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 3,
+      "member": "B",
+      "task": "T06",
+      "path": "Sprint/daily-scrum/Day03-B.md",
+      "message": "证据路径 evidence/T06.md 已按仓库路径 Sprint/evidence/T06.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 4,
+      "member": "A",
+      "task": "",
+      "path": "Sprint/daily-scrum/Day04-A.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 4,
+      "member": "A",
+      "task": "T02",
+      "path": "Sprint/daily-scrum/Day04-A.md",
+      "message": "证据路径 evidence/T02.log 已按仓库路径 Sprint/evidence/T02.log 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 4,
+      "member": "B",
+      "task": "",
+      "path": "Sprint/daily-scrum/Day04-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 4,
+      "member": "B",
+      "task": "T07",
+      "path": "Sprint/daily-scrum/Day04-B.md",
+      "message": "证据路径 evidence/T07.md 已按仓库路径 Sprint/evidence/T07.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 5,
+      "member": "A",
+      "task": "",
+      "path": "Sprint/daily-scrum/Day05-A.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 5,
+      "member": "B",
+      "task": "",
+      "path": "Sprint/daily-scrum/Day05-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
     }
   ],
   "series": [
@@ -86,61 +194,61 @@
     {
       "day": 2,
       "date": "2026-11-24",
-      "ideal_remaining": 36.0,
-      "actual_remaining": 36.0,
-      "actual_spent": 4.0,
-      "daily_spent": null,
-      "status": "no_submission",
+      "ideal_remaining": 32.0,
+      "actual_remaining": 32.0,
+      "actual_spent": 8.0,
+      "daily_spent": 4.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 3,
       "date": "2026-11-25",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
-      "daily_spent": null,
-      "status": "future",
+      "ideal_remaining": 28.0,
+      "actual_remaining": 28.0,
+      "actual_spent": 12.0,
+      "daily_spent": 4.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 4,
       "date": "2026-11-26",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
-      "daily_spent": null,
-      "status": "future",
+      "ideal_remaining": 24.0,
+      "actual_remaining": 24.0,
+      "actual_spent": 16.0,
+      "daily_spent": 4.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 5,
       "date": "2026-11-27",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
-      "daily_spent": null,
-      "status": "future",
+      "ideal_remaining": 20.0,
+      "actual_remaining": 20.0,
+      "actual_spent": 20.0,
+      "daily_spent": 4.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 6,
       "date": "2026-11-28",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
+      "ideal_remaining": 20.0,
+      "actual_remaining": 20.0,
+      "actual_spent": 20.0,
       "daily_spent": null,
-      "status": "future",
+      "status": "no_submission",
       "missing_members": []
     },
     {
       "day": 7,
       "date": "2026-11-29",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
+      "ideal_remaining": 20.0,
+      "actual_remaining": 20.0,
+      "actual_spent": 20.0,
       "daily_spent": null,
-      "status": "future",
+      "status": "no_submission",
       "missing_members": []
     },
     {
@@ -241,6 +349,126 @@
       "present": true,
       "parsed": true,
       "submitted_task_count": 2,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-11-24",
+      "member": "A",
+      "path": "Sprint/daily-scrum/Day02-A.md",
+      "valid": true,
+      "sha256": "cc618faf65bed15e7e0986d25a7c288de5cee5ffe82958b5f851631e70094a50",
+      "expected_task_count": 5,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 2,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-11-24",
+      "member": "B",
+      "path": "Sprint/daily-scrum/Day02-B.md",
+      "valid": true,
+      "sha256": "54157dbf706a7e543c1a2a2d6260de7aa13f056e34d4758646a413a6783a1cbc",
+      "expected_task_count": 5,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 2,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-11-25",
+      "member": "A",
+      "path": "Sprint/daily-scrum/Day03-A.md",
+      "valid": true,
+      "sha256": "405e2b813ac07969ba3dbf22a80143b1e54bcc1fcadff89875795a233ba884d3",
+      "expected_task_count": 5,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 2,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-11-25",
+      "member": "B",
+      "path": "Sprint/daily-scrum/Day03-B.md",
+      "valid": true,
+      "sha256": "44bf1085c1012b30f69039e3969af80da258b12d781aa0af89bfab62c2dd0081",
+      "expected_task_count": 5,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 2,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-11-26",
+      "member": "A",
+      "path": "Sprint/daily-scrum/Day04-A.md",
+      "valid": true,
+      "sha256": "7ba9df6fb82734c5d2afd3e2c17d02595ceb1fc52fd2c165a249f5141c5e1a5d",
+      "expected_task_count": 5,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-11-26",
+      "member": "B",
+      "path": "Sprint/daily-scrum/Day04-B.md",
+      "valid": true,
+      "sha256": "2124bfcec20a8817ddec732ce3d298332fb5ff095cd3a13061d8ba961aa2a977",
+      "expected_task_count": 5,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-11-27",
+      "member": "A",
+      "path": "Sprint/daily-scrum/Day05-A.md",
+      "valid": true,
+      "sha256": "70b1f351df36ca31d4402d9cd73712d9a623efc2cd6d23b5bb8a0d05513418cb",
+      "expected_task_count": 5,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-11-27",
+      "member": "B",
+      "path": "Sprint/daily-scrum/Day05-B.md",
+      "valid": true,
+      "sha256": "c879fecda5d3057a0ec556f7f17a9e3ed68d65e1de1f02fa9f3742655e01466f",
+      "expected_task_count": 5,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
       "format_repairs": [
         "FORMAT_MARKDOWN_TABLE"
       ]
@@ -387,45 +615,177 @@
     {
       "day": 2,
       "date": "2026-11-24",
-      "entries": {},
-      "active_days": {
-        "A": 1,
-        "B": 1
+      "entries": {
+        "A": {
+          "day": 2,
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day02-A.md",
+          "date": "2026-11-24",
+          "present": true,
+          "sha256": "cc618faf65bed15e7e0986d25a7c288de5cee5ffe82958b5f851631e70094a50",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 2,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 2,
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day02-B.md",
+          "date": "2026-11-24",
+          "present": true,
+          "sha256": "54157dbf706a7e543c1a2a2d6260de7aa13f056e34d4758646a413a6783a1cbc",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 2,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 2,
+        "B": 2
+      },
+      "reference_day": 2,
       "rejected_members": []
     },
     {
       "day": 3,
       "date": "2026-11-25",
-      "entries": {},
-      "active_days": {
-        "A": 1,
-        "B": 1
+      "entries": {
+        "A": {
+          "day": 3,
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day03-A.md",
+          "date": "2026-11-25",
+          "present": true,
+          "sha256": "405e2b813ac07969ba3dbf22a80143b1e54bcc1fcadff89875795a233ba884d3",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 2,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 3,
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day03-B.md",
+          "date": "2026-11-25",
+          "present": true,
+          "sha256": "44bf1085c1012b30f69039e3969af80da258b12d781aa0af89bfab62c2dd0081",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 2,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 3,
+        "B": 3
+      },
+      "reference_day": 3,
       "rejected_members": []
     },
     {
       "day": 4,
       "date": "2026-11-26",
-      "entries": {},
-      "active_days": {
-        "A": 1,
-        "B": 1
+      "entries": {
+        "A": {
+          "day": 4,
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day04-A.md",
+          "date": "2026-11-26",
+          "present": true,
+          "sha256": "7ba9df6fb82734c5d2afd3e2c17d02595ceb1fc52fd2c165a249f5141c5e1a5d",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 4,
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day04-B.md",
+          "date": "2026-11-26",
+          "present": true,
+          "sha256": "2124bfcec20a8817ddec732ce3d298332fb5ff095cd3a13061d8ba961aa2a977",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 4,
+        "B": 4
+      },
+      "reference_day": 4,
       "rejected_members": []
     },
     {
       "day": 5,
       "date": "2026-11-27",
-      "entries": {},
-      "active_days": {
-        "A": 1,
-        "B": 1
+      "entries": {
+        "A": {
+          "day": 5,
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day05-A.md",
+          "date": "2026-11-27",
+          "present": true,
+          "sha256": "70b1f351df36ca31d4402d9cd73712d9a623efc2cd6d23b5bb8a0d05513418cb",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 5,
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day05-B.md",
+          "date": "2026-11-27",
+          "present": true,
+          "sha256": "c879fecda5d3057a0ec556f7f17a9e3ed68d65e1de1f02fa9f3742655e01466f",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 5,
+        "B": 5
+      },
+      "reference_day": 5,
       "rejected_members": []
     },
     {
@@ -433,10 +793,10 @@
       "date": "2026-11-28",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 5,
+        "B": 5
       },
-      "reference_day": 1,
+      "reference_day": 5,
       "rejected_members": []
     },
     {
@@ -444,10 +804,10 @@
       "date": "2026-11-29",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 5,
+        "B": 5
       },
-      "reference_day": 1,
+      "reference_day": 5,
       "rejected_members": []
     },
     {
@@ -455,10 +815,10 @@
       "date": "2026-11-30",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 5,
+        "B": 5
       },
-      "reference_day": 1,
+      "reference_day": 5,
       "rejected_members": []
     },
     {
@@ -466,10 +826,10 @@
       "date": "2026-12-01",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 5,
+        "B": 5
       },
-      "reference_day": 1,
+      "reference_day": 5,
       "rejected_members": []
     },
     {
@@ -477,10 +837,10 @@
       "date": "2026-12-02",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 5,
+        "B": 5
       },
-      "reference_day": 1,
+      "reference_day": 5,
       "rejected_members": []
     },
     {
@@ -488,10 +848,10 @@
       "date": "2026-12-03",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 5,
+        "B": 5
       },
-      "reference_day": 1,
+      "reference_day": 5,
       "rejected_members": []
     },
     {
@@ -499,10 +859,10 @@
       "date": "2026-12-04",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 5,
+        "B": 5
       },
-      "reference_day": 1,
+      "reference_day": 5,
       "rejected_members": []
     },
     {
@@ -510,10 +870,10 @@
       "date": "2026-12-05",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 5,
+        "B": 5
       },
-      "reference_day": 1,
+      "reference_day": 5,
       "rejected_members": []
     },
     {
@@ -521,22 +881,26 @@
       "date": "2026-12-06",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 5,
+        "B": 5
       },
-      "reference_day": 1,
+      "reference_day": 5,
       "rejected_members": []
     }
   ],
   "submission_progress": {
     "required_days": 10,
-    "complete_days": 1,
+    "complete_days": 5,
     "complete_dates": [
-      "2026-11-23"
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27"
     ],
     "member_days": {
-      "A": 1,
-      "B": 1
+      "A": 5,
+      "B": 5
     },
     "deadline": "2026-12-06",
     "deadline_reached": false,
@@ -650,9 +1014,365 @@
     {
       "day": 2,
       "date": "2026-11-24",
-      "ideal_remaining": 36.0,
-      "remaining_hours": 36.0,
-      "reported_spent_hours": 4.0,
+      "ideal_remaining": 32.0,
+      "remaining_hours": 32.0,
+      "reported_spent_hours": 8.0,
+      "reported_daily_spent": 4.0,
+      "status": "verified",
+      "remaining_quality": "reported",
+      "spent_quality": "reported",
+      "carried_tasks": [],
+      "observed_remaining_tasks": 10,
+      "eligible_tasks": 10,
+      "remaining_sources": [
+        {
+          "id": "T01",
+          "hours": 1.0,
+          "observed_day": 2,
+          "path": "Sprint/daily-scrum/Day02-A.md",
+          "carried": false
+        },
+        {
+          "id": "T02",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "Sprint/daily-scrum/Day02-A.md",
+          "carried": false
+        },
+        {
+          "id": "T03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T05",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T06",
+          "hours": 1.0,
+          "observed_day": 2,
+          "path": "Sprint/daily-scrum/Day02-B.md",
+          "carried": false
+        },
+        {
+          "id": "T07",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "Sprint/daily-scrum/Day02-B.md",
+          "carried": false
+        },
+        {
+          "id": "T08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T10",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        }
+      ],
+      "excluded_members": []
+    },
+    {
+      "day": 3,
+      "date": "2026-11-25",
+      "ideal_remaining": 28.0,
+      "remaining_hours": 28.0,
+      "reported_spent_hours": 12.0,
+      "reported_daily_spent": 4.0,
+      "status": "verified",
+      "remaining_quality": "reported",
+      "spent_quality": "reported",
+      "carried_tasks": [],
+      "observed_remaining_tasks": 10,
+      "eligible_tasks": 10,
+      "remaining_sources": [
+        {
+          "id": "T01",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-A.md",
+          "carried": false
+        },
+        {
+          "id": "T02",
+          "hours": 2.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-A.md",
+          "carried": false
+        },
+        {
+          "id": "T03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T05",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T06",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-B.md",
+          "carried": false
+        },
+        {
+          "id": "T07",
+          "hours": 2.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-B.md",
+          "carried": false
+        },
+        {
+          "id": "T08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T10",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        }
+      ],
+      "excluded_members": []
+    },
+    {
+      "day": 4,
+      "date": "2026-11-26",
+      "ideal_remaining": 24.0,
+      "remaining_hours": 24.0,
+      "reported_spent_hours": 16.0,
+      "reported_daily_spent": 4.0,
+      "status": "verified",
+      "remaining_quality": "estimated",
+      "spent_quality": "reported",
+      "carried_tasks": [
+        "T01",
+        "T06"
+      ],
+      "observed_remaining_tasks": 8,
+      "eligible_tasks": 10,
+      "remaining_sources": [
+        {
+          "id": "T01",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-A.md",
+          "carried": true
+        },
+        {
+          "id": "T02",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "Sprint/daily-scrum/Day04-A.md",
+          "carried": false
+        },
+        {
+          "id": "T03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T05",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T06",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "T07",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "Sprint/daily-scrum/Day04-B.md",
+          "carried": false
+        },
+        {
+          "id": "T08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T10",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        }
+      ],
+      "excluded_members": []
+    },
+    {
+      "day": 5,
+      "date": "2026-11-27",
+      "ideal_remaining": 20.0,
+      "remaining_hours": 20.0,
+      "reported_spent_hours": 20.0,
+      "reported_daily_spent": 4.0,
+      "status": "verified",
+      "remaining_quality": "estimated",
+      "spent_quality": "reported",
+      "carried_tasks": [
+        "T01",
+        "T02",
+        "T06",
+        "T07"
+      ],
+      "observed_remaining_tasks": 6,
+      "eligible_tasks": 10,
+      "remaining_sources": [
+        {
+          "id": "T01",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-A.md",
+          "carried": true
+        },
+        {
+          "id": "T02",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "Sprint/daily-scrum/Day04-A.md",
+          "carried": true
+        },
+        {
+          "id": "T03",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Sprint/daily-scrum/Day05-A.md",
+          "carried": false
+        },
+        {
+          "id": "T04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T05",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T06",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "T07",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "Sprint/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "T08",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Sprint/daily-scrum/Day05-B.md",
+          "carried": false
+        },
+        {
+          "id": "T09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "T10",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": false
+        }
+      ],
+      "excluded_members": []
+    },
+    {
+      "day": 6,
+      "date": "2026-11-28",
+      "ideal_remaining": 20.0,
+      "remaining_hours": 20.0,
+      "reported_spent_hours": 20.0,
       "reported_daily_spent": null,
       "status": "carried",
       "remaining_quality": "carried",
@@ -674,23 +1394,23 @@
       "remaining_sources": [
         {
           "id": "T01",
-          "hours": 2.5,
-          "observed_day": 1,
-          "path": "Sprint/daily-scrum/Day01-A.md",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-A.md",
           "carried": true
         },
         {
           "id": "T02",
-          "hours": 3.5,
-          "observed_day": 1,
-          "path": "Sprint/daily-scrum/Day01-A.md",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "Sprint/daily-scrum/Day04-A.md",
           "carried": true
         },
         {
           "id": "T03",
-          "hours": 4,
-          "observed_day": null,
-          "path": "Sprint/sprint-plan.md",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Sprint/daily-scrum/Day05-A.md",
           "carried": true
         },
         {
@@ -709,23 +1429,23 @@
         },
         {
           "id": "T06",
-          "hours": 2.5,
-          "observed_day": 1,
-          "path": "Sprint/daily-scrum/Day01-B.md",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-B.md",
           "carried": true
         },
         {
           "id": "T07",
-          "hours": 3.5,
-          "observed_day": 1,
-          "path": "Sprint/daily-scrum/Day01-B.md",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "Sprint/daily-scrum/Day04-B.md",
           "carried": true
         },
         {
           "id": "T08",
-          "hours": 4,
-          "observed_day": null,
-          "path": "Sprint/sprint-plan.md",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Sprint/daily-scrum/Day05-B.md",
           "carried": true
         },
         {
@@ -746,83 +1466,101 @@
       "excluded_members": []
     },
     {
-      "day": 3,
-      "date": "2026-11-25",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 10,
-      "remaining_sources": [],
-      "excluded_members": []
-    },
-    {
-      "day": 4,
-      "date": "2026-11-26",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 10,
-      "remaining_sources": [],
-      "excluded_members": []
-    },
-    {
-      "day": 5,
-      "date": "2026-11-27",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 10,
-      "remaining_sources": [],
-      "excluded_members": []
-    },
-    {
-      "day": 6,
-      "date": "2026-11-28",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 10,
-      "remaining_sources": [],
-      "excluded_members": []
-    },
-    {
       "day": 7,
       "date": "2026-11-29",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
+      "ideal_remaining": 20.0,
+      "remaining_hours": 20.0,
+      "reported_spent_hours": 20.0,
       "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
+      "status": "carried",
+      "remaining_quality": "carried",
+      "spent_quality": "reported",
+      "carried_tasks": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10"
+      ],
       "observed_remaining_tasks": 0,
       "eligible_tasks": 10,
-      "remaining_sources": [],
+      "remaining_sources": [
+        {
+          "id": "T01",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-A.md",
+          "carried": true
+        },
+        {
+          "id": "T02",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "Sprint/daily-scrum/Day04-A.md",
+          "carried": true
+        },
+        {
+          "id": "T03",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Sprint/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "T04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "T05",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "T06",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "Sprint/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "T07",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "Sprint/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "T08",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Sprint/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "T09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "T10",
+          "hours": 4,
+          "observed_day": null,
+          "path": "Sprint/sprint-plan.md",
+          "carried": true
+        }
+      ],
       "excluded_members": []
     },
     {
@@ -970,6 +1708,134 @@
       "excluded_tasks": [],
       "exclusion_reason": "",
       "parsed": true
+    },
+    {
+      "day": 2,
+      "date": "2026-11-24",
+      "member": "A",
+      "path": "Sprint/daily-scrum/Day02-A.md",
+      "present": true,
+      "sha256": "cc618faf65bed15e7e0986d25a7c288de5cee5ffe82958b5f851631e70094a50",
+      "valid": true,
+      "expected_task_count": 5,
+      "submitted_task_count": 2,
+      "remaining_task_count": 5,
+      "spent_task_count": 5,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 2,
+      "date": "2026-11-24",
+      "member": "B",
+      "path": "Sprint/daily-scrum/Day02-B.md",
+      "present": true,
+      "sha256": "54157dbf706a7e543c1a2a2d6260de7aa13f056e34d4758646a413a6783a1cbc",
+      "valid": true,
+      "expected_task_count": 5,
+      "submitted_task_count": 2,
+      "remaining_task_count": 5,
+      "spent_task_count": 5,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 3,
+      "date": "2026-11-25",
+      "member": "A",
+      "path": "Sprint/daily-scrum/Day03-A.md",
+      "present": true,
+      "sha256": "405e2b813ac07969ba3dbf22a80143b1e54bcc1fcadff89875795a233ba884d3",
+      "valid": true,
+      "expected_task_count": 5,
+      "submitted_task_count": 2,
+      "remaining_task_count": 5,
+      "spent_task_count": 5,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 3,
+      "date": "2026-11-25",
+      "member": "B",
+      "path": "Sprint/daily-scrum/Day03-B.md",
+      "present": true,
+      "sha256": "44bf1085c1012b30f69039e3969af80da258b12d781aa0af89bfab62c2dd0081",
+      "valid": true,
+      "expected_task_count": 5,
+      "submitted_task_count": 2,
+      "remaining_task_count": 5,
+      "spent_task_count": 5,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 4,
+      "date": "2026-11-26",
+      "member": "A",
+      "path": "Sprint/daily-scrum/Day04-A.md",
+      "present": true,
+      "sha256": "7ba9df6fb82734c5d2afd3e2c17d02595ceb1fc52fd2c165a249f5141c5e1a5d",
+      "valid": true,
+      "expected_task_count": 5,
+      "submitted_task_count": 1,
+      "remaining_task_count": 5,
+      "spent_task_count": 5,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 4,
+      "date": "2026-11-26",
+      "member": "B",
+      "path": "Sprint/daily-scrum/Day04-B.md",
+      "present": true,
+      "sha256": "2124bfcec20a8817ddec732ce3d298332fb5ff095cd3a13061d8ba961aa2a977",
+      "valid": true,
+      "expected_task_count": 5,
+      "submitted_task_count": 1,
+      "remaining_task_count": 5,
+      "spent_task_count": 5,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 5,
+      "date": "2026-11-27",
+      "member": "A",
+      "path": "Sprint/daily-scrum/Day05-A.md",
+      "present": true,
+      "sha256": "70b1f351df36ca31d4402d9cd73712d9a623efc2cd6d23b5bb8a0d05513418cb",
+      "valid": true,
+      "expected_task_count": 5,
+      "submitted_task_count": 1,
+      "remaining_task_count": 5,
+      "spent_task_count": 5,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 5,
+      "date": "2026-11-27",
+      "member": "B",
+      "path": "Sprint/daily-scrum/Day05-B.md",
+      "present": true,
+      "sha256": "c879fecda5d3057a0ec556f7f17a9e3ed68d65e1de1f02fa9f3742655e01466f",
+      "valid": true,
+      "expected_task_count": 5,
+      "submitted_task_count": 1,
+      "remaining_task_count": 5,
+      "spent_task_count": 5,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
     }
   ],
   "display_tasks": [
@@ -1046,6 +1912,6 @@
   ],
   "display_plan_verified": true,
   "display_notes": [],
-  "fetched_at_utc": "2026-11-24T14:39:51.360873+00:00",
-  "generated_at_utc": "2026-11-24T14:41:00.127767+00:00"
+  "fetched_at_utc": "2026-11-29T11:42:03.873696+00:00",
+  "generated_at_utc": "2026-11-29T11:43:45.599103+00:00"
 }

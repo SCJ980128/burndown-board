@@ -1,4 +1,9 @@
 ﻿severity,code,day,member,task,path,message
-info,LEGACY_REPORTS_SKIPPED,,,,daily-scrum,目录中含 20 份早于本阶段起点（2026-11-23）的历史日报，已自动跳过不计入本阶段。
-error,INVALID_PLAN,,,,,仓库当前计划仍为上一阶段旧计划（sprint_id='deskagent-alpha-beta'），尚未检测到本阶段新计划（sprint-plan.md 或新版 sprint-plan.json）
-warning,PLOT_NO_BASELINE,,,,,无法建立绘图基线：仓库当前计划仍为上一阶段旧计划（sprint_id='deskagent-alpha-beta'），尚未检测到本阶段新计划（sprint-plan.md 或新版 sprint-plan.json）
+warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基线被修改；请审查后写入配置。
+warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,sprints/Beta-20261124/sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
+warning,FORMAT_MARKDOWN_TABLE,1,A,,sprints/Beta-20261124/daily-scrum/Day01-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,1,B,,sprints/Beta-20261124/daily-scrum/Day01-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,2,A,,sprints/Beta-20261124/daily-scrum/Day02-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,2,B,,sprints/Beta-20261124/daily-scrum/Day02-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,3,A,,sprints/Beta-20261124/daily-scrum/Day03-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,3,B,,sprints/Beta-20261124/daily-scrum/Day03-B.md,已从 Markdown 极简工时表格直接读取日报数据。

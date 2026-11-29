@@ -2,6 +2,9 @@
 tuantuan,info,UNFILLED_TEMPLATE,1,A,,docs/sprint-02/report-templates/Day01-A.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
 tuantuan,info,UNFILLED_TEMPLATE,1,B,,docs/sprint-02/report-templates/Day01-B.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
 tuantuan,info,UNFILLED_TEMPLATE,1,D,,docs/sprint-02/report-templates/Day01-D.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
+tuantuan,info,UNFILLED_TEMPLATE,2,A,,docs/sprint-02/report-templates/Day02-A.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
+tuantuan,info,UNFILLED_TEMPLATE,3,A,,docs/sprint-02/report-templates/Day03-A.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
+tuantuan,info,UNFILLED_TEMPLATE,4,A,,docs/sprint-02/report-templates/Day04-A.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
 tuantuan,warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基线被修改；请审查后写入配置。
 tuantuan,warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
 tuantuan,warning,TASK_TOO_LARGE,,,BETA-A01,,原始预估超过 4h，按课程要求应继续拆分。
@@ -21,6 +24,20 @@ tuantuan,warning,FORMAT_MARKDOWN_TABLE,2,B,,docs/sprint-02/report-templates/Day0
 tuantuan,warning,FORMAT_MARKDOWN_TABLE,2,C,,docs/sprint-02/report-templates/Day02-C.md,已从 Markdown 极简工时表格直接读取日报数据。
 tuantuan,error,INVALID_REPORT,2,C,,docs/sprint-02/report-templates/Day02-C.md,BETA-C01: 完成任务必须有证据及验证方式
 tuantuan,info,PARTIAL_SUBMISSION,,D,,,2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。
+tuantuan,info,PARTIAL_SUBMISSION,,A,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+tuantuan,info,PARTIAL_SUBMISSION,,B,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+tuantuan,warning,FORMAT_MARKDOWN_TABLE,3,C,,docs/sprint-02/report-templates/Day03-C.md,已从 Markdown 极简工时表格直接读取日报数据。
+tuantuan,info,PARTIAL_SUBMISSION,,D,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+tuantuan,info,PARTIAL_SUBMISSION,,A,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+tuantuan,info,PARTIAL_SUBMISSION,,B,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+tuantuan,warning,FORMAT_MARKDOWN_TABLE,4,C,,docs/sprint-02/report-templates/Day04-C.md,已从 Markdown 极简工时表格直接读取日报数据。
+tuantuan,error,INVALID_REPORT,4,C,,docs/sprint-02/report-templates/Day04-C.md,BETA-C03: 完成任务必须有证据及验证方式
+tuantuan,info,PARTIAL_SUBMISSION,,D,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+tuantuan,info,PARTIAL_SUBMISSION,,A,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
+tuantuan,info,PARTIAL_SUBMISSION,,B,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
+tuantuan,warning,FORMAT_MARKDOWN_TABLE,5,C,,docs/sprint-02/report-templates/Day05-C.md,已从 Markdown 极简工时表格直接读取日报数据。
+tuantuan,error,INVALID_REPORT,5,C,,docs/sprint-02/report-templates/Day05-C.md,BETA-C04: 完成任务必须有证据及验证方式
+tuantuan,info,PARTIAL_SUBMISSION,,D,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
 fallrainme,error,REPORT_SCHEDULE,1,B,,daily-scrum/Day01-T.md,未检测到可识别的日报数据；请使用「极简 Markdown 表格」或「JSON 代码块」（可使用看板右上角「撰写/校验日报」一键生成）
 fallrainme,info,LEGACY_REPORTS_SKIPPED,,,,daily-scrum,目录中含 28 份早于本阶段起点（2026-11-23）的历史日报，已自动跳过不计入本阶段。
 fallrainme,error,INVALID_PLAN,,,,,仓库当前计划仍为上一阶段旧计划（sprint_id='jiaweiqi-alpha-1'），尚未检测到本阶段新计划（sprint-plan.md 或新版 sprint-plan.json）
@@ -30,9 +47,26 @@ littlewells,warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,Sprint/sprint-plan.md,已从 M
 littlewells,warning,FORMAT_PLAN_OWNER_NAME,,,,Sprint/sprint-plan.md,计划中的负责人姓名/别名已自动映射为标准成员代号。
 littlewells,warning,FORMAT_MARKDOWN_TABLE,1,A,,Sprint/daily-scrum/Day01-A.md,已从 Markdown 极简工时表格直接读取日报数据。
 littlewells,warning,FORMAT_MARKDOWN_TABLE,1,B,,Sprint/daily-scrum/Day01-B.md,已从 Markdown 极简工时表格直接读取日报数据。
-deskagent,info,LEGACY_REPORTS_SKIPPED,,,,daily-scrum,目录中含 20 份早于本阶段起点（2026-11-23）的历史日报，已自动跳过不计入本阶段。
-deskagent,error,INVALID_PLAN,,,,,仓库当前计划仍为上一阶段旧计划（sprint_id='deskagent-alpha-beta'），尚未检测到本阶段新计划（sprint-plan.md 或新版 sprint-plan.json）
-deskagent,warning,PLOT_NO_BASELINE,,,,,无法建立绘图基线：仓库当前计划仍为上一阶段旧计划（sprint_id='deskagent-alpha-beta'），尚未检测到本阶段新计划（sprint-plan.md 或新版 sprint-plan.json）
+littlewells,warning,FORMAT_MARKDOWN_TABLE,2,A,,Sprint/daily-scrum/Day02-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+littlewells,warning,FORMAT_MARKDOWN_TABLE,2,B,,Sprint/daily-scrum/Day02-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+littlewells,warning,FORMAT_MARKDOWN_TABLE,3,A,,Sprint/daily-scrum/Day03-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+littlewells,warning,FORMAT_EVIDENCE_PATH,3,A,T01,Sprint/daily-scrum/Day03-A.md,证据路径 evidence/T01.md 已按仓库路径 Sprint/evidence/T01.md 核验。
+littlewells,warning,FORMAT_MARKDOWN_TABLE,3,B,,Sprint/daily-scrum/Day03-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+littlewells,warning,FORMAT_EVIDENCE_PATH,3,B,T06,Sprint/daily-scrum/Day03-B.md,证据路径 evidence/T06.md 已按仓库路径 Sprint/evidence/T06.md 核验。
+littlewells,warning,FORMAT_MARKDOWN_TABLE,4,A,,Sprint/daily-scrum/Day04-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+littlewells,warning,FORMAT_EVIDENCE_PATH,4,A,T02,Sprint/daily-scrum/Day04-A.md,证据路径 evidence/T02.log 已按仓库路径 Sprint/evidence/T02.log 核验。
+littlewells,warning,FORMAT_MARKDOWN_TABLE,4,B,,Sprint/daily-scrum/Day04-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+littlewells,warning,FORMAT_EVIDENCE_PATH,4,B,T07,Sprint/daily-scrum/Day04-B.md,证据路径 evidence/T07.md 已按仓库路径 Sprint/evidence/T07.md 核验。
+littlewells,warning,FORMAT_MARKDOWN_TABLE,5,A,,Sprint/daily-scrum/Day05-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+littlewells,warning,FORMAT_MARKDOWN_TABLE,5,B,,Sprint/daily-scrum/Day05-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+deskagent,warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基线被修改；请审查后写入配置。
+deskagent,warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,sprints/Beta-20261124/sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
+deskagent,warning,FORMAT_MARKDOWN_TABLE,1,A,,sprints/Beta-20261124/daily-scrum/Day01-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+deskagent,warning,FORMAT_MARKDOWN_TABLE,1,B,,sprints/Beta-20261124/daily-scrum/Day01-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+deskagent,warning,FORMAT_MARKDOWN_TABLE,2,A,,sprints/Beta-20261124/daily-scrum/Day02-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+deskagent,warning,FORMAT_MARKDOWN_TABLE,2,B,,sprints/Beta-20261124/daily-scrum/Day02-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+deskagent,warning,FORMAT_MARKDOWN_TABLE,3,A,,sprints/Beta-20261124/daily-scrum/Day03-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+deskagent,warning,FORMAT_MARKDOWN_TABLE,3,B,,sprints/Beta-20261124/daily-scrum/Day03-B.md,已从 Markdown 极简工时表格直接读取日报数据。
 here,warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基线被修改；请审查后写入配置。
 here,warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,Beta Test/sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
 here,warning,FORMAT_PLAN_OWNER_NAME,,,,Beta Test/sprint-plan.md,计划中的负责人姓名/别名已自动映射为标准成员代号。
@@ -45,15 +79,59 @@ here,error,INVALID_REPORT,1,C,,Beta Test/daily-scrum/Day01-C.md,UX-01: 完成任
 here,info,PARTIAL_SUBMISSION,,A,,,2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。
 here,warning,FORMAT_MARKDOWN_TABLE,2,B,,Beta Test/daily-scrum/Day02-B.md,已从 Markdown 极简工时表格直接读取日报数据。
 here,info,PARTIAL_SUBMISSION,,C,,,2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。
+here,warning,FORMAT_MARKDOWN_TABLE,2,A,,Beta Test/daily-scrum/Day02-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+here,error,INVALID_REPORT,2,A,,Beta Test/daily-scrum/Day02-A.md,HW-02: 完成任务必须有证据及验证方式
+here,warning,FORMAT_MARKDOWN_TABLE,3,B,,Beta Test/daily-scrum/Day03-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+here,info,PARTIAL_SUBMISSION,,C,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+here,info,PARTIAL_SUBMISSION,,A,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+here,warning,FORMAT_MARKDOWN_TABLE,4,B,,Beta Test/daily-scrum/Day04-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+here,error,INVALID_REPORT,4,B,,Beta Test/daily-scrum/Day04-B.md,SW-04: 证据文件不存在、为空或不是普通文件：data/recordings/<session>/*.wav
+here,info,PARTIAL_SUBMISSION,,C,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+here,warning,FORMAT_MARKDOWN_TABLE,3,A,,Beta Test/daily-scrum/Day03-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+here,info,PARTIAL_SUBMISSION,,B,,,2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。
+here,info,PARTIAL_SUBMISSION,,C,,,2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。
+here,warning,FORMAT_MARKDOWN_TABLE,4,A,,Beta Test/daily-scrum/Day04-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+here,info,PARTIAL_SUBMISSION,,B,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
+here,info,PARTIAL_SUBMISSION,,C,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
 kitbot,warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基线被修改；请审查后写入配置。
 kitbot,warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
 kitbot,warning,FORMAT_PLAN_OWNER_NAME,,,,sprint-plan.md,计划中的负责人姓名/别名已自动映射为标准成员代号。
 kitbot,info,SCOPE_ADDED,1,weihua,S02-D01-CLASS-WEIHUA,,新增 3h；Day01 补录本人实际课程投入，使用邝伟华的 3h 预留工时。；理想线基线保持不变。
+kitbot,info,SCOPE_ADDED,1,yifan,S02-D01-CLASS-YIFAN,,新增 3h；Day01 补录本人实际课程投入。；理想线基线保持不变。
 kitbot,warning,FORMAT_MARKDOWN_TABLE,1,weihua,,daily-scrum/S02/Day01-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
 kitbot,info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-23 尚未见该成员日报，保留最近状态；不算每日缺交。
 kitbot,warning,UNKNOWN_TASK_IGNORED,1,zhengge,S02-D01-CLASS-ZHENGGE,daily-scrum/S02/Day01-zhengge.md,任务 S02-D01-CLASS-ZHENGGE 不在计划基线中，已忽略该条目，保留其余有效数据。
 kitbot,warning,FORMAT_MARKDOWN_TABLE,1,zhengge,,daily-scrum/S02/Day01-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
-kitbot,info,PARTIAL_SUBMISSION,,yifan,,,2026-11-23 尚未见该成员日报，保留最近状态；不算每日缺交。
-utopia,info,LEGACY_REPORTS_SKIPPED,,,,燃尽图/daily-scrum,目录中含 20 份早于本阶段起点（2026-11-23）的历史日报，已自动跳过不计入本阶段。
-utopia,error,INVALID_PLAN,,,,,仓库当前计划仍为上一阶段旧计划（sprint_id='S01'），尚未检测到本阶段新计划（sprint-plan.md 或新版 sprint-plan.json）
-utopia,warning,PLOT_NO_BASELINE,,,,,无法建立绘图基线：仓库当前计划仍为上一阶段旧计划（sprint_id='S01'），尚未检测到本阶段新计划（sprint-plan.md 或新版 sprint-plan.json）
+kitbot,warning,FORMAT_MARKDOWN_TABLE,1,yifan,,daily-scrum/S02/Day01-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,info,SCOPE_ADDED,2,yifan,S02-D02-PLAY-YIFAN,,新增 4h；11-18～11-20 在电脑上做完、还没上真车的陪玩改动（当场换节奏、按这只猫学、手机直播卡、听到猫哈气就停等），Beta 真机演示和试玩摊位要用；按 20 项真车合格线测，没过的修完复测。；理想线基线保持不变。
+kitbot,info,SCOPE_ADDED,2,weihua,S02-D02-CAD-WEIHUA,,新增 3h；补录 11/24 本人确认的实际建模投入，原测距任务继续待办。；理想线基线保持不变。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,2,weihua,,daily-scrum/S02/Day02-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,2,zhengge,,daily-scrum/S02/Day02-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,2,yifan,,daily-scrum/S02/Day02-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,warning,FORMAT_EVIDENCE_PATH,2,yifan,S02-D01-YIFAN,daily-scrum/S02/Day02-yifan.md,证据路径 docs/evidence/S02/D02/beta-baseline-yifan.md 第 3 节 已按仓库路径 docs/evidence/S02/D02/beta-baseline-yifan.md 核验。
+kitbot,info,SCOPE_ADDED,3,weihua,S02-D03-CAD-WEIHUA,,新增 3h；补录 11/25 本人确认的实际建模投入，原锁停与停距任务继续待办。；理想线基线保持不变。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,3,weihua,,daily-scrum/S02/Day03-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,3,zhengge,,daily-scrum/S02/Day03-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,3,yifan,,daily-scrum/S02/Day03-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,warning,FORMAT_EVIDENCE_PATH,3,yifan,S02-D02-YIFAN,daily-scrum/S02/Day03-yifan.md,证据路径 docs/evidence/S02/D02/fresh-e2e/e2e-record.md 第 1、2、9 步 已按仓库路径 docs/evidence/S02/D02/fresh-e2e/e2e-record.md 核验。
+kitbot,info,SCOPE_ADDED,4,weihua,S02-D04-CAD-WEIHUA,,新增 3h；记录 11/26 本人确认的实际建模投入及 R31 数字样机提交，原相机与传感器复查继续待办。；理想线基线保持不变。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,4,weihua,,daily-scrum/S02/Day04-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,4,zhengge,,daily-scrum/S02/Day04-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,4,yifan,,daily-scrum/S02/Day04-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,info,PARTIAL_SUBMISSION,,weihua,,,2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。
+kitbot,info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,5,zhengge,,daily-scrum/S02/Day05-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,5,yifan,,daily-scrum/S02/Day05-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,info,SCOPE_ADDED,5,weihua,S02-D05-PRINT-WEIHUA,,新增 3h；补录 11/28 周末实际投入，核对 R31 打印资料并记录样件实测证据缺口。；理想线基线保持不变。
+kitbot,info,SCOPE_ADDED,5,weihua,S02-D05-R34-WEIHUA,,新增 3h；补录 11/29 周末实际投入，确认三处胶面，归档 R34 单盘 3MF。；理想线基线保持不变。
+kitbot,warning,FORMAT_MARKDOWN_TABLE,5,weihua,,daily-scrum/S02/Day05-weihua.md,已从 Markdown 极简工时表格直接读取日报数据。
+kitbot,info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
+kitbot,info,PARTIAL_SUBMISSION,,zhengge,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
+kitbot,info,PARTIAL_SUBMISSION,,yifan,,,2026-11-28 尚未见该成员日报，保留最近状态；不算每日缺交。
+utopia,warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基线被修改；请审查后写入配置。
+utopia,warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,燃尽图/S02/sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
+utopia,warning,FORMAT_MARKDOWN_TABLE,1,A,,燃尽图/S02/daily-scrum/Day01-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+utopia,warning,FORMAT_MARKDOWN_TABLE,1,B,,燃尽图/S02/daily-scrum/Day01-B.md,已从 Markdown 极简工时表格直接读取日报数据。

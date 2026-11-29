@@ -2,6 +2,9 @@
 info,UNFILLED_TEMPLATE,1,A,,docs/sprint-02/report-templates/Day01-A.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
 info,UNFILLED_TEMPLATE,1,B,,docs/sprint-02/report-templates/Day01-B.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
 info,UNFILLED_TEMPLATE,1,D,,docs/sprint-02/report-templates/Day01-D.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
+info,UNFILLED_TEMPLATE,2,A,,docs/sprint-02/report-templates/Day02-A.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
+info,UNFILLED_TEMPLATE,3,A,,docs/sprint-02/report-templates/Day03-A.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
+info,UNFILLED_TEMPLATE,4,A,,docs/sprint-02/report-templates/Day04-A.md,检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。
 warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基线被修改；请审查后写入配置。
 warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
 warning,TASK_TOO_LARGE,,,BETA-A01,,原始预估超过 4h，按课程要求应继续拆分。
@@ -21,3 +24,17 @@ warning,FORMAT_MARKDOWN_TABLE,2,B,,docs/sprint-02/report-templates/Day02-B.md,�
 warning,FORMAT_MARKDOWN_TABLE,2,C,,docs/sprint-02/report-templates/Day02-C.md,已从 Markdown 极简工时表格直接读取日报数据。
 error,INVALID_REPORT,2,C,,docs/sprint-02/report-templates/Day02-C.md,BETA-C01: 完成任务必须有证据及验证方式
 info,PARTIAL_SUBMISSION,,D,,,2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,A,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,B,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,3,C,,docs/sprint-02/report-templates/Day03-C.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,D,,,2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,A,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,B,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,4,C,,docs/sprint-02/report-templates/Day04-C.md,已从 Markdown 极简工时表格直接读取日报数据。
+error,INVALID_REPORT,4,C,,docs/sprint-02/report-templates/Day04-C.md,BETA-C03: 完成任务必须有证据及验证方式
+info,PARTIAL_SUBMISSION,,D,,,2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,A,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,B,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,5,C,,docs/sprint-02/report-templates/Day05-C.md,已从 Markdown 极简工时表格直接读取日报数据。
+error,INVALID_REPORT,5,C,,docs/sprint-02/report-templates/Day05-C.md,BETA-C04: 完成任务必须有证据及验证方式
+info,PARTIAL_SUBMISSION,,D,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
