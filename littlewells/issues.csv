@@ -22,3 +22,13 @@ warning,FORMAT_MARKDOWN_TABLE,6,B,,Sprint/daily-scrum/Day06-B.md,已从 Markdown
 warning,FORMAT_EVIDENCE_PATH,6,B,T08,Sprint/daily-scrum/Day06-B.md,证据路径 evidence/T08.md 已按仓库路径 Sprint/evidence/T08.md 核验。
 warning,FORMAT_MARKDOWN_TABLE,7,A,,Sprint/daily-scrum/Day07-A.md,已从 Markdown 极简工时表格直接读取日报数据。
 warning,FORMAT_MARKDOWN_TABLE,7,B,,Sprint/daily-scrum/Day07-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,8,A,,Sprint/daily-scrum/Day08-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_EVIDENCE_PATH,8,A,T04,Sprint/daily-scrum/Day08-A.md,证据路径 evidence/T04.md 已按仓库路径 Sprint/evidence/T04.md 核验。
+warning,FORMAT_MARKDOWN_TABLE,8,B,,Sprint/daily-scrum/Day08-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_EVIDENCE_PATH,8,B,T09,Sprint/daily-scrum/Day08-B.md,证据路径 evidence/T09.md 已按仓库路径 Sprint/evidence/T09.md 核验。
+warning,FORMAT_MARKDOWN_TABLE,9,A,,Sprint/daily-scrum/Day09-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,9,B,,Sprint/daily-scrum/Day09-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,10,A,,Sprint/daily-scrum/Day10-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_EVIDENCE_PATH,10,A,T05,Sprint/daily-scrum/Day10-A.md,证据路径 evidence/T05.md 已按仓库路径 Sprint/evidence/T05.md 核验。
+warning,FORMAT_MARKDOWN_TABLE,10,B,,Sprint/daily-scrum/Day10-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_EVIDENCE_PATH,10,B,T10,Sprint/daily-scrum/Day10-B.md,证据路径 evidence/T10.md 已按仓库路径 Sprint/evidence/T10.md 核验。

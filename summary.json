@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T02:42:04.197517+00:00",
+  "generated_at_utc": "2026-12-04T03:18:09.665176+00:00",
   "as_of": "2026-12-04",
   "teams": [
     {
@@ -27,90 +27,9 @@
           "code": "UNFILLED_TEMPLATE",
           "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
           "day": 1,
-          "member": "A",
-          "task": "",
-          "path": "docs/sprint-02/report-templates/Day01-A.md"
-        },
-        {
-          "severity": "info",
-          "code": "UNFILLED_TEMPLATE",
-          "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-          "day": 1,
           "member": "D",
           "task": "",
           "path": "docs/sprint-02/report-templates/Day01-D.md"
-        },
-        {
-          "severity": "info",
-          "code": "UNFILLED_TEMPLATE",
-          "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-          "day": 2,
-          "member": "A",
-          "task": "",
-          "path": "docs/sprint-02/report-templates/Day02-A.md"
-        },
-        {
-          "severity": "info",
-          "code": "UNFILLED_TEMPLATE",
-          "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-          "day": 3,
-          "member": "A",
-          "task": "",
-          "path": "docs/sprint-02/report-templates/Day03-A.md"
-        },
-        {
-          "severity": "info",
-          "code": "UNFILLED_TEMPLATE",
-          "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-          "day": 4,
-          "member": "A",
-          "task": "",
-          "path": "docs/sprint-02/report-templates/Day04-A.md"
-        },
-        {
-          "severity": "info",
-          "code": "UNFILLED_TEMPLATE",
-          "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-          "day": 5,
-          "member": "A",
-          "task": "",
-          "path": "docs/sprint-02/report-templates/Day05-A.md"
-        },
-        {
-          "severity": "info",
-          "code": "UNFILLED_TEMPLATE",
-          "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-          "day": 6,
-          "member": "A",
-          "task": "",
-          "path": "docs/sprint-02/report-templates/Day06-A.md"
-        },
-        {
-          "severity": "info",
-          "code": "UNFILLED_TEMPLATE",
-          "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-          "day": 7,
-          "member": "A",
-          "task": "",
-          "path": "docs/sprint-02/report-templates/Day07-A.md"
-        },
-        {
-          "severity": "info",
-          "code": "UNFILLED_TEMPLATE",
-          "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-          "day": 8,
-          "member": "A",
-          "task": "",
-          "path": "docs/sprint-02/report-templates/Day08-A.md"
-        },
-        {
-          "severity": "info",
-          "code": "UNFILLED_TEMPLATE",
-          "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-          "day": 9,
-          "member": "A",
-          "task": "",
-          "path": "docs/sprint-02/report-templates/Day09-A.md"
         },
         {
           "severity": "warning",
@@ -194,13 +113,31 @@
           "message": "原始预估超过 4h，按课程要求应继续拆分。"
         },
         {
-          "severity": "info",
-          "code": "PARTIAL_SUBMISSION",
-          "day": null,
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 1,
           "member": "A",
           "task": "",
-          "path": "",
-          "message": "2026-11-23 尚未见该成员日报，保留最近状态；不算每日缺交。"
+          "path": "docs/sprint-02/report-templates/Day01-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_DRAFT_HOURS_PENDING",
+          "day": 1,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day01-A.md",
+          "message": "日报含工时待确认（—）的任务行，已按提交日计入并保留说明与证据；投入暂记 0h、剩余沿用初估，待本人补填实际工时。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 1,
+          "member": "A",
+          "task": "BETA-A01",
+          "path": "docs/sprint-02/report-templates/Day01-A.md",
+          "message": "证据路径 ../../../evidence/sprint-02/MOB/01/scope.md 已按仓库路径 evidence/sprint-02/MOB/01/scope.md 核验。"
         },
         {
           "severity": "warning",
@@ -257,13 +194,31 @@
           "message": "2026-11-23 尚未见该成员日报，保留最近状态；不算每日缺交。"
         },
         {
-          "severity": "info",
-          "code": "PARTIAL_SUBMISSION",
-          "day": null,
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 2,
           "member": "A",
           "task": "",
-          "path": "",
-          "message": "2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。"
+          "path": "docs/sprint-02/report-templates/Day02-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_DRAFT_HOURS_PENDING",
+          "day": 2,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day02-A.md",
+          "message": "日报含工时待确认（—）的任务行，已按提交日计入并保留说明与证据；投入暂记 0h、剩余沿用初估，待本人补填实际工时。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 2,
+          "member": "A",
+          "task": "BETA-A02",
+          "path": "docs/sprint-02/report-templates/Day02-A.md",
+          "message": "证据路径 ../../../evidence/sprint-02/MOB/02/board-decision.md 已按仓库路径 evidence/sprint-02/MOB/02/board-decision.md 核验。"
         },
         {
           "severity": "warning",
@@ -302,13 +257,31 @@
           "message": "2026-11-24 尚未见该成员日报，保留最近状态；不算每日缺交。"
         },
         {
-          "severity": "info",
-          "code": "PARTIAL_SUBMISSION",
-          "day": null,
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 3,
           "member": "A",
           "task": "",
-          "path": "",
-          "message": "2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。"
+          "path": "docs/sprint-02/report-templates/Day03-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_DRAFT_HOURS_PENDING",
+          "day": 3,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day03-A.md",
+          "message": "日报含工时待确认（—）的任务行，已按提交日计入并保留说明与证据；投入暂记 0h、剩余沿用初估，待本人补填实际工时。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 3,
+          "member": "A",
+          "task": "BETA-A03",
+          "path": "docs/sprint-02/report-templates/Day03-A.md",
+          "message": "证据路径 ../../../evidence/sprint-02/MOB/03/first-use-test.md 已按仓库路径 evidence/sprint-02/MOB/03/first-use-test.md 核验。"
         },
         {
           "severity": "info",
@@ -338,13 +311,40 @@
           "message": "2026-11-25 尚未见该成员日报，保留最近状态；不算每日缺交。"
         },
         {
-          "severity": "info",
-          "code": "PARTIAL_SUBMISSION",
-          "day": null,
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 4,
           "member": "A",
           "task": "",
-          "path": "",
-          "message": "2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。"
+          "path": "docs/sprint-02/report-templates/Day04-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_DRAFT_HOURS_PENDING",
+          "day": 4,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day04-A.md",
+          "message": "日报含工时待确认（—）的任务行，已按提交日计入并保留说明与证据；投入暂记 0h、剩余沿用初估，待本人补填实际工时。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 4,
+          "member": "A",
+          "task": "BETA-A04",
+          "path": "docs/sprint-02/report-templates/Day04-A.md",
+          "message": "证据路径 ../../../evidence/sprint-02/MOB/04/triage.csv 已按仓库路径 evidence/sprint-02/MOB/04/triage.csv 核验。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 4,
+          "member": "A",
+          "task": "BETA-A04",
+          "path": "docs/sprint-02/report-templates/Day04-A.md",
+          "message": "证据路径 Day04-C.md 已按仓库路径 docs/sprint-02/report-templates/Day04-C.md 核验。"
         },
         {
           "severity": "info",
@@ -381,6 +381,60 @@
           "task": "",
           "path": "",
           "message": "2026-11-26 尚未见该成员日报，保留最近状态；不算每日缺交。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 5,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day05-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_DRAFT_HOURS_PENDING",
+          "day": 5,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day05-A.md",
+          "message": "日报含工时待确认（—）的任务行，已按提交日计入并保留说明与证据；投入暂记 0h、剩余沿用初估，待本人补填实际工时。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 5,
+          "member": "A",
+          "task": "BETA-A05",
+          "path": "docs/sprint-02/report-templates/Day05-A.md",
+          "message": "证据路径 ../../../evidence/sprint-02/MOB/05/gate-d05.md 已按仓库路径 evidence/sprint-02/MOB/05/gate-d05.md 核验。"
+        },
+        {
+          "severity": "info",
+          "code": "PARTIAL_SUBMISSION",
+          "day": null,
+          "member": "B",
+          "task": "",
+          "path": "",
+          "message": "2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。"
+        },
+        {
+          "severity": "info",
+          "code": "PARTIAL_SUBMISSION",
+          "day": null,
+          "member": "C",
+          "task": "",
+          "path": "",
+          "message": "2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。"
+        },
+        {
+          "severity": "info",
+          "code": "PARTIAL_SUBMISSION",
+          "day": null,
+          "member": "D",
+          "task": "",
+          "path": "",
+          "message": "2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。"
         },
         {
           "severity": "info",
@@ -428,13 +482,31 @@
           "message": "2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。"
         },
         {
-          "severity": "info",
-          "code": "PARTIAL_SUBMISSION",
-          "day": null,
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 6,
           "member": "A",
           "task": "",
-          "path": "",
-          "message": "2026-11-30 尚未见该成员日报，保留最近状态；不算每日缺交。"
+          "path": "docs/sprint-02/report-templates/Day06-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_DRAFT_HOURS_PENDING",
+          "day": 6,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day06-A.md",
+          "message": "日报含工时待确认（—）的任务行，已按提交日计入并保留说明与证据；投入暂记 0h、剩余沿用初估，待本人补填实际工时。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 6,
+          "member": "A",
+          "task": "BETA-A06",
+          "path": "docs/sprint-02/report-templates/Day06-A.md",
+          "message": "证据路径 ../../../evidence/sprint-02/MOB/06/trial-prep.md 已按仓库路径 evidence/sprint-02/MOB/06/trial-prep.md 核验。"
         },
         {
           "severity": "warning",
@@ -482,13 +554,31 @@
           "message": "2026-11-30 尚未见该成员日报，保留最近状态；不算每日缺交。"
         },
         {
-          "severity": "info",
-          "code": "PARTIAL_SUBMISSION",
-          "day": null,
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 7,
           "member": "A",
           "task": "",
-          "path": "",
-          "message": "2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。"
+          "path": "docs/sprint-02/report-templates/Day07-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_DRAFT_HOURS_PENDING",
+          "day": 7,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day07-A.md",
+          "message": "日报含工时待确认（—）的任务行，已按提交日计入并保留说明与证据；投入暂记 0h、剩余沿用初估，待本人补填实际工时。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 7,
+          "member": "A",
+          "task": "BETA-A07",
+          "path": "docs/sprint-02/report-templates/Day07-A.md",
+          "message": "证据路径 ../../../evidence/sprint-02/MOB/07/trial-record.md 已按仓库路径 evidence/sprint-02/MOB/07/trial-record.md 核验。"
         },
         {
           "severity": "info",
@@ -536,13 +626,31 @@
           "message": "2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。"
         },
         {
-          "severity": "info",
-          "code": "PARTIAL_SUBMISSION",
-          "day": null,
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 8,
           "member": "A",
           "task": "",
-          "path": "",
-          "message": "2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。"
+          "path": "docs/sprint-02/report-templates/Day08-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_DRAFT_HOURS_PENDING",
+          "day": 8,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day08-A.md",
+          "message": "日报含工时待确认（—）的任务行，已按提交日计入并保留说明与证据；投入暂记 0h、剩余沿用初估，待本人补填实际工时。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 8,
+          "member": "A",
+          "task": "BETA-A08",
+          "path": "docs/sprint-02/report-templates/Day08-A.md",
+          "message": "证据路径 ../../../evidence/sprint-02/MOB/08/cost-pricing.csv 已按仓库路径 evidence/sprint-02/MOB/08/cost-pricing.csv 核验。"
         },
         {
           "severity": "warning",
@@ -590,13 +698,31 @@
           "message": "2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。"
         },
         {
-          "severity": "info",
-          "code": "PARTIAL_SUBMISSION",
-          "day": null,
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 9,
           "member": "A",
           "task": "",
-          "path": "",
-          "message": "2026-12-03 尚未见该成员日报，保留最近状态；不算每日缺交。"
+          "path": "docs/sprint-02/report-templates/Day09-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_DRAFT_HOURS_PENDING",
+          "day": 9,
+          "member": "A",
+          "task": "",
+          "path": "docs/sprint-02/report-templates/Day09-A.md",
+          "message": "日报含工时待确认（—）的任务行，已按提交日计入并保留说明与证据；投入暂记 0h、剩余沿用初估，待本人补填实际工时。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 9,
+          "member": "A",
+          "task": "BETA-A09",
+          "path": "docs/sprint-02/report-templates/Day09-A.md",
+          "message": "证据路径 ../../../evidence/sprint-02/MOB/09/return-and-readiness.md 已按仓库路径 evidence/sprint-02/MOB/09/return-and-readiness.md 核验。"
         },
         {
           "severity": "warning",
@@ -709,7 +835,6 @@
           "daily_spent": null,
           "status": "incomplete",
           "missing_members": [
-            "A",
             "B",
             "D"
           ]
@@ -723,7 +848,6 @@
           "daily_spent": null,
           "status": "incomplete",
           "missing_members": [
-            "A",
             "C",
             "D"
           ]
@@ -737,7 +861,6 @@
           "daily_spent": null,
           "status": "incomplete",
           "missing_members": [
-            "A",
             "B",
             "D"
           ]
@@ -751,7 +874,6 @@
           "daily_spent": null,
           "status": "incomplete",
           "missing_members": [
-            "A",
             "B",
             "C",
             "D"
@@ -764,8 +886,12 @@
           "actual_remaining": null,
           "actual_spent": null,
           "daily_spent": null,
-          "status": "no_submission",
-          "missing_members": []
+          "status": "incomplete",
+          "missing_members": [
+            "B",
+            "C",
+            "D"
+          ]
         },
         {
           "day": 6,
@@ -801,7 +927,6 @@
           "daily_spent": null,
           "status": "incomplete",
           "missing_members": [
-            "A",
             "D"
           ]
         },
@@ -814,7 +939,6 @@
           "daily_spent": null,
           "status": "incomplete",
           "missing_members": [
-            "A",
             "B",
             "D"
           ]
@@ -828,7 +952,6 @@
           "daily_spent": null,
           "status": "incomplete",
           "missing_members": [
-            "A",
             "B",
             "C",
             "D"
@@ -843,7 +966,6 @@
           "daily_spent": null,
           "status": "incomplete",
           "missing_members": [
-            "A",
             "B",
             "C",
             "D"
@@ -889,6 +1011,22 @@
         {
           "day": 1,
           "date": "2026-11-23",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day01-A.md",
+          "valid": true,
+          "sha256": "a84e71ea5bbd047ba5abbcf635bcf932274890886c01858a4cebec494eb488dd",
+          "expected_task_count": 10,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE",
+            "FORMAT_DRAFT_HOURS_PENDING"
+          ]
+        },
+        {
+          "day": 1,
+          "date": "2026-11-23",
           "member": "B",
           "path": "docs/sprint-02/report-templates/Day01-B.md",
           "valid": false,
@@ -915,6 +1053,22 @@
           "submitted_task_count": 1,
           "format_repairs": [
             "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 2,
+          "date": "2026-11-24",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day02-A.md",
+          "valid": true,
+          "sha256": "df4e59b30a89ba3e762f6efffc906accc575c970a589a8d6b0350e01f216dba0",
+          "expected_task_count": 10,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE",
+            "FORMAT_DRAFT_HOURS_PENDING"
           ]
         },
         {
@@ -950,6 +1104,22 @@
         {
           "day": 3,
           "date": "2026-11-25",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day03-A.md",
+          "valid": true,
+          "sha256": "0953ebda9d32201b8167064e5565e879b0d24d559b3f25fda232fc9bdabf92fa",
+          "expected_task_count": 10,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE",
+            "FORMAT_DRAFT_HOURS_PENDING"
+          ]
+        },
+        {
+          "day": 3,
+          "date": "2026-11-25",
           "member": "C",
           "path": "docs/sprint-02/report-templates/Day03-C.md",
           "valid": true,
@@ -960,6 +1130,22 @@
           "submitted_task_count": 1,
           "format_repairs": [
             "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 4,
+          "date": "2026-11-26",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day04-A.md",
+          "valid": true,
+          "sha256": "f2179771699caaf5d477a1a15c63524f4a80f1f49a057f10dc4a66d82648fc3e",
+          "expected_task_count": 10,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE",
+            "FORMAT_DRAFT_HOURS_PENDING"
           ]
         },
         {
@@ -979,6 +1165,22 @@
         },
         {
           "day": 5,
+          "date": "2026-11-27",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day05-A.md",
+          "valid": true,
+          "sha256": "728c32560affc5a187886054a5c9a4b05e7e2a4a96d2021723588660eb9f8f8e",
+          "expected_task_count": 10,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE",
+            "FORMAT_DRAFT_HOURS_PENDING"
+          ]
+        },
+        {
+          "day": 5,
           "date": "2026-11-29",
           "member": "C",
           "path": "docs/sprint-02/report-templates/Day05-C.md",
@@ -990,6 +1192,22 @@
           "submitted_task_count": 2,
           "format_repairs": [
             "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 6,
+          "date": "2026-11-30",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day06-A.md",
+          "valid": true,
+          "sha256": "801b1d77a85953f94617f975b9827a08c25f5c4b126df8f78ad04a0813e8e768",
+          "expected_task_count": 10,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE",
+            "FORMAT_DRAFT_HOURS_PENDING"
           ]
         },
         {
@@ -1027,6 +1245,22 @@
         {
           "day": 7,
           "date": "2026-12-01",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day07-A.md",
+          "valid": true,
+          "sha256": "1e34c6cc2f49f181249d18711a91aef5643aabf99992f725e79b730e2ff08c53",
+          "expected_task_count": 10,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE",
+            "FORMAT_DRAFT_HOURS_PENDING"
+          ]
+        },
+        {
+          "day": 7,
+          "date": "2026-12-01",
           "member": "C",
           "path": "docs/sprint-02/report-templates/Day07-C.md",
           "valid": true,
@@ -1037,6 +1271,22 @@
           "submitted_task_count": 2,
           "format_repairs": [
             "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 8,
+          "date": "2026-12-02",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day08-A.md",
+          "valid": true,
+          "sha256": "1817756f544cc7b99c0d494f5a8cce0504359aa09e8091da610aea73ee3826df",
+          "expected_task_count": 10,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE",
+            "FORMAT_DRAFT_HOURS_PENDING"
           ]
         },
         {
@@ -1067,6 +1317,22 @@
           "submitted_task_count": 1,
           "format_repairs": [
             "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 9,
+          "date": "2026-12-03",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day09-A.md",
+          "valid": true,
+          "sha256": "9feceb52e30be30f0bbee9c9a0ed56ee1041413431dcc5b3ff9b023daac039f0",
+          "expected_task_count": 10,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE",
+            "FORMAT_DRAFT_HOURS_PENDING"
           ]
         },
         {
@@ -1423,6 +1689,22 @@
           "day": 1,
           "date": "2026-11-23",
           "entries": {
+            "A": {
+              "day": 1,
+              "member": "A",
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
+              "date": "2026-11-23",
+              "present": true,
+              "sha256": "a84e71ea5bbd047ba5abbcf635bcf932274890886c01858a4cebec494eb488dd",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
             "B": {
               "day": 1,
               "member": "B",
@@ -1457,7 +1739,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 1,
             "B": 1,
             "C": 1,
             "D": 0
@@ -1469,6 +1751,22 @@
           "day": 2,
           "date": "2026-11-24",
           "entries": {
+            "A": {
+              "day": 2,
+              "member": "A",
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
+              "date": "2026-11-24",
+              "present": true,
+              "sha256": "df4e59b30a89ba3e762f6efffc906accc575c970a589a8d6b0350e01f216dba0",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
             "B": {
               "day": 2,
               "member": "B",
@@ -1503,7 +1801,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 2,
             "B": 2,
             "C": 2,
             "D": 0
@@ -1515,6 +1813,22 @@
           "day": 3,
           "date": "2026-11-25",
           "entries": {
+            "A": {
+              "day": 3,
+              "member": "A",
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
+              "date": "2026-11-25",
+              "present": true,
+              "sha256": "0953ebda9d32201b8167064e5565e879b0d24d559b3f25fda232fc9bdabf92fa",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
             "C": {
               "day": 3,
               "member": "C",
@@ -1533,7 +1847,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 3,
             "B": 2,
             "C": 3,
             "D": 0
@@ -1545,6 +1859,22 @@
           "day": 4,
           "date": "2026-11-26",
           "entries": {
+            "A": {
+              "day": 4,
+              "member": "A",
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
+              "date": "2026-11-26",
+              "present": true,
+              "sha256": "f2179771699caaf5d477a1a15c63524f4a80f1f49a057f10dc4a66d82648fc3e",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
             "C": {
               "day": 4,
               "member": "C",
@@ -1563,7 +1893,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 4,
             "B": 2,
             "C": 4,
             "D": 0
@@ -1574,9 +1904,26 @@
         {
           "day": 5,
           "date": "2026-11-27",
-          "entries": {},
+          "entries": {
+            "A": {
+              "day": 5,
+              "member": "A",
+              "path": "docs/sprint-02/report-templates/Day05-A.md",
+              "date": "2026-11-27",
+              "present": true,
+              "sha256": "728c32560affc5a187886054a5c9a4b05e7e2a4a96d2021723588660eb9f8f8e",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            }
+          },
           "active_days": {
-            "A": 0,
+            "A": 5,
             "B": 2,
             "C": 4,
             "D": 0
@@ -1589,7 +1936,7 @@
           "date": "2026-11-28",
           "entries": {},
           "active_days": {
-            "A": 0,
+            "A": 5,
             "B": 2,
             "C": 4,
             "D": 0
@@ -1619,7 +1966,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 5,
             "B": 2,
             "C": 5,
             "D": 0
@@ -1631,6 +1978,22 @@
           "day": 8,
           "date": "2026-11-30",
           "entries": {
+            "A": {
+              "day": 6,
+              "member": "A",
+              "path": "docs/sprint-02/report-templates/Day06-A.md",
+              "date": "2026-11-30",
+              "present": true,
+              "sha256": "801b1d77a85953f94617f975b9827a08c25f5c4b126df8f78ad04a0813e8e768",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
             "B": {
               "day": 6,
               "member": "B",
@@ -1665,7 +2028,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 6,
             "B": 6,
             "C": 6,
             "D": 0
@@ -1677,6 +2040,22 @@
           "day": 9,
           "date": "2026-12-01",
           "entries": {
+            "A": {
+              "day": 7,
+              "member": "A",
+              "path": "docs/sprint-02/report-templates/Day07-A.md",
+              "date": "2026-12-01",
+              "present": true,
+              "sha256": "1e34c6cc2f49f181249d18711a91aef5643aabf99992f725e79b730e2ff08c53",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
             "C": {
               "day": 7,
               "member": "C",
@@ -1695,7 +2074,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 7,
             "B": 6,
             "C": 7,
             "D": 0
@@ -1707,6 +2086,22 @@
           "day": 10,
           "date": "2026-12-02",
           "entries": {
+            "A": {
+              "day": 8,
+              "member": "A",
+              "path": "docs/sprint-02/report-templates/Day08-A.md",
+              "date": "2026-12-02",
+              "present": true,
+              "sha256": "1817756f544cc7b99c0d494f5a8cce0504359aa09e8091da610aea73ee3826df",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
             "B": {
               "day": 8,
               "member": "B",
@@ -1741,7 +2136,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 8,
             "B": 8,
             "C": 8,
             "D": 0
@@ -1753,6 +2148,22 @@
           "day": 11,
           "date": "2026-12-03",
           "entries": {
+            "A": {
+              "day": 9,
+              "member": "A",
+              "path": "docs/sprint-02/report-templates/Day09-A.md",
+              "date": "2026-12-03",
+              "present": true,
+              "sha256": "9feceb52e30be30f0bbee9c9a0ed56ee1041413431dcc5b3ff9b023daac039f0",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
             "B": {
               "day": 9,
               "member": "B",
@@ -1787,7 +2198,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 9,
             "B": 9,
             "C": 9,
             "D": 0
@@ -1817,7 +2228,7 @@
             }
           },
           "active_days": {
-            "A": 0,
+            "A": 9,
             "B": 10,
             "C": 9,
             "D": 0
@@ -1830,7 +2241,7 @@
           "date": "2026-12-05",
           "entries": {},
           "active_days": {
-            "A": 0,
+            "A": 9,
             "B": 10,
             "C": 9,
             "D": 0
@@ -1843,7 +2254,7 @@
           "date": "2026-12-06",
           "entries": {},
           "active_days": {
-            "A": 0,
+            "A": 9,
             "B": 10,
             "C": 9,
             "D": 0
@@ -1857,7 +2268,7 @@
         "complete_days": 0,
         "complete_dates": [],
         "member_days": {
-          "A": 0,
+          "A": 9,
           "B": 6,
           "C": 9,
           "D": 0
@@ -1895,16 +2306,6 @@
           "remaining_quality": "estimated",
           "spent_quality": "partial",
           "carried_tasks": [
-            "BETA-A01",
-            "BETA-A02",
-            "BETA-A03",
-            "BETA-A04",
-            "BETA-A05",
-            "BETA-A06",
-            "BETA-A07",
-            "BETA-A08",
-            "BETA-A09",
-            "BETA-A10",
             "BETA-D01",
             "BETA-D02",
             "BETA-D03",
@@ -1916,78 +2317,78 @@
             "BETA-D09",
             "BETA-D10"
           ],
-          "observed_remaining_tasks": 20,
+          "observed_remaining_tasks": 30,
           "eligible_tasks": 40,
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
-              "carried": true
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
+              "carried": false
             },
             {
               "id": "BETA-A02",
               "hours": 2,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A03",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A04",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A05",
               "hours": 2,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A06",
               "hours": 4,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A07",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A08",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A09",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A10",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-B01",
@@ -2201,7 +2602,6 @@
             }
           ],
           "excluded_members": [
-            "A",
             "D"
           ]
         },
@@ -2217,15 +2617,6 @@
           "spent_quality": "partial",
           "carried_tasks": [
             "BETA-A01",
-            "BETA-A02",
-            "BETA-A03",
-            "BETA-A04",
-            "BETA-A05",
-            "BETA-A06",
-            "BETA-A07",
-            "BETA-A08",
-            "BETA-A09",
-            "BETA-A10",
             "BETA-B01",
             "BETA-D01",
             "BETA-D02",
@@ -2238,78 +2629,78 @@
             "BETA-D09",
             "BETA-D10"
           ],
-          "observed_remaining_tasks": 19,
+          "observed_remaining_tasks": 28,
           "eligible_tasks": 40,
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
-              "carried": true
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
+              "carried": false
             },
             {
               "id": "BETA-A03",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A04",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A05",
               "hours": 2,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A06",
               "hours": 4,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A07",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A08",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A09",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A10",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-B01",
@@ -2523,7 +2914,6 @@
             }
           ],
           "excluded_members": [
-            "A",
             "D"
           ]
         },
@@ -2540,14 +2930,6 @@
           "carried_tasks": [
             "BETA-A01",
             "BETA-A02",
-            "BETA-A03",
-            "BETA-A04",
-            "BETA-A05",
-            "BETA-A06",
-            "BETA-A07",
-            "BETA-A08",
-            "BETA-A09",
-            "BETA-A10",
             "BETA-B01",
             "BETA-B02",
             "BETA-B03",
@@ -2571,78 +2953,78 @@
             "BETA-D09",
             "BETA-D10"
           ],
-          "observed_remaining_tasks": 8,
+          "observed_remaining_tasks": 16,
           "eligible_tasks": 40,
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
-              "carried": true
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
+              "carried": false
             },
             {
               "id": "BETA-A04",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A05",
               "hours": 2,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A06",
               "hours": 4,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A07",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A08",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A09",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A10",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-B01",
@@ -2856,7 +3238,6 @@
             }
           ],
           "excluded_members": [
-            "A",
             "B",
             "D"
           ]
@@ -2875,13 +3256,6 @@
             "BETA-A01",
             "BETA-A02",
             "BETA-A03",
-            "BETA-A04",
-            "BETA-A05",
-            "BETA-A06",
-            "BETA-A07",
-            "BETA-A08",
-            "BETA-A09",
-            "BETA-A10",
             "BETA-B01",
             "BETA-B02",
             "BETA-B03",
@@ -2905,78 +3279,78 @@
             "BETA-D09",
             "BETA-D10"
           ],
-          "observed_remaining_tasks": 8,
+          "observed_remaining_tasks": 15,
           "eligible_tasks": 40,
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
               "carried": true
             },
             {
               "id": "BETA-A04",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
-              "carried": true
+              "hours": 3.0,
+              "observed_day": 4,
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
+              "carried": false
             },
             {
               "id": "BETA-A05",
               "hours": 2,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A06",
               "hours": 4,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A07",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A08",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A09",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A10",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-B01",
@@ -3190,7 +3564,6 @@
             }
           ],
           "excluded_members": [
-            "A",
             "B",
             "D"
           ]
@@ -3201,21 +3574,15 @@
           "ideal_remaining": 148.0,
           "remaining_hours": 125.0,
           "reported_spent_hours": 26.0,
-          "reported_daily_spent": null,
-          "status": "carried",
-          "remaining_quality": "carried",
+          "reported_daily_spent": 0.0,
+          "status": "unverified",
+          "remaining_quality": "estimated",
           "spent_quality": "partial",
           "carried_tasks": [
             "BETA-A01",
             "BETA-A02",
             "BETA-A03",
             "BETA-A04",
-            "BETA-A05",
-            "BETA-A06",
-            "BETA-A07",
-            "BETA-A08",
-            "BETA-A09",
-            "BETA-A10",
             "BETA-B01",
             "BETA-B02",
             "BETA-B03",
@@ -3247,78 +3614,78 @@
             "BETA-D09",
             "BETA-D10"
           ],
-          "observed_remaining_tasks": 0,
+          "observed_remaining_tasks": 6,
           "eligible_tasks": 40,
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
               "carried": true
             },
             {
               "id": "BETA-A04",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 4,
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
               "carried": true
             },
             {
               "id": "BETA-A05",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
-              "carried": true
+              "hours": 2.0,
+              "observed_day": 5,
+              "path": "docs/sprint-02/report-templates/Day05-A.md",
+              "carried": false
             },
             {
               "id": "BETA-A06",
               "hours": 4,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A07",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A08",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A09",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A10",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-B01",
@@ -3531,7 +3898,11 @@
               "carried": true
             }
           ],
-          "excluded_members": []
+          "excluded_members": [
+            "B",
+            "C",
+            "D"
+          ]
         },
         {
           "day": 6,
@@ -3590,37 +3961,37 @@
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
               "carried": true
             },
             {
               "id": "BETA-A04",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 4,
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
               "carried": true
             },
             {
               "id": "BETA-A05",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 5,
+              "path": "docs/sprint-02/report-templates/Day05-A.md",
               "carried": true
             },
             {
@@ -3921,37 +4292,37 @@
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
               "carried": true
             },
             {
               "id": "BETA-A04",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 4,
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
               "carried": true
             },
             {
               "id": "BETA-A05",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 5,
+              "path": "docs/sprint-02/report-templates/Day05-A.md",
               "carried": true
             },
             {
@@ -4222,11 +4593,6 @@
             "BETA-A03",
             "BETA-A04",
             "BETA-A05",
-            "BETA-A06",
-            "BETA-A07",
-            "BETA-A08",
-            "BETA-A09",
-            "BETA-A10",
             "BETA-B01",
             "BETA-B02",
             "BETA-C01",
@@ -4245,78 +4611,78 @@
             "BETA-D09",
             "BETA-D10"
           ],
-          "observed_remaining_tasks": 13,
+          "observed_remaining_tasks": 18,
           "eligible_tasks": 40,
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
               "carried": true
             },
             {
               "id": "BETA-A04",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 4,
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
               "carried": true
             },
             {
               "id": "BETA-A05",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 5,
+              "path": "docs/sprint-02/report-templates/Day05-A.md",
               "carried": true
             },
             {
               "id": "BETA-A06",
-              "hours": 4,
-              "observed_day": null,
-              "path": "sprint-plan.md",
-              "carried": true
+              "hours": 4.0,
+              "observed_day": 6,
+              "path": "docs/sprint-02/report-templates/Day06-A.md",
+              "carried": false
             },
             {
               "id": "BETA-A07",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A08",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A09",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A10",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-B01",
@@ -4530,7 +4896,6 @@
             }
           ],
           "excluded_members": [
-            "A",
             "D"
           ]
         },
@@ -4551,10 +4916,6 @@
             "BETA-A04",
             "BETA-A05",
             "BETA-A06",
-            "BETA-A07",
-            "BETA-A08",
-            "BETA-A09",
-            "BETA-A10",
             "BETA-B01",
             "BETA-B02",
             "BETA-B03",
@@ -4581,78 +4942,78 @@
             "BETA-D09",
             "BETA-D10"
           ],
-          "observed_remaining_tasks": 5,
+          "observed_remaining_tasks": 9,
           "eligible_tasks": 40,
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
               "carried": true
             },
             {
               "id": "BETA-A04",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 4,
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
               "carried": true
             },
             {
               "id": "BETA-A05",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 5,
+              "path": "docs/sprint-02/report-templates/Day05-A.md",
               "carried": true
             },
             {
               "id": "BETA-A06",
-              "hours": 4,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 4.0,
+              "observed_day": 6,
+              "path": "docs/sprint-02/report-templates/Day06-A.md",
               "carried": true
             },
             {
               "id": "BETA-A07",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
-              "carried": true
+              "hours": 3.0,
+              "observed_day": 7,
+              "path": "docs/sprint-02/report-templates/Day07-A.md",
+              "carried": false
             },
             {
               "id": "BETA-A08",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A09",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A10",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-B01",
@@ -4866,7 +5227,6 @@
             }
           ],
           "excluded_members": [
-            "A",
             "B",
             "D"
           ]
@@ -4889,9 +5249,6 @@
             "BETA-A05",
             "BETA-A06",
             "BETA-A07",
-            "BETA-A08",
-            "BETA-A09",
-            "BETA-A10",
             "BETA-B01",
             "BETA-B02",
             "BETA-B06",
@@ -4913,78 +5270,78 @@
             "BETA-D09",
             "BETA-D10"
           ],
-          "observed_remaining_tasks": 10,
+          "observed_remaining_tasks": 13,
           "eligible_tasks": 40,
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
               "carried": true
             },
             {
               "id": "BETA-A04",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 4,
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
               "carried": true
             },
             {
               "id": "BETA-A05",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 5,
+              "path": "docs/sprint-02/report-templates/Day05-A.md",
               "carried": true
             },
             {
               "id": "BETA-A06",
-              "hours": 4,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 4.0,
+              "observed_day": 6,
+              "path": "docs/sprint-02/report-templates/Day06-A.md",
               "carried": true
             },
             {
               "id": "BETA-A07",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 7,
+              "path": "docs/sprint-02/report-templates/Day07-A.md",
               "carried": true
             },
             {
               "id": "BETA-A08",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
-              "carried": true
+              "hours": 3.0,
+              "observed_day": 8,
+              "path": "docs/sprint-02/report-templates/Day08-A.md",
+              "carried": false
             },
             {
               "id": "BETA-A09",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-A10",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-B01",
@@ -5198,7 +5555,6 @@
             }
           ],
           "excluded_members": [
-            "A",
             "D"
           ]
         },
@@ -5221,8 +5577,6 @@
             "BETA-A06",
             "BETA-A07",
             "BETA-A08",
-            "BETA-A09",
-            "BETA-A10",
             "BETA-B01",
             "BETA-B02",
             "BETA-B06",
@@ -5246,78 +5600,78 @@
             "BETA-D09",
             "BETA-D10"
           ],
-          "observed_remaining_tasks": 8,
+          "observed_remaining_tasks": 10,
           "eligible_tasks": 40,
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
               "carried": true
             },
             {
               "id": "BETA-A04",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 4,
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
               "carried": true
             },
             {
               "id": "BETA-A05",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 5,
+              "path": "docs/sprint-02/report-templates/Day05-A.md",
               "carried": true
             },
             {
               "id": "BETA-A06",
-              "hours": 4,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 4.0,
+              "observed_day": 6,
+              "path": "docs/sprint-02/report-templates/Day06-A.md",
               "carried": true
             },
             {
               "id": "BETA-A07",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 7,
+              "path": "docs/sprint-02/report-templates/Day07-A.md",
               "carried": true
             },
             {
               "id": "BETA-A08",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 8,
+              "path": "docs/sprint-02/report-templates/Day08-A.md",
               "carried": true
             },
             {
               "id": "BETA-A09",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
-              "carried": true
+              "hours": 3.0,
+              "observed_day": 9,
+              "path": "docs/sprint-02/report-templates/Day09-A.md",
+              "carried": false
             },
             {
               "id": "BETA-A10",
               "hours": 3,
               "observed_day": null,
               "path": "sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "BETA-B01",
@@ -5531,7 +5885,6 @@
             }
           ],
           "excluded_members": [
-            "A",
             "D"
           ]
         },
@@ -5586,65 +5939,65 @@
           "remaining_sources": [
             {
               "id": "BETA-A01",
-              "hours": 6,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 6.0,
+              "observed_day": 1,
+              "path": "docs/sprint-02/report-templates/Day01-A.md",
               "carried": true
             },
             {
               "id": "BETA-A02",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 2,
+              "path": "docs/sprint-02/report-templates/Day02-A.md",
               "carried": true
             },
             {
               "id": "BETA-A03",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 3,
+              "path": "docs/sprint-02/report-templates/Day03-A.md",
               "carried": true
             },
             {
               "id": "BETA-A04",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 4,
+              "path": "docs/sprint-02/report-templates/Day04-A.md",
               "carried": true
             },
             {
               "id": "BETA-A05",
-              "hours": 2,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 2.0,
+              "observed_day": 5,
+              "path": "docs/sprint-02/report-templates/Day05-A.md",
               "carried": true
             },
             {
               "id": "BETA-A06",
-              "hours": 4,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 4.0,
+              "observed_day": 6,
+              "path": "docs/sprint-02/report-templates/Day06-A.md",
               "carried": true
             },
             {
               "id": "BETA-A07",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 7,
+              "path": "docs/sprint-02/report-templates/Day07-A.md",
               "carried": true
             },
             {
               "id": "BETA-A08",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 8,
+              "path": "docs/sprint-02/report-templates/Day08-A.md",
               "carried": true
             },
             {
               "id": "BETA-A09",
-              "hours": 3,
-              "observed_day": null,
-              "path": "sprint-plan.md",
+              "hours": 3.0,
+              "observed_day": 9,
+              "path": "docs/sprint-02/report-templates/Day09-A.md",
               "carried": true
             },
             {
@@ -5908,6 +6261,22 @@
         {
           "day": 1,
           "date": "2026-11-23",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day01-A.md",
+          "present": true,
+          "sha256": "a84e71ea5bbd047ba5abbcf635bcf932274890886c01858a4cebec494eb488dd",
+          "valid": true,
+          "expected_task_count": 10,
+          "submitted_task_count": 1,
+          "remaining_task_count": 10,
+          "spent_task_count": 10,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 1,
+          "date": "2026-11-23",
           "member": "B",
           "path": "docs/sprint-02/report-templates/Day01-B.md",
           "present": true,
@@ -5928,6 +6297,22 @@
           "path": "docs/sprint-02/report-templates/Day01-C.md",
           "present": true,
           "sha256": "d763321c6cc9fb6fe1a81d9234600776c59f34aa3ec6a98d7fd4491f92c04ebb",
+          "valid": true,
+          "expected_task_count": 10,
+          "submitted_task_count": 1,
+          "remaining_task_count": 10,
+          "spent_task_count": 10,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 2,
+          "date": "2026-11-24",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day02-A.md",
+          "present": true,
+          "sha256": "df4e59b30a89ba3e762f6efffc906accc575c970a589a8d6b0350e01f216dba0",
           "valid": true,
           "expected_task_count": 10,
           "submitted_task_count": 1,
@@ -5972,10 +6357,42 @@
         {
           "day": 3,
           "date": "2026-11-25",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day03-A.md",
+          "present": true,
+          "sha256": "0953ebda9d32201b8167064e5565e879b0d24d559b3f25fda232fc9bdabf92fa",
+          "valid": true,
+          "expected_task_count": 10,
+          "submitted_task_count": 1,
+          "remaining_task_count": 10,
+          "spent_task_count": 10,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 3,
+          "date": "2026-11-25",
           "member": "C",
           "path": "docs/sprint-02/report-templates/Day03-C.md",
           "present": true,
           "sha256": "0d1624ffabbcd6a09caaebaae05a0b618363e28992d358a99de4e2bf0fc5f25b",
+          "valid": true,
+          "expected_task_count": 10,
+          "submitted_task_count": 1,
+          "remaining_task_count": 10,
+          "spent_task_count": 10,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 4,
+          "date": "2026-11-26",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day04-A.md",
+          "present": true,
+          "sha256": "f2179771699caaf5d477a1a15c63524f4a80f1f49a057f10dc4a66d82648fc3e",
           "valid": true,
           "expected_task_count": 10,
           "submitted_task_count": 1,
@@ -6003,6 +6420,22 @@
         },
         {
           "day": 5,
+          "date": "2026-11-27",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day05-A.md",
+          "present": true,
+          "sha256": "728c32560affc5a187886054a5c9a4b05e7e2a4a96d2021723588660eb9f8f8e",
+          "valid": true,
+          "expected_task_count": 10,
+          "submitted_task_count": 1,
+          "remaining_task_count": 10,
+          "spent_task_count": 10,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 5,
           "date": "2026-11-29",
           "member": "C",
           "path": "docs/sprint-02/report-templates/Day05-C.md",
@@ -6011,6 +6444,22 @@
           "valid": false,
           "expected_task_count": 10,
           "submitted_task_count": 2,
+          "remaining_task_count": 10,
+          "spent_task_count": 10,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 6,
+          "date": "2026-11-30",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day06-A.md",
+          "present": true,
+          "sha256": "801b1d77a85953f94617f975b9827a08c25f5c4b126df8f78ad04a0813e8e768",
+          "valid": true,
+          "expected_task_count": 10,
+          "submitted_task_count": 1,
           "remaining_task_count": 10,
           "spent_task_count": 10,
           "excluded_tasks": [],
@@ -6052,6 +6501,22 @@
         {
           "day": 7,
           "date": "2026-12-01",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day07-A.md",
+          "present": true,
+          "sha256": "1e34c6cc2f49f181249d18711a91aef5643aabf99992f725e79b730e2ff08c53",
+          "valid": true,
+          "expected_task_count": 10,
+          "submitted_task_count": 1,
+          "remaining_task_count": 10,
+          "spent_task_count": 10,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 7,
+          "date": "2026-12-01",
           "member": "C",
           "path": "docs/sprint-02/report-templates/Day07-C.md",
           "present": true,
@@ -6059,6 +6524,22 @@
           "valid": true,
           "expected_task_count": 10,
           "submitted_task_count": 2,
+          "remaining_task_count": 10,
+          "spent_task_count": 10,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 8,
+          "date": "2026-12-02",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day08-A.md",
+          "present": true,
+          "sha256": "1817756f544cc7b99c0d494f5a8cce0504359aa09e8091da610aea73ee3826df",
+          "valid": true,
+          "expected_task_count": 10,
+          "submitted_task_count": 1,
           "remaining_task_count": 10,
           "spent_task_count": 10,
           "excluded_tasks": [],
@@ -6089,6 +6570,22 @@
           "present": true,
           "sha256": "34a0d7761de6496302bdba87a909ec228cd469c1ee7936ca723635a8a7565539",
           "valid": false,
+          "expected_task_count": 10,
+          "submitted_task_count": 1,
+          "remaining_task_count": 10,
+          "spent_task_count": 10,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 9,
+          "date": "2026-12-03",
+          "member": "A",
+          "path": "docs/sprint-02/report-templates/Day09-A.md",
+          "present": true,
+          "sha256": "9feceb52e30be30f0bbee9c9a0ed56ee1041413431dcc5b3ff9b023daac039f0",
+          "valid": true,
           "expected_task_count": 10,
           "submitted_task_count": 1,
           "remaining_task_count": 10,
@@ -6430,8 +6927,8 @@
       ],
       "display_plan_verified": true,
       "display_notes": [],
-      "fetched_at_utc": "2026-12-04T02:40:50.820772+00:00",
-      "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
+      "fetched_at_utc": "2026-12-04T03:16:58.198559+00:00",
+      "generated_at_utc": "2026-12-04T03:18:09.665176+00:00"
     },
     {
       "id": "fallrainme",
@@ -6745,8 +7242,8 @@
       ],
       "display_tasks": [],
       "display_notes": [],
-      "fetched_at_utc": "2026-12-04T02:40:47.864408+00:00",
-      "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
+      "fetched_at_utc": "2026-12-04T03:16:55.264128+00:00",
+      "generated_at_utc": "2026-12-04T03:18:09.665176+00:00"
     },
     {
       "id": "littlewells",
@@ -6764,7 +7261,7 @@
       },
       "schema_version": 1,
       "as_of": "2026-12-04",
-      "snapshot": "cc7930fb32cab6891887c8490bf53c4d9db26a9a",
+      "snapshot": "0496090db29c402e534a529e61d80a867ff85be8",
       "issues": [
         {
           "severity": "warning",
@@ -6972,6 +7469,96 @@
           "task": "",
           "path": "Sprint/daily-scrum/Day07-B.md",
           "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 8,
+          "member": "A",
+          "task": "",
+          "path": "Sprint/daily-scrum/Day08-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 8,
+          "member": "A",
+          "task": "T04",
+          "path": "Sprint/daily-scrum/Day08-A.md",
+          "message": "证据路径 evidence/T04.md 已按仓库路径 Sprint/evidence/T04.md 核验。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 8,
+          "member": "B",
+          "task": "",
+          "path": "Sprint/daily-scrum/Day08-B.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 8,
+          "member": "B",
+          "task": "T09",
+          "path": "Sprint/daily-scrum/Day08-B.md",
+          "message": "证据路径 evidence/T09.md 已按仓库路径 Sprint/evidence/T09.md 核验。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 9,
+          "member": "A",
+          "task": "",
+          "path": "Sprint/daily-scrum/Day09-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 9,
+          "member": "B",
+          "task": "",
+          "path": "Sprint/daily-scrum/Day09-B.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 10,
+          "member": "A",
+          "task": "",
+          "path": "Sprint/daily-scrum/Day10-A.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 10,
+          "member": "A",
+          "task": "T05",
+          "path": "Sprint/daily-scrum/Day10-A.md",
+          "message": "证据路径 evidence/T05.md 已按仓库路径 Sprint/evidence/T05.md 核验。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_MARKDOWN_TABLE",
+          "day": 10,
+          "member": "B",
+          "task": "",
+          "path": "Sprint/daily-scrum/Day10-B.md",
+          "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+        },
+        {
+          "severity": "warning",
+          "code": "FORMAT_EVIDENCE_PATH",
+          "day": 10,
+          "member": "B",
+          "task": "T10",
+          "path": "Sprint/daily-scrum/Day10-B.md",
+          "message": "证据路径 evidence/T10.md 已按仓库路径 Sprint/evidence/T10.md 核验。"
         }
       ],
       "series": [
@@ -7078,31 +7665,31 @@
         {
           "day": 10,
           "date": "2026-12-02",
-          "ideal_remaining": 12.0,
-          "actual_remaining": 12.0,
-          "actual_spent": 28.0,
-          "daily_spent": null,
-          "status": "no_submission",
+          "ideal_remaining": 8.0,
+          "actual_remaining": 8.0,
+          "actual_spent": 32.0,
+          "daily_spent": 4.0,
+          "status": "complete",
           "missing_members": []
         },
         {
           "day": 11,
           "date": "2026-12-03",
-          "ideal_remaining": 12.0,
-          "actual_remaining": 12.0,
-          "actual_spent": 28.0,
-          "daily_spent": null,
-          "status": "no_submission",
+          "ideal_remaining": 4.0,
+          "actual_remaining": 4.0,
+          "actual_spent": 36.0,
+          "daily_spent": 4.0,
+          "status": "complete",
           "missing_members": []
         },
         {
           "day": 12,
           "date": "2026-12-04",
-          "ideal_remaining": 12.0,
-          "actual_remaining": 12.0,
-          "actual_spent": 28.0,
-          "daily_spent": null,
-          "status": "no_submission",
+          "ideal_remaining": 0.0,
+          "actual_remaining": 0.0,
+          "actual_spent": 40.0,
+          "daily_spent": 4.0,
+          "status": "complete",
           "missing_members": []
         },
         {
@@ -7329,6 +7916,96 @@
           "path": "Sprint/daily-scrum/Day07-B.md",
           "valid": true,
           "sha256": "709e4fd8fc0685488681659cb6e965c25f392a95e0b5c7e4843e9db89bad4989",
+          "expected_task_count": 5,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 8,
+          "date": "2026-12-02",
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day08-A.md",
+          "valid": true,
+          "sha256": "4287b1b971726de47d552944b75c49a6999b5a1277ef01fe37d104e2d4340d1b",
+          "expected_task_count": 5,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 8,
+          "date": "2026-12-02",
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day08-B.md",
+          "valid": true,
+          "sha256": "a77889af2e603159b9252d39f70b4607c9d00d6c53d83a3fef901903d5ed488b",
+          "expected_task_count": 5,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 9,
+          "date": "2026-12-03",
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day09-A.md",
+          "valid": true,
+          "sha256": "4230568da2dc99fa772ade8a9bc905e629cd5dffe3a77fbac32eafd9780804bf",
+          "expected_task_count": 5,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 9,
+          "date": "2026-12-03",
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day09-B.md",
+          "valid": true,
+          "sha256": "2105070cdaa6dda22a262a94fe3d44e7f5fc5c86140fee346232e5a210348afd",
+          "expected_task_count": 5,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 10,
+          "date": "2026-12-04",
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day10-A.md",
+          "valid": true,
+          "sha256": "6cb3e9694397570c019952772063df399005e058f83982f700aa05fe1ab1738d",
+          "expected_task_count": 5,
+          "present": true,
+          "parsed": true,
+          "submitted_task_count": 1,
+          "format_repairs": [
+            "FORMAT_MARKDOWN_TABLE"
+          ]
+        },
+        {
+          "day": 10,
+          "date": "2026-12-04",
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day10-B.md",
+          "valid": true,
+          "sha256": "e16cebe8041b5aeef5c832a12dc2c8d9b0c87d30e2720a4406809f68c74fd8ed",
           "expected_task_count": 5,
           "present": true,
           "parsed": true,
@@ -7765,34 +8442,133 @@
         {
           "day": 10,
           "date": "2026-12-02",
-          "entries": {},
-          "active_days": {
-            "A": 7,
-            "B": 7
+          "entries": {
+            "A": {
+              "day": 8,
+              "member": "A",
+              "path": "Sprint/daily-scrum/Day08-A.md",
+              "date": "2026-12-02",
+              "present": true,
+              "sha256": "4287b1b971726de47d552944b75c49a6999b5a1277ef01fe37d104e2d4340d1b",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
+            "B": {
+              "day": 8,
+              "member": "B",
+              "path": "Sprint/daily-scrum/Day08-B.md",
+              "date": "2026-12-02",
+              "present": true,
+              "sha256": "a77889af2e603159b9252d39f70b4607c9d00d6c53d83a3fef901903d5ed488b",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            }
           },
-          "reference_day": 7,
+          "active_days": {
+            "A": 8,
+            "B": 8
+          },
+          "reference_day": 8,
           "rejected_members": []
         },
         {
           "day": 11,
           "date": "2026-12-03",
-          "entries": {},
-          "active_days": {
-            "A": 7,
-            "B": 7
+          "entries": {
+            "A": {
+              "day": 9,
+              "member": "A",
+              "path": "Sprint/daily-scrum/Day09-A.md",
+              "date": "2026-12-03",
+              "present": true,
+              "sha256": "4230568da2dc99fa772ade8a9bc905e629cd5dffe3a77fbac32eafd9780804bf",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
+            "B": {
+              "day": 9,
+              "member": "B",
+              "path": "Sprint/daily-scrum/Day09-B.md",
+              "date": "2026-12-03",
+              "present": true,
+              "sha256": "2105070cdaa6dda22a262a94fe3d44e7f5fc5c86140fee346232e5a210348afd",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            }
           },
-          "reference_day": 7,
+          "active_days": {
+            "A": 9,
+            "B": 9
+          },
+          "reference_day": 9,
           "rejected_members": []
         },
         {
           "day": 12,
           "date": "2026-12-04",
-          "entries": {},
-          "active_days": {
-            "A": 7,
-            "B": 7
+          "entries": {
+            "A": {
+              "day": 10,
+              "member": "A",
+              "path": "Sprint/daily-scrum/Day10-A.md",
+              "date": "2026-12-04",
+              "present": true,
+              "sha256": "6cb3e9694397570c019952772063df399005e058f83982f700aa05fe1ab1738d",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            },
+            "B": {
+              "day": 10,
+              "member": "B",
+              "path": "Sprint/daily-scrum/Day10-B.md",
+              "date": "2026-12-04",
+              "present": true,
+              "sha256": "e16cebe8041b5aeef5c832a12dc2c8d9b0c87d30e2720a4406809f68c74fd8ed",
+              "valid": false,
+              "expected_task_count": 0,
+              "submitted_task_count": 1,
+              "remaining_task_count": 0,
+              "spent_task_count": 0,
+              "excluded_tasks": [],
+              "exclusion_reason": "",
+              "filename_repairs": []
+            }
           },
-          "reference_day": 7,
+          "active_days": {
+            "A": 10,
+            "B": 10
+          },
+          "reference_day": 10,
           "rejected_members": []
         },
         {
@@ -7800,10 +8576,10 @@
           "date": "2026-12-05",
           "entries": {},
           "active_days": {
-            "A": 7,
-            "B": 7
+            "A": 10,
+            "B": 10
           },
-          "reference_day": 7,
+          "reference_day": 10,
           "rejected_members": []
         },
         {
@@ -7811,16 +8587,16 @@
           "date": "2026-12-06",
           "entries": {},
           "active_days": {
-            "A": 7,
-            "B": 7
+            "A": 10,
+            "B": 10
           },
-          "reference_day": 7,
+          "reference_day": 10,
           "rejected_members": []
         }
       ],
       "submission_progress": {
         "required_days": 10,
-        "complete_days": 7,
+        "complete_days": 10,
         "complete_dates": [
           "2026-11-23",
           "2026-11-24",
@@ -7828,15 +8604,18 @@
           "2026-11-26",
           "2026-11-27",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
         ],
         "member_days": {
-          "A": 7,
-          "B": 7
+          "A": 10,
+          "B": 10
         },
         "deadline": "2026-12-06",
         "deadline_reached": false,
-        "status": "in_progress"
+        "status": "met"
       },
       "plan_sha256": "fbb7efa2ec6ab768c78f01e48c6fd5135edf3f4c22413d79018f92ab654373c8",
       "display_series": [
@@ -8684,26 +9463,22 @@
         {
           "day": 10,
           "date": "2026-12-02",
-          "ideal_remaining": 12.0,
-          "remaining_hours": 12.0,
-          "reported_spent_hours": 28.0,
-          "reported_daily_spent": null,
-          "status": "carried",
-          "remaining_quality": "carried",
+          "ideal_remaining": 8.0,
+          "remaining_hours": 8.0,
+          "reported_spent_hours": 32.0,
+          "reported_daily_spent": 4.0,
+          "status": "verified",
+          "remaining_quality": "estimated",
           "spent_quality": "reported",
           "carried_tasks": [
             "T01",
             "T02",
             "T03",
-            "T04",
-            "T05",
             "T06",
             "T07",
-            "T08",
-            "T09",
-            "T10"
+            "T08"
           ],
-          "observed_remaining_tasks": 0,
+          "observed_remaining_tasks": 4,
           "eligible_tasks": 10,
           "remaining_sources": [
             {
@@ -8729,17 +9504,17 @@
             },
             {
               "id": "T04",
-              "hours": 2.0,
-              "observed_day": 7,
-              "path": "Sprint/daily-scrum/Day07-A.md",
-              "carried": true
+              "hours": 0.0,
+              "observed_day": 8,
+              "path": "Sprint/daily-scrum/Day08-A.md",
+              "carried": false
             },
             {
               "id": "T05",
               "hours": 4,
               "observed_day": null,
               "path": "Sprint/sprint-plan.md",
-              "carried": true
+              "carried": false
             },
             {
               "id": "T06",
@@ -8764,17 +9539,17 @@
             },
             {
               "id": "T09",
-              "hours": 2.0,
-              "observed_day": 7,
-              "path": "Sprint/daily-scrum/Day07-B.md",
-              "carried": true
+              "hours": 0.0,
+              "observed_day": 8,
+              "path": "Sprint/daily-scrum/Day08-B.md",
+              "carried": false
             },
             {
               "id": "T10",
               "hours": 4,
               "observed_day": null,
               "path": "Sprint/sprint-plan.md",
-              "carried": true
+              "carried": false
             }
           ],
           "excluded_members": []
@@ -8782,26 +9557,24 @@
         {
           "day": 11,
           "date": "2026-12-03",
-          "ideal_remaining": 12.0,
-          "remaining_hours": 12.0,
-          "reported_spent_hours": 28.0,
-          "reported_daily_spent": null,
-          "status": "carried",
-          "remaining_quality": "carried",
+          "ideal_remaining": 4.0,
+          "remaining_hours": 4.0,
+          "reported_spent_hours": 36.0,
+          "reported_daily_spent": 4.0,
+          "status": "verified",
+          "remaining_quality": "estimated",
           "spent_quality": "reported",
           "carried_tasks": [
             "T01",
             "T02",
             "T03",
             "T04",
-            "T05",
             "T06",
             "T07",
             "T08",
-            "T09",
-            "T10"
+            "T09"
           ],
-          "observed_remaining_tasks": 0,
+          "observed_remaining_tasks": 2,
           "eligible_tasks": 10,
           "remaining_sources": [
             {
@@ -8827,17 +9600,17 @@
             },
             {
               "id": "T04",
-              "hours": 2.0,
-              "observed_day": 7,
-              "path": "Sprint/daily-scrum/Day07-A.md",
+              "hours": 0.0,
+              "observed_day": 8,
+              "path": "Sprint/daily-scrum/Day08-A.md",
               "carried": true
             },
             {
               "id": "T05",
-              "hours": 4,
-              "observed_day": null,
-              "path": "Sprint/sprint-plan.md",
-              "carried": true
+              "hours": 2.0,
+              "observed_day": 9,
+              "path": "Sprint/daily-scrum/Day09-A.md",
+              "carried": false
             },
             {
               "id": "T06",
@@ -8862,17 +9635,17 @@
             },
             {
               "id": "T09",
-              "hours": 2.0,
-              "observed_day": 7,
-              "path": "Sprint/daily-scrum/Day07-B.md",
+              "hours": 0.0,
+              "observed_day": 8,
+              "path": "Sprint/daily-scrum/Day08-B.md",
               "carried": true
             },
             {
               "id": "T10",
-              "hours": 4,
-              "observed_day": null,
-              "path": "Sprint/sprint-plan.md",
-              "carried": true
+              "hours": 2.0,
+              "observed_day": 9,
+              "path": "Sprint/daily-scrum/Day09-B.md",
+              "carried": false
             }
           ],
           "excluded_members": []
@@ -8880,26 +9653,24 @@
         {
           "day": 12,
           "date": "2026-12-04",
-          "ideal_remaining": 12.0,
-          "remaining_hours": 12.0,
-          "reported_spent_hours": 28.0,
-          "reported_daily_spent": null,
-          "status": "carried",
-          "remaining_quality": "carried",
+          "ideal_remaining": 0.0,
+          "remaining_hours": 0.0,
+          "reported_spent_hours": 40.0,
+          "reported_daily_spent": 4.0,
+          "status": "verified",
+          "remaining_quality": "estimated",
           "spent_quality": "reported",
           "carried_tasks": [
             "T01",
             "T02",
             "T03",
             "T04",
-            "T05",
             "T06",
             "T07",
             "T08",
-            "T09",
-            "T10"
+            "T09"
           ],
-          "observed_remaining_tasks": 0,
+          "observed_remaining_tasks": 2,
           "eligible_tasks": 10,
           "remaining_sources": [
             {
@@ -8925,17 +9696,17 @@
             },
             {
               "id": "T04",
-              "hours": 2.0,
-              "observed_day": 7,
-              "path": "Sprint/daily-scrum/Day07-A.md",
+              "hours": 0.0,
+              "observed_day": 8,
+              "path": "Sprint/daily-scrum/Day08-A.md",
               "carried": true
             },
             {
               "id": "T05",
-              "hours": 4,
-              "observed_day": null,
-              "path": "Sprint/sprint-plan.md",
-              "carried": true
+              "hours": 0.0,
+              "observed_day": 10,
+              "path": "Sprint/daily-scrum/Day10-A.md",
+              "carried": false
             },
             {
               "id": "T06",
@@ -8960,17 +9731,17 @@
             },
             {
               "id": "T09",
-              "hours": 2.0,
-              "observed_day": 7,
-              "path": "Sprint/daily-scrum/Day07-B.md",
+              "hours": 0.0,
+              "observed_day": 8,
+              "path": "Sprint/daily-scrum/Day08-B.md",
               "carried": true
             },
             {
               "id": "T10",
-              "hours": 4,
-              "observed_day": null,
-              "path": "Sprint/sprint-plan.md",
-              "carried": true
+              "hours": 0.0,
+              "observed_day": 10,
+              "path": "Sprint/daily-scrum/Day10-B.md",
+              "carried": false
             }
           ],
           "excluded_members": []
@@ -9232,6 +10003,102 @@
           "excluded_tasks": [],
           "exclusion_reason": "",
           "parsed": true
+        },
+        {
+          "day": 8,
+          "date": "2026-12-02",
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day08-A.md",
+          "present": true,
+          "sha256": "4287b1b971726de47d552944b75c49a6999b5a1277ef01fe37d104e2d4340d1b",
+          "valid": true,
+          "expected_task_count": 5,
+          "submitted_task_count": 1,
+          "remaining_task_count": 5,
+          "spent_task_count": 5,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 8,
+          "date": "2026-12-02",
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day08-B.md",
+          "present": true,
+          "sha256": "a77889af2e603159b9252d39f70b4607c9d00d6c53d83a3fef901903d5ed488b",
+          "valid": true,
+          "expected_task_count": 5,
+          "submitted_task_count": 1,
+          "remaining_task_count": 5,
+          "spent_task_count": 5,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 9,
+          "date": "2026-12-03",
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day09-A.md",
+          "present": true,
+          "sha256": "4230568da2dc99fa772ade8a9bc905e629cd5dffe3a77fbac32eafd9780804bf",
+          "valid": true,
+          "expected_task_count": 5,
+          "submitted_task_count": 1,
+          "remaining_task_count": 5,
+          "spent_task_count": 5,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 9,
+          "date": "2026-12-03",
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day09-B.md",
+          "present": true,
+          "sha256": "2105070cdaa6dda22a262a94fe3d44e7f5fc5c86140fee346232e5a210348afd",
+          "valid": true,
+          "expected_task_count": 5,
+          "submitted_task_count": 1,
+          "remaining_task_count": 5,
+          "spent_task_count": 5,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 10,
+          "date": "2026-12-04",
+          "member": "A",
+          "path": "Sprint/daily-scrum/Day10-A.md",
+          "present": true,
+          "sha256": "6cb3e9694397570c019952772063df399005e058f83982f700aa05fe1ab1738d",
+          "valid": true,
+          "expected_task_count": 5,
+          "submitted_task_count": 1,
+          "remaining_task_count": 5,
+          "spent_task_count": 5,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
+        },
+        {
+          "day": 10,
+          "date": "2026-12-04",
+          "member": "B",
+          "path": "Sprint/daily-scrum/Day10-B.md",
+          "present": true,
+          "sha256": "e16cebe8041b5aeef5c832a12dc2c8d9b0c87d30e2720a4406809f68c74fd8ed",
+          "valid": true,
+          "expected_task_count": 5,
+          "submitted_task_count": 1,
+          "remaining_task_count": 5,
+          "spent_task_count": 5,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "parsed": true
         }
       ],
       "display_tasks": [
@@ -9308,8 +10175,8 @@
       ],
       "display_plan_verified": true,
       "display_notes": [],
-      "fetched_at_utc": "2026-12-04T02:40:46.401888+00:00",
-      "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
+      "fetched_at_utc": "2026-12-04T03:16:55.142509+00:00",
+      "generated_at_utc": "2026-12-04T03:18:09.665176+00:00"
     },
     {
       "id": "deskagent",
@@ -12866,8 +13733,8 @@
       ],
       "display_plan_verified": true,
       "display_notes": [],
-      "fetched_at_utc": "2026-12-04T02:41:05.547797+00:00",
-      "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
+      "fetched_at_utc": "2026-12-04T03:17:14.573898+00:00",
+      "generated_at_utc": "2026-12-04T03:18:09.665176+00:00"
     },
     {
       "id": "here",
@@ -18334,8 +19201,8 @@
       ],
       "display_plan_verified": true,
       "display_notes": [],
-      "fetched_at_utc": "2026-12-04T02:41:13.544931+00:00",
-      "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
+      "fetched_at_utc": "2026-12-04T03:17:17.059534+00:00",
+      "generated_at_utc": "2026-12-04T03:18:09.665176+00:00"
     },
     {
       "id": "kitbot",
@@ -25559,8 +26426,8 @@
       ],
       "display_plan_verified": true,
       "display_notes": [],
-      "fetched_at_utc": "2026-12-04T02:41:59.167960+00:00",
-      "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
+      "fetched_at_utc": "2026-12-04T03:18:04.534568+00:00",
+      "generated_at_utc": "2026-12-04T03:18:09.665176+00:00"
     },
     {
       "id": "utopia",
@@ -31380,8 +32247,8 @@
       ],
       "display_plan_verified": true,
       "display_notes": [],
-      "fetched_at_utc": "2026-12-04T02:41:30.896571+00:00",
-      "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
+      "fetched_at_utc": "2026-12-04T03:17:31.311993+00:00",
+      "generated_at_utc": "2026-12-04T03:18:09.665176+00:00"
     }
   ]
 }

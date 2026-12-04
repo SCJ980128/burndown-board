@@ -1,16 +1,16 @@
 ﻿day,date,ideal_remaining,actual_remaining,actual_spent,daily_spent,status,missing_members
 0,,148,148,0.0,0.0,baseline,
-1,2026-11-23,148.0,,,,incomplete,"A, B, D"
-2,2026-11-24,148.0,,,,incomplete,"A, C, D"
-3,2026-11-25,148.0,,,,incomplete,"A, B, D"
-4,2026-11-26,148.0,,,,incomplete,"A, B, C, D"
-5,2026-11-27,148.0,,,,no_submission,
+1,2026-11-23,148.0,,,,incomplete,"B, D"
+2,2026-11-24,148.0,,,,incomplete,"C, D"
+3,2026-11-25,148.0,,,,incomplete,"B, D"
+4,2026-11-26,148.0,,,,incomplete,"B, C, D"
+5,2026-11-27,148.0,,,,incomplete,"B, C, D"
 6,2026-11-28,148.0,,,,no_submission,
 7,2026-11-29,148.0,,,,incomplete,"A, B, C, D"
-8,2026-11-30,148.0,,,,incomplete,"A, D"
-9,2026-12-01,148.0,,,,incomplete,"A, B, D"
-10,2026-12-02,148.0,,,,incomplete,"A, B, C, D"
-11,2026-12-03,148.0,,,,incomplete,"A, B, C, D"
+8,2026-11-30,148.0,,,,incomplete,D
+9,2026-12-01,148.0,,,,incomplete,"B, D"
+10,2026-12-02,148.0,,,,incomplete,"B, C, D"
+11,2026-12-03,148.0,,,,incomplete,"B, C, D"
 12,2026-12-04,148.0,,,,incomplete,"A, B, C, D"
 13,2026-12-05,,,,,future,
 14,2026-12-06,,,,,future,
