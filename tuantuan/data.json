@@ -15,8 +15,8 @@
     "D": "董圣娇"
   },
   "schema_version": 1,
-  "as_of": "2026-11-29",
-  "snapshot": "95bbb852c23a3353247c8486007123da33339258",
+  "as_of": "2026-12-04",
+  "snapshot": "56cecfd90a71d6ff8907bcdcb90a3223968df9d1",
   "issues": [
     {
       "severity": "info",
@@ -26,15 +26,6 @@
       "member": "A",
       "task": "",
       "path": "docs/sprint-02/report-templates/Day01-A.md"
-    },
-    {
-      "severity": "info",
-      "code": "UNFILLED_TEMPLATE",
-      "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
-      "day": 1,
-      "member": "B",
-      "task": "",
-      "path": "docs/sprint-02/report-templates/Day01-B.md"
     },
     {
       "severity": "info",
@@ -71,6 +62,51 @@
       "member": "A",
       "task": "",
       "path": "docs/sprint-02/report-templates/Day04-A.md"
+    },
+    {
+      "severity": "info",
+      "code": "UNFILLED_TEMPLATE",
+      "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
+      "day": 5,
+      "member": "A",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day05-A.md"
+    },
+    {
+      "severity": "info",
+      "code": "UNFILLED_TEMPLATE",
+      "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
+      "day": 6,
+      "member": "A",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day06-A.md"
+    },
+    {
+      "severity": "info",
+      "code": "UNFILLED_TEMPLATE",
+      "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
+      "day": 7,
+      "member": "A",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day07-A.md"
+    },
+    {
+      "severity": "info",
+      "code": "UNFILLED_TEMPLATE",
+      "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
+      "day": 8,
+      "member": "A",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day08-A.md"
+    },
+    {
+      "severity": "info",
+      "code": "UNFILLED_TEMPLATE",
+      "message": "检测到尚未填写任务行的预建日报模板，暂不计入已提交日报。",
+      "day": 9,
+      "member": "A",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day09-A.md"
     },
     {
       "severity": "warning",
@@ -163,13 +199,31 @@
       "message": "2026-11-23 尚未见该成员日报，保留最近状态；不算每日缺交。"
     },
     {
-      "severity": "info",
-      "code": "PARTIAL_SUBMISSION",
-      "day": null,
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 1,
       "member": "B",
       "task": "",
-      "path": "",
-      "message": "2026-11-23 尚未见该成员日报，保留最近状态；不算每日缺交。"
+      "path": "docs/sprint-02/report-templates/Day01-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_DUPLICATE_TASK_MERGED",
+      "day": 1,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day01-B.md",
+      "message": "日报表格中同一任务（BETA-B01）拆分为多行，已自动累加今日投入并合并。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 1,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day01-B.md",
+      "message": "BETA-B01: 完成任务必须有证据及验证方式"
     },
     {
       "severity": "warning",
@@ -368,6 +422,267 @@
       "task": "",
       "path": "",
       "message": "2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "A",
+      "task": "",
+      "path": "",
+      "message": "2026-11-30 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 6,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day06-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_DUPLICATE_TASK_MERGED",
+      "day": 6,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day06-B.md",
+      "message": "日报表格中同一任务（BETA-B06）拆分为多行，已自动累加今日投入并合并。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 6,
+      "member": "C",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day06-C.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_DUPLICATE_TASK_MERGED",
+      "day": 6,
+      "member": "C",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day06-C.md",
+      "message": "日报表格中同一任务（BETA-C06）拆分为多行，已自动累加今日投入并合并。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "D",
+      "task": "",
+      "path": "",
+      "message": "2026-11-30 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "A",
+      "task": "",
+      "path": "",
+      "message": "2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "B",
+      "task": "",
+      "path": "",
+      "message": "2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 7,
+      "member": "C",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day07-C.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 7,
+      "member": "C",
+      "task": "BETA-C02",
+      "path": "docs/sprint-02/report-templates/Day07-C.md",
+      "message": "证据路径 ../../../evidence/TOUCH/C07-touch-game-integration-20261201.md 已按仓库路径 evidence/TOUCH/C07-touch-game-integration-20261201.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 7,
+      "member": "C",
+      "task": "BETA-C07",
+      "path": "docs/sprint-02/report-templates/Day07-C.md",
+      "message": "证据路径 ../../../evidence/TOUCH/C07-touch-game-integration-20261201.md 已按仓库路径 evidence/TOUCH/C07-touch-game-integration-20261201.md 核验。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "D",
+      "task": "",
+      "path": "",
+      "message": "2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "A",
+      "task": "",
+      "path": "",
+      "message": "2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 8,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day08-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 8,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day08-B.md",
+      "message": "BETA-B08: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 8,
+      "member": "C",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day08-C.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 8,
+      "member": "C",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day08-C.md",
+      "message": "BETA-C08: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "D",
+      "task": "",
+      "path": "",
+      "message": "2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "A",
+      "task": "",
+      "path": "",
+      "message": "2026-12-03 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 9,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day09-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 9,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day09-B.md",
+      "message": "BETA-B05: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 9,
+      "member": "C",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day09-C.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 9,
+      "member": "C",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day09-C.md",
+      "message": "BETA-C09: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "D",
+      "task": "",
+      "path": "",
+      "message": "2026-12-03 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "A",
+      "task": "",
+      "path": "",
+      "message": "2026-12-04 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 10,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day10-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 10,
+      "member": "B",
+      "task": "",
+      "path": "docs/sprint-02/report-templates/Day10-B.md",
+      "message": "BETA-B06: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "C",
+      "task": "",
+      "path": "",
+      "message": "2026-12-04 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "D",
+      "task": "",
+      "path": "",
+      "message": "2026-12-04 尚未见该成员日报，保留最近状态；不算每日缺交。"
     }
   ],
   "series": [
@@ -476,52 +791,74 @@
     {
       "day": 8,
       "date": "2026-11-30",
-      "ideal_remaining": null,
+      "ideal_remaining": 148.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "A",
+        "D"
+      ]
     },
     {
       "day": 9,
       "date": "2026-12-01",
-      "ideal_remaining": null,
+      "ideal_remaining": 148.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "A",
+        "B",
+        "D"
+      ]
     },
     {
       "day": 10,
       "date": "2026-12-02",
-      "ideal_remaining": null,
+      "ideal_remaining": 148.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
     },
     {
       "day": 11,
       "date": "2026-12-03",
-      "ideal_remaining": null,
+      "ideal_remaining": 148.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
     },
     {
       "day": 12,
       "date": "2026-12-04",
-      "ideal_remaining": null,
+      "ideal_remaining": 148.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
     },
     {
       "day": 13,
@@ -545,6 +882,22 @@
     }
   ],
   "reports": [
+    {
+      "day": 1,
+      "date": "2026-11-23",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day01-B.md",
+      "valid": false,
+      "sha256": "58f7e398cad242a57bd40ec27b3bd0569a45a2097a34e2198b82b1d116c8bf57",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE",
+        "FORMAT_DUPLICATE_TASK_MERGED"
+      ]
+    },
     {
       "day": 1,
       "date": "2026-11-23",
@@ -631,6 +984,128 @@
       "present": true,
       "parsed": true,
       "submitted_task_count": 2,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day06-B.md",
+      "valid": true,
+      "sha256": "a205809c30a945c51437af37da2bc2fa9d61a848719a409110bc680fc0d50f24",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE",
+        "FORMAT_DUPLICATE_TASK_MERGED"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "C",
+      "path": "docs/sprint-02/report-templates/Day06-C.md",
+      "valid": true,
+      "sha256": "b4d844c169d863de209e58df5970c295af01e555dc4ba80df5a9618e07a26042",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE",
+        "FORMAT_DUPLICATE_TASK_MERGED"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-01",
+      "member": "C",
+      "path": "docs/sprint-02/report-templates/Day07-C.md",
+      "valid": true,
+      "sha256": "f922cae9fca50ebfc6427c48f908027909a6d6a61d6de1192d337f6f5743d118",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 2,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-12-02",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day08-B.md",
+      "valid": false,
+      "sha256": "17f13de0711c08cb1878d00ea8163b7584a9277c8dc52f80c6f41cf58dd84601",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-12-02",
+      "member": "C",
+      "path": "docs/sprint-02/report-templates/Day08-C.md",
+      "valid": false,
+      "sha256": "34a0d7761de6496302bdba87a909ec228cd469c1ee7936ca723635a8a7565539",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2026-12-03",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day09-B.md",
+      "valid": false,
+      "sha256": "5cdae142269fbc7e81d92b94b286f59ccc56772c55eac84e9c7152eb7522abe3",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2026-12-03",
+      "member": "C",
+      "path": "docs/sprint-02/report-templates/Day09-C.md",
+      "valid": false,
+      "sha256": "09449bd2da0f21506af2cb5fceb6cb719ef951d2a4926a59faa1a5d77c1b15c4",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2026-12-04",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day10-B.md",
+      "valid": false,
+      "sha256": "38f5ebc44a48c21e06fcfa2bd59e00b80df1d3c8d48fa9d82676a42f07ba7f91",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
       "format_repairs": [
         "FORMAT_MARKDOWN_TABLE"
       ]
@@ -944,6 +1419,22 @@
       "day": 1,
       "date": "2026-11-23",
       "entries": {
+        "B": {
+          "day": 1,
+          "member": "B",
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
+          "date": "2026-11-23",
+          "present": true,
+          "sha256": "58f7e398cad242a57bd40ec27b3bd0569a45a2097a34e2198b82b1d116c8bf57",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
         "C": {
           "day": 1,
           "member": "C",
@@ -963,7 +1454,7 @@
       },
       "active_days": {
         "A": 0,
-        "B": 0,
+        "B": 1,
         "C": 1,
         "D": 0
       },
@@ -1135,11 +1626,44 @@
     {
       "day": 8,
       "date": "2026-11-30",
-      "entries": {},
+      "entries": {
+        "B": {
+          "day": 6,
+          "member": "B",
+          "path": "docs/sprint-02/report-templates/Day06-B.md",
+          "date": "2026-11-30",
+          "present": true,
+          "sha256": "a205809c30a945c51437af37da2bc2fa9d61a848719a409110bc680fc0d50f24",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "C": {
+          "day": 6,
+          "member": "C",
+          "path": "docs/sprint-02/report-templates/Day06-C.md",
+          "date": "2026-11-30",
+          "present": true,
+          "sha256": "b4d844c169d863de209e58df5970c295af01e555dc4ba80df5a9618e07a26042",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
       "active_days": {
         "A": 0,
-        "B": 2,
-        "C": 5,
+        "B": 6,
+        "C": 6,
         "D": 0
       },
       "reference_day": 0,
@@ -1148,11 +1672,28 @@
     {
       "day": 9,
       "date": "2026-12-01",
-      "entries": {},
+      "entries": {
+        "C": {
+          "day": 7,
+          "member": "C",
+          "path": "docs/sprint-02/report-templates/Day07-C.md",
+          "date": "2026-12-01",
+          "present": true,
+          "sha256": "f922cae9fca50ebfc6427c48f908027909a6d6a61d6de1192d337f6f5743d118",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 2,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
       "active_days": {
         "A": 0,
-        "B": 2,
-        "C": 5,
+        "B": 6,
+        "C": 7,
         "D": 0
       },
       "reference_day": 0,
@@ -1161,11 +1702,44 @@
     {
       "day": 10,
       "date": "2026-12-02",
-      "entries": {},
+      "entries": {
+        "B": {
+          "day": 8,
+          "member": "B",
+          "path": "docs/sprint-02/report-templates/Day08-B.md",
+          "date": "2026-12-02",
+          "present": true,
+          "sha256": "17f13de0711c08cb1878d00ea8163b7584a9277c8dc52f80c6f41cf58dd84601",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "C": {
+          "day": 8,
+          "member": "C",
+          "path": "docs/sprint-02/report-templates/Day08-C.md",
+          "date": "2026-12-02",
+          "present": true,
+          "sha256": "34a0d7761de6496302bdba87a909ec228cd469c1ee7936ca723635a8a7565539",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
       "active_days": {
         "A": 0,
-        "B": 2,
-        "C": 5,
+        "B": 8,
+        "C": 8,
         "D": 0
       },
       "reference_day": 0,
@@ -1174,11 +1748,44 @@
     {
       "day": 11,
       "date": "2026-12-03",
-      "entries": {},
+      "entries": {
+        "B": {
+          "day": 9,
+          "member": "B",
+          "path": "docs/sprint-02/report-templates/Day09-B.md",
+          "date": "2026-12-03",
+          "present": true,
+          "sha256": "5cdae142269fbc7e81d92b94b286f59ccc56772c55eac84e9c7152eb7522abe3",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "C": {
+          "day": 9,
+          "member": "C",
+          "path": "docs/sprint-02/report-templates/Day09-C.md",
+          "date": "2026-12-03",
+          "present": true,
+          "sha256": "09449bd2da0f21506af2cb5fceb6cb719ef951d2a4926a59faa1a5d77c1b15c4",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
       "active_days": {
         "A": 0,
-        "B": 2,
-        "C": 5,
+        "B": 9,
+        "C": 9,
         "D": 0
       },
       "reference_day": 0,
@@ -1187,11 +1794,28 @@
     {
       "day": 12,
       "date": "2026-12-04",
-      "entries": {},
+      "entries": {
+        "B": {
+          "day": 10,
+          "member": "B",
+          "path": "docs/sprint-02/report-templates/Day10-B.md",
+          "date": "2026-12-04",
+          "present": true,
+          "sha256": "38f5ebc44a48c21e06fcfa2bd59e00b80df1d3c8d48fa9d82676a42f07ba7f91",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
       "active_days": {
         "A": 0,
-        "B": 2,
-        "C": 5,
+        "B": 10,
+        "C": 9,
         "D": 0
       },
       "reference_day": 0,
@@ -1203,8 +1827,8 @@
       "entries": {},
       "active_days": {
         "A": 0,
-        "B": 2,
-        "C": 5,
+        "B": 10,
+        "C": 9,
         "D": 0
       },
       "reference_day": 0,
@@ -1216,8 +1840,8 @@
       "entries": {},
       "active_days": {
         "A": 0,
-        "B": 2,
-        "C": 5,
+        "B": 10,
+        "C": 9,
         "D": 0
       },
       "reference_day": 0,
@@ -1230,8 +1854,8 @@
     "complete_dates": [],
     "member_days": {
       "A": 0,
-      "B": 1,
-      "C": 5,
+      "B": 6,
+      "C": 9,
       "D": 0
     },
     "deadline": "2026-12-06",
@@ -1260,9 +1884,9 @@
       "day": 1,
       "date": "2026-11-23",
       "ideal_remaining": 148.0,
-      "remaining_hours": 144.0,
-      "reported_spent_hours": 6.0,
-      "reported_daily_spent": 6.0,
+      "remaining_hours": 138.0,
+      "reported_spent_hours": 12.0,
+      "reported_daily_spent": 12.0,
       "status": "unverified",
       "remaining_quality": "estimated",
       "spent_quality": "partial",
@@ -1277,16 +1901,6 @@
         "BETA-A08",
         "BETA-A09",
         "BETA-A10",
-        "BETA-B01",
-        "BETA-B02",
-        "BETA-B03",
-        "BETA-B04",
-        "BETA-B05",
-        "BETA-B06",
-        "BETA-B07",
-        "BETA-B08",
-        "BETA-B09",
-        "BETA-B10",
         "BETA-D01",
         "BETA-D02",
         "BETA-D03",
@@ -1298,7 +1912,7 @@
         "BETA-D09",
         "BETA-D10"
       ],
-      "observed_remaining_tasks": 10,
+      "observed_remaining_tasks": 20,
       "eligible_tasks": 40,
       "remaining_sources": [
         {
@@ -1373,73 +1987,73 @@
         },
         {
           "id": "BETA-B01",
-          "hours": 6,
-          "observed_day": null,
-          "path": "sprint-plan.md",
-          "carried": true
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
+          "carried": false
         },
         {
           "id": "BETA-B02",
           "hours": 4,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "BETA-B03",
           "hours": 4,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "BETA-B04",
           "hours": 4,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "BETA-B05",
           "hours": 2,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "BETA-B06",
           "hours": 5,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "BETA-B07",
           "hours": 3,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "BETA-B08",
           "hours": 4,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "BETA-B09",
           "hours": 4,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "BETA-B10",
           "hours": 2,
           "observed_day": null,
           "path": "sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "BETA-C01",
@@ -1584,7 +2198,6 @@
       ],
       "excluded_members": [
         "A",
-        "B",
         "D"
       ]
     },
@@ -1592,8 +2205,8 @@
       "day": 2,
       "date": "2026-11-24",
       "ideal_remaining": 148.0,
-      "remaining_hours": 138.0,
-      "reported_spent_hours": 12.0,
+      "remaining_hours": 132.0,
+      "reported_spent_hours": 18.0,
       "reported_daily_spent": 6.0,
       "status": "unverified",
       "remaining_quality": "estimated",
@@ -1609,6 +2222,7 @@
         "BETA-A08",
         "BETA-A09",
         "BETA-A10",
+        "BETA-B01",
         "BETA-D01",
         "BETA-D02",
         "BETA-D03",
@@ -1620,7 +2234,7 @@
         "BETA-D09",
         "BETA-D10"
       ],
-      "observed_remaining_tasks": 20,
+      "observed_remaining_tasks": 19,
       "eligible_tasks": 40,
       "remaining_sources": [
         {
@@ -1695,10 +2309,10 @@
         },
         {
           "id": "BETA-B01",
-          "hours": 6,
-          "observed_day": null,
-          "path": "sprint-plan.md",
-          "carried": false
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
+          "carried": true
         },
         {
           "id": "BETA-B02",
@@ -1913,8 +2527,8 @@
       "day": 3,
       "date": "2026-11-25",
       "ideal_remaining": 148.0,
-      "remaining_hours": 135.0,
-      "reported_spent_hours": 16.0,
+      "remaining_hours": 129.0,
+      "reported_spent_hours": 22.0,
       "reported_daily_spent": 4.0,
       "status": "unverified",
       "remaining_quality": "estimated",
@@ -2028,9 +2642,9 @@
         },
         {
           "id": "BETA-B01",
-          "hours": 6,
-          "observed_day": null,
-          "path": "sprint-plan.md",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
           "carried": true
         },
         {
@@ -2247,8 +2861,8 @@
       "day": 4,
       "date": "2026-11-26",
       "ideal_remaining": 148.0,
-      "remaining_hours": 131.0,
-      "reported_spent_hours": 20.0,
+      "remaining_hours": 125.0,
+      "reported_spent_hours": 26.0,
       "reported_daily_spent": 4.0,
       "status": "unverified",
       "remaining_quality": "estimated",
@@ -2362,9 +2976,9 @@
         },
         {
           "id": "BETA-B01",
-          "hours": 6,
-          "observed_day": null,
-          "path": "sprint-plan.md",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
           "carried": true
         },
         {
@@ -2581,8 +3195,8 @@
       "day": 5,
       "date": "2026-11-27",
       "ideal_remaining": 148.0,
-      "remaining_hours": 131.0,
-      "reported_spent_hours": 20.0,
+      "remaining_hours": 125.0,
+      "reported_spent_hours": 26.0,
       "reported_daily_spent": null,
       "status": "carried",
       "remaining_quality": "carried",
@@ -2704,9 +3318,9 @@
         },
         {
           "id": "BETA-B01",
-          "hours": 6,
-          "observed_day": null,
-          "path": "sprint-plan.md",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
           "carried": true
         },
         {
@@ -2919,8 +3533,8 @@
       "day": 6,
       "date": "2026-11-28",
       "ideal_remaining": 148.0,
-      "remaining_hours": 131.0,
-      "reported_spent_hours": 20.0,
+      "remaining_hours": 125.0,
+      "reported_spent_hours": 26.0,
       "reported_daily_spent": null,
       "status": "carried",
       "remaining_quality": "carried",
@@ -3042,9 +3656,9 @@
         },
         {
           "id": "BETA-B01",
-          "hours": 6,
-          "observed_day": null,
-          "path": "sprint-plan.md",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
           "carried": true
         },
         {
@@ -3257,8 +3871,8 @@
       "day": 7,
       "date": "2026-11-29",
       "ideal_remaining": 148.0,
-      "remaining_hours": 129.0,
-      "reported_spent_hours": 23.0,
+      "remaining_hours": 123.0,
+      "reported_spent_hours": 29.0,
       "reported_daily_spent": 3.0,
       "status": "unverified",
       "remaining_quality": "estimated",
@@ -3373,9 +3987,9 @@
         },
         {
           "id": "BETA-B01",
-          "hours": 6,
-          "observed_day": null,
-          "path": "sprint-plan.md",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
           "carried": true
         },
         {
@@ -3591,82 +4205,1667 @@
     {
       "day": 8,
       "date": "2026-11-30",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
+      "ideal_remaining": 148.0,
+      "remaining_hours": 115.0,
+      "reported_spent_hours": 39.0,
+      "reported_daily_spent": 10.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "BETA-A01",
+        "BETA-A02",
+        "BETA-A03",
+        "BETA-A04",
+        "BETA-A05",
+        "BETA-A06",
+        "BETA-A07",
+        "BETA-A08",
+        "BETA-A09",
+        "BETA-A10",
+        "BETA-B01",
+        "BETA-B02",
+        "BETA-C01",
+        "BETA-C02",
+        "BETA-C03",
+        "BETA-C04",
+        "BETA-C05",
+        "BETA-D01",
+        "BETA-D02",
+        "BETA-D03",
+        "BETA-D04",
+        "BETA-D05",
+        "BETA-D06",
+        "BETA-D07",
+        "BETA-D08",
+        "BETA-D09",
+        "BETA-D10"
+      ],
+      "observed_remaining_tasks": 13,
       "eligible_tasks": 40,
-      "remaining_sources": [],
-      "excluded_members": []
+      "remaining_sources": [
+        {
+          "id": "BETA-A01",
+          "hours": 6,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A02",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A06",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B02",
+          "hours": 2.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B06",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "docs/sprint-02/report-templates/Day06-B.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C01",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C02",
+          "hours": 2.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C03",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "docs/sprint-02/report-templates/Day04-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C04",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C05",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C06",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "docs/sprint-02/report-templates/Day06-C.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-D01",
+          "hours": 7,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D02",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D06",
+          "hours": 5,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "A",
+        "D"
+      ]
     },
     {
       "day": 9,
       "date": "2026-12-01",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
+      "ideal_remaining": 148.0,
+      "remaining_hours": 110.0,
+      "reported_spent_hours": 46.0,
+      "reported_daily_spent": 7.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "BETA-A01",
+        "BETA-A02",
+        "BETA-A03",
+        "BETA-A04",
+        "BETA-A05",
+        "BETA-A06",
+        "BETA-A07",
+        "BETA-A08",
+        "BETA-A09",
+        "BETA-A10",
+        "BETA-B01",
+        "BETA-B02",
+        "BETA-B03",
+        "BETA-B04",
+        "BETA-B05",
+        "BETA-B06",
+        "BETA-B07",
+        "BETA-B08",
+        "BETA-B09",
+        "BETA-B10",
+        "BETA-C01",
+        "BETA-C03",
+        "BETA-C04",
+        "BETA-C05",
+        "BETA-C06",
+        "BETA-D01",
+        "BETA-D02",
+        "BETA-D03",
+        "BETA-D04",
+        "BETA-D05",
+        "BETA-D06",
+        "BETA-D07",
+        "BETA-D08",
+        "BETA-D09",
+        "BETA-D10"
+      ],
+      "observed_remaining_tasks": 5,
       "eligible_tasks": 40,
-      "remaining_sources": [],
-      "excluded_members": []
+      "remaining_sources": [
+        {
+          "id": "BETA-A01",
+          "hours": 6,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A02",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A06",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B02",
+          "hours": 2.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B06",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "docs/sprint-02/report-templates/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C01",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C02",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "docs/sprint-02/report-templates/Day07-C.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C03",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "docs/sprint-02/report-templates/Day04-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C04",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C05",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C06",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "docs/sprint-02/report-templates/Day06-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C07",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "docs/sprint-02/report-templates/Day07-C.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-D01",
+          "hours": 7,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D02",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D06",
+          "hours": 5,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "A",
+        "B",
+        "D"
+      ]
     },
     {
       "day": 10,
       "date": "2026-12-02",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
+      "ideal_remaining": 148.0,
+      "remaining_hours": 102.0,
+      "reported_spent_hours": 54.0,
+      "reported_daily_spent": 8.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "BETA-A01",
+        "BETA-A02",
+        "BETA-A03",
+        "BETA-A04",
+        "BETA-A05",
+        "BETA-A06",
+        "BETA-A07",
+        "BETA-A08",
+        "BETA-A09",
+        "BETA-A10",
+        "BETA-B01",
+        "BETA-B02",
+        "BETA-B06",
+        "BETA-C01",
+        "BETA-C02",
+        "BETA-C03",
+        "BETA-C04",
+        "BETA-C05",
+        "BETA-C06",
+        "BETA-C07",
+        "BETA-D01",
+        "BETA-D02",
+        "BETA-D03",
+        "BETA-D04",
+        "BETA-D05",
+        "BETA-D06",
+        "BETA-D07",
+        "BETA-D08",
+        "BETA-D09",
+        "BETA-D10"
+      ],
+      "observed_remaining_tasks": 10,
       "eligible_tasks": 40,
-      "remaining_sources": [],
-      "excluded_members": []
+      "remaining_sources": [
+        {
+          "id": "BETA-A01",
+          "hours": 6,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A02",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A06",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B02",
+          "hours": 2.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B06",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "docs/sprint-02/report-templates/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B08",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "docs/sprint-02/report-templates/Day08-B.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C01",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C02",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "docs/sprint-02/report-templates/Day07-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C03",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "docs/sprint-02/report-templates/Day04-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C04",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C05",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C06",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "docs/sprint-02/report-templates/Day06-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C07",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "docs/sprint-02/report-templates/Day07-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C08",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "docs/sprint-02/report-templates/Day08-C.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-D01",
+          "hours": 7,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D02",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D06",
+          "hours": 5,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "A",
+        "D"
+      ]
     },
     {
       "day": 11,
       "date": "2026-12-03",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
+      "ideal_remaining": 148.0,
+      "remaining_hours": 96.0,
+      "reported_spent_hours": 59.0,
+      "reported_daily_spent": 5.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "BETA-A01",
+        "BETA-A02",
+        "BETA-A03",
+        "BETA-A04",
+        "BETA-A05",
+        "BETA-A06",
+        "BETA-A07",
+        "BETA-A08",
+        "BETA-A09",
+        "BETA-A10",
+        "BETA-B01",
+        "BETA-B02",
+        "BETA-B06",
+        "BETA-B08",
+        "BETA-C01",
+        "BETA-C02",
+        "BETA-C03",
+        "BETA-C04",
+        "BETA-C05",
+        "BETA-C06",
+        "BETA-C07",
+        "BETA-C08",
+        "BETA-D01",
+        "BETA-D02",
+        "BETA-D03",
+        "BETA-D04",
+        "BETA-D05",
+        "BETA-D06",
+        "BETA-D07",
+        "BETA-D08",
+        "BETA-D09",
+        "BETA-D10"
+      ],
+      "observed_remaining_tasks": 8,
       "eligible_tasks": 40,
-      "remaining_sources": [],
-      "excluded_members": []
+      "remaining_sources": [
+        {
+          "id": "BETA-A01",
+          "hours": 6,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A02",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A06",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B02",
+          "hours": 2.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B05",
+          "hours": 0.0,
+          "observed_day": 9,
+          "path": "docs/sprint-02/report-templates/Day09-B.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B06",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "docs/sprint-02/report-templates/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B08",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "docs/sprint-02/report-templates/Day08-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C01",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C02",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "docs/sprint-02/report-templates/Day07-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C03",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "docs/sprint-02/report-templates/Day04-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C04",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C05",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C06",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "docs/sprint-02/report-templates/Day06-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C07",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "docs/sprint-02/report-templates/Day07-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C08",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "docs/sprint-02/report-templates/Day08-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C09",
+          "hours": 0.0,
+          "observed_day": 9,
+          "path": "docs/sprint-02/report-templates/Day09-C.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-D01",
+          "hours": 7,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D02",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D06",
+          "hours": 5,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "A",
+        "D"
+      ]
     },
     {
       "day": 12,
       "date": "2026-12-04",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
+      "ideal_remaining": 148.0,
+      "remaining_hours": 95.0,
+      "reported_spent_hours": 61.0,
+      "reported_daily_spent": 2.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "BETA-A01",
+        "BETA-A02",
+        "BETA-A03",
+        "BETA-A04",
+        "BETA-A05",
+        "BETA-A06",
+        "BETA-A07",
+        "BETA-A08",
+        "BETA-A09",
+        "BETA-A10",
+        "BETA-B01",
+        "BETA-B02",
+        "BETA-B05",
+        "BETA-B08",
+        "BETA-C01",
+        "BETA-C02",
+        "BETA-C03",
+        "BETA-C04",
+        "BETA-C05",
+        "BETA-C06",
+        "BETA-C07",
+        "BETA-C08",
+        "BETA-C09",
+        "BETA-C10",
+        "BETA-D01",
+        "BETA-D02",
+        "BETA-D03",
+        "BETA-D04",
+        "BETA-D05",
+        "BETA-D06",
+        "BETA-D07",
+        "BETA-D08",
+        "BETA-D09",
+        "BETA-D10"
+      ],
+      "observed_remaining_tasks": 6,
       "eligible_tasks": 40,
-      "remaining_sources": [],
-      "excluded_members": []
+      "remaining_sources": [
+        {
+          "id": "BETA-A01",
+          "hours": 6,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A02",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A06",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "docs/sprint-02/report-templates/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B02",
+          "hours": 2.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B05",
+          "hours": 0.0,
+          "observed_day": 9,
+          "path": "docs/sprint-02/report-templates/Day09-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B06",
+          "hours": 0.0,
+          "observed_day": 10,
+          "path": "docs/sprint-02/report-templates/Day10-B.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B08",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "docs/sprint-02/report-templates/Day08-B.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-B09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-B10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "BETA-C01",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "docs/sprint-02/report-templates/Day02-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C02",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "docs/sprint-02/report-templates/Day07-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C03",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "docs/sprint-02/report-templates/Day04-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C04",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C05",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "docs/sprint-02/report-templates/Day05-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C06",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "docs/sprint-02/report-templates/Day06-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C07",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "docs/sprint-02/report-templates/Day07-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C08",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "docs/sprint-02/report-templates/Day08-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C09",
+          "hours": 0.0,
+          "observed_day": 9,
+          "path": "docs/sprint-02/report-templates/Day09-C.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-C10",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D01",
+          "hours": 7,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D02",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D03",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D04",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D05",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D06",
+          "hours": 5,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D08",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D09",
+          "hours": 4,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "BETA-D10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "A",
+        "C",
+        "D"
+      ]
     },
     {
       "day": 13,
@@ -3702,6 +5901,22 @@
     }
   ],
   "display_reports": [
+    {
+      "day": 1,
+      "date": "2026-11-23",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day01-B.md",
+      "present": true,
+      "sha256": "58f7e398cad242a57bd40ec27b3bd0569a45a2097a34e2198b82b1d116c8bf57",
+      "valid": false,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
     {
       "day": 1,
       "date": "2026-11-23",
@@ -3792,6 +6007,134 @@
       "valid": false,
       "expected_task_count": 10,
       "submitted_task_count": 2,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day06-B.md",
+      "present": true,
+      "sha256": "a205809c30a945c51437af37da2bc2fa9d61a848719a409110bc680fc0d50f24",
+      "valid": true,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "C",
+      "path": "docs/sprint-02/report-templates/Day06-C.md",
+      "present": true,
+      "sha256": "b4d844c169d863de209e58df5970c295af01e555dc4ba80df5a9618e07a26042",
+      "valid": true,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 7,
+      "date": "2026-12-01",
+      "member": "C",
+      "path": "docs/sprint-02/report-templates/Day07-C.md",
+      "present": true,
+      "sha256": "f922cae9fca50ebfc6427c48f908027909a6d6a61d6de1192d337f6f5743d118",
+      "valid": true,
+      "expected_task_count": 10,
+      "submitted_task_count": 2,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 8,
+      "date": "2026-12-02",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day08-B.md",
+      "present": true,
+      "sha256": "17f13de0711c08cb1878d00ea8163b7584a9277c8dc52f80c6f41cf58dd84601",
+      "valid": false,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 8,
+      "date": "2026-12-02",
+      "member": "C",
+      "path": "docs/sprint-02/report-templates/Day08-C.md",
+      "present": true,
+      "sha256": "34a0d7761de6496302bdba87a909ec228cd469c1ee7936ca723635a8a7565539",
+      "valid": false,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 9,
+      "date": "2026-12-03",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day09-B.md",
+      "present": true,
+      "sha256": "5cdae142269fbc7e81d92b94b286f59ccc56772c55eac84e9c7152eb7522abe3",
+      "valid": false,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 9,
+      "date": "2026-12-03",
+      "member": "C",
+      "path": "docs/sprint-02/report-templates/Day09-C.md",
+      "present": true,
+      "sha256": "09449bd2da0f21506af2cb5fceb6cb719ef951d2a4926a59faa1a5d77c1b15c4",
+      "valid": false,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 10,
+      "date": "2026-12-04",
+      "member": "B",
+      "path": "docs/sprint-02/report-templates/Day10-B.md",
+      "present": true,
+      "sha256": "38f5ebc44a48c21e06fcfa2bd59e00b80df1d3c8d48fa9d82676a42f07ba7f91",
+      "valid": false,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
       "remaining_task_count": 10,
       "spent_task_count": 10,
       "excluded_tasks": [],
@@ -4083,6 +6426,6 @@
   ],
   "display_plan_verified": true,
   "display_notes": [],
-  "fetched_at_utc": "2026-11-29T12:20:17.289673+00:00",
-  "generated_at_utc": "2026-11-29T12:21:42.215705+00:00"
+  "fetched_at_utc": "2026-12-04T02:40:50.820772+00:00",
+  "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
 }

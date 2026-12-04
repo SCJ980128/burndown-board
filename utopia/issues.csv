@@ -1,5 +1,41 @@
 ﻿severity,code,day,member,task,path,message
 warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基线被修改；请审查后写入配置。
 warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,燃尽图/S02/sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
-warning,FORMAT_MARKDOWN_TABLE,1,A,,燃尽图/S02/daily-scrum/Day01-A.md,已从 Markdown 极简工时表格直接读取日报数据。
-warning,FORMAT_MARKDOWN_TABLE,1,B,,燃尽图/S02/daily-scrum/Day01-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_SUMMARY_PROSE,1,A,,燃尽图/S02/daily-scrum/Day01-A.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,1,A,S02-A01,燃尽图/S02/daily-scrum/Day01-A.md,S02-A01: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,1,A,S02-A01,燃尽图/S02/daily-scrum/Day01-A.md,证据路径 ../evidence/Day01-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day01-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,1,B,,燃尽图/S02/daily-scrum/Day01-B.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,1,B,S02-B01,燃尽图/S02/daily-scrum/Day01-B.md,S02-B01: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,1,B,S02-B01,燃尽图/S02/daily-scrum/Day01-B.md,证据路径 ../evidence/Day01-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day01-工作进展.md 核验。
+warning,FORMAT_MARKDOWN_TABLE,2,A,,燃尽图/S02/daily-scrum/Day02-A.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,2,B,,燃尽图/S02/daily-scrum/Day02-B.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_SUMMARY_PROSE,3,A,,燃尽图/S02/daily-scrum/Day03-A.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,3,A,S02-A05,燃尽图/S02/daily-scrum/Day03-A.md,S02-A05: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,3,A,S02-A05,燃尽图/S02/daily-scrum/Day03-A.md,证据路径 ../evidence/Day03-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day03-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,3,B,,燃尽图/S02/daily-scrum/Day03-B.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,3,B,S02-B05,燃尽图/S02/daily-scrum/Day03-B.md,S02-B05: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,3,B,S02-B05,燃尽图/S02/daily-scrum/Day03-B.md,证据路径 ../evidence/Day03-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day03-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,4,A,,燃尽图/S02/daily-scrum/Day04-A.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,4,A,S02-A07,燃尽图/S02/daily-scrum/Day04-A.md,S02-A07: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,4,A,S02-A07,燃尽图/S02/daily-scrum/Day04-A.md,证据路径 ../evidence/Day04-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day04-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,4,B,,燃尽图/S02/daily-scrum/Day04-B.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,4,B,S02-B07,燃尽图/S02/daily-scrum/Day04-B.md,S02-B07: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,4,B,S02-B07,燃尽图/S02/daily-scrum/Day04-B.md,证据路径 ../evidence/Day04-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day04-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,5,A,,燃尽图/S02/daily-scrum/Day05-A.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,5,A,S02-A09,燃尽图/S02/daily-scrum/Day05-A.md,S02-A09: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,5,A,S02-A09,燃尽图/S02/daily-scrum/Day05-A.md,证据路径 ../evidence/Day05-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day05-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,5,B,,燃尽图/S02/daily-scrum/Day05-B.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,5,B,S02-B09,燃尽图/S02/daily-scrum/Day05-B.md,S02-B09: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,5,B,S02-B09,燃尽图/S02/daily-scrum/Day05-B.md,证据路径 ../evidence/Day05-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day05-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,6,A,,燃尽图/S02/daily-scrum/Day06-A.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,6,A,S02-A12,燃尽图/S02/daily-scrum/Day06-A.md,S02-A12: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,6,A,S02-A12,燃尽图/S02/daily-scrum/Day06-A.md,证据路径 ../evidence/Day06-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day06-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,6,B,,燃尽图/S02/daily-scrum/Day06-B.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,6,B,S02-B12,燃尽图/S02/daily-scrum/Day06-B.md,S02-B12: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,6,B,S02-B12,燃尽图/S02/daily-scrum/Day06-B.md,证据路径 ../evidence/Day06-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day06-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,7,A,,燃尽图/S02/daily-scrum/Day07-A.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,7,A,S02-A11,燃尽图/S02/daily-scrum/Day07-A.md,S02-A11: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,7,A,S02-A11,燃尽图/S02/daily-scrum/Day07-A.md,证据路径 ../evidence/Day07-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day07-工作进展.md 核验。
+warning,FORMAT_SUMMARY_PROSE,7,B,,燃尽图/S02/daily-scrum/Day07-B.md,日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。
+warning,EVIDENCE_WITHOUT_METHOD,7,B,S02-B11,燃尽图/S02/daily-scrum/Day07-B.md,S02-B11: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。
+warning,FORMAT_EVIDENCE_PATH,7,B,S02-B11,燃尽图/S02/daily-scrum/Day07-B.md,证据路径 ../evidence/Day07-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day07-工作进展.md 核验。

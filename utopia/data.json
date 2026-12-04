@@ -13,8 +13,8 @@
     "B": "张哲荣"
   },
   "schema_version": 1,
-  "as_of": "2026-11-29",
-  "snapshot": "00f53bc19cafb5a425fb2ef2ccf8f389d88aaff0",
+  "as_of": "2026-12-04",
+  "snapshot": "9f97e2baf121e2e2a4a7837a364ce2473587fada",
   "issues": [
     {
       "severity": "warning",
@@ -36,21 +36,345 @@
     },
     {
       "severity": "warning",
-      "code": "FORMAT_MARKDOWN_TABLE",
+      "code": "FORMAT_SUMMARY_PROSE",
       "day": 1,
       "member": "A",
       "task": "",
       "path": "燃尽图/S02/daily-scrum/Day01-A.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 1,
+      "member": "A",
+      "task": "S02-A01",
+      "path": "燃尽图/S02/daily-scrum/Day01-A.md",
+      "message": "S02-A01: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 1,
+      "member": "A",
+      "task": "S02-A01",
+      "path": "燃尽图/S02/daily-scrum/Day01-A.md",
+      "message": "证据路径 ../evidence/Day01-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day01-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 1,
+      "member": "B",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 1,
+      "member": "B",
+      "task": "S02-B01",
+      "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+      "message": "S02-B01: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 1,
+      "member": "B",
+      "task": "S02-B01",
+      "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+      "message": "证据路径 ../evidence/Day01-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day01-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 2,
+      "member": "A",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day02-A.md",
       "message": "已从 Markdown 极简工时表格直接读取日报数据。"
     },
     {
       "severity": "warning",
       "code": "FORMAT_MARKDOWN_TABLE",
-      "day": 1,
+      "day": 2,
       "member": "B",
       "task": "",
-      "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+      "path": "燃尽图/S02/daily-scrum/Day02-B.md",
       "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 3,
+      "member": "A",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 3,
+      "member": "A",
+      "task": "S02-A05",
+      "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+      "message": "S02-A05: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 3,
+      "member": "A",
+      "task": "S02-A05",
+      "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+      "message": "证据路径 ../evidence/Day03-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day03-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 3,
+      "member": "B",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 3,
+      "member": "B",
+      "task": "S02-B05",
+      "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+      "message": "S02-B05: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 3,
+      "member": "B",
+      "task": "S02-B05",
+      "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+      "message": "证据路径 ../evidence/Day03-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day03-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 4,
+      "member": "A",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 4,
+      "member": "A",
+      "task": "S02-A07",
+      "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+      "message": "S02-A07: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 4,
+      "member": "A",
+      "task": "S02-A07",
+      "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+      "message": "证据路径 ../evidence/Day04-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day04-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 4,
+      "member": "B",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 4,
+      "member": "B",
+      "task": "S02-B07",
+      "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+      "message": "S02-B07: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 4,
+      "member": "B",
+      "task": "S02-B07",
+      "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+      "message": "证据路径 ../evidence/Day04-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day04-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 5,
+      "member": "A",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 5,
+      "member": "A",
+      "task": "S02-A09",
+      "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+      "message": "S02-A09: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 5,
+      "member": "A",
+      "task": "S02-A09",
+      "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+      "message": "证据路径 ../evidence/Day05-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day05-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 5,
+      "member": "B",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 5,
+      "member": "B",
+      "task": "S02-B09",
+      "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+      "message": "S02-B09: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 5,
+      "member": "B",
+      "task": "S02-B09",
+      "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+      "message": "证据路径 ../evidence/Day05-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day05-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 6,
+      "member": "A",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 6,
+      "member": "A",
+      "task": "S02-A12",
+      "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+      "message": "S02-A12: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 6,
+      "member": "A",
+      "task": "S02-A12",
+      "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+      "message": "证据路径 ../evidence/Day06-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day06-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 6,
+      "member": "B",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 6,
+      "member": "B",
+      "task": "S02-B12",
+      "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+      "message": "S02-B12: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 6,
+      "member": "B",
+      "task": "S02-B12",
+      "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+      "message": "证据路径 ../evidence/Day06-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day06-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 7,
+      "member": "A",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 7,
+      "member": "A",
+      "task": "S02-A11",
+      "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+      "message": "S02-A11: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 7,
+      "member": "A",
+      "task": "S02-A11",
+      "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+      "message": "证据路径 ../evidence/Day07-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day07-工作进展.md 核验。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_SUMMARY_PROSE",
+      "day": 7,
+      "member": "B",
+      "task": "",
+      "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+      "message": "日报表格未分任务拆分，已从正文「当日合计工时」与「对应计划」提取当日投入，剩余工时沿用上次值。"
+    },
+    {
+      "severity": "warning",
+      "code": "EVIDENCE_WITHOUT_METHOD",
+      "day": 7,
+      "member": "B",
+      "task": "S02-B11",
+      "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+      "message": "S02-B11: 附带了证据路径但未填写验证方式说明；已保留当前状态与工时。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_EVIDENCE_PATH",
+      "day": 7,
+      "member": "B",
+      "task": "S02-B11",
+      "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+      "message": "证据路径 ../evidence/Day07-工作进展.md 已按仓库路径 燃尽图/S02/evidence/Day07-工作进展.md 核验。"
     }
   ],
   "series": [
@@ -77,19 +401,19 @@
     {
       "day": 2,
       "date": "2026-11-24",
-      "ideal_remaining": 120.0,
-      "actual_remaining": 120,
-      "actual_spent": 0.0,
-      "daily_spent": null,
-      "status": "no_submission",
+      "ideal_remaining": 108.0,
+      "actual_remaining": 120.0,
+      "actual_spent": 5.0,
+      "daily_spent": 5.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 3,
       "date": "2026-11-25",
-      "ideal_remaining": 108.0,
+      "ideal_remaining": 96.0,
       "actual_remaining": 120.0,
-      "actual_spent": 7.0,
+      "actual_spent": 12.0,
       "daily_spent": 7.0,
       "status": "complete",
       "missing_members": []
@@ -97,91 +421,91 @@
     {
       "day": 4,
       "date": "2026-11-26",
-      "ideal_remaining": 108.0,
+      "ideal_remaining": 84.0,
       "actual_remaining": 120.0,
-      "actual_spent": 7.0,
-      "daily_spent": null,
-      "status": "no_submission",
+      "actual_spent": 23.0,
+      "daily_spent": 11.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 5,
       "date": "2026-11-27",
-      "ideal_remaining": 108.0,
+      "ideal_remaining": 72.0,
       "actual_remaining": 120.0,
-      "actual_spent": 7.0,
-      "daily_spent": null,
-      "status": "no_submission",
+      "actual_spent": 29.0,
+      "daily_spent": 6.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 6,
       "date": "2026-11-28",
-      "ideal_remaining": 108.0,
+      "ideal_remaining": 60.0,
       "actual_remaining": 120.0,
-      "actual_spent": 7.0,
-      "daily_spent": null,
-      "status": "no_submission",
+      "actual_spent": 41.0,
+      "daily_spent": 12.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 7,
       "date": "2026-11-29",
-      "ideal_remaining": 108.0,
+      "ideal_remaining": 48.0,
       "actual_remaining": 120.0,
-      "actual_spent": 7.0,
-      "daily_spent": null,
-      "status": "no_submission",
+      "actual_spent": 47.0,
+      "daily_spent": 6.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 8,
       "date": "2026-11-30",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
-      "daily_spent": null,
-      "status": "future",
+      "ideal_remaining": 36.0,
+      "actual_remaining": 120.0,
+      "actual_spent": 52.0,
+      "daily_spent": 5.0,
+      "status": "complete",
       "missing_members": []
     },
     {
       "day": 9,
       "date": "2026-12-01",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
+      "ideal_remaining": 36.0,
+      "actual_remaining": 120.0,
+      "actual_spent": 52.0,
       "daily_spent": null,
-      "status": "future",
+      "status": "no_submission",
       "missing_members": []
     },
     {
       "day": 10,
       "date": "2026-12-02",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
+      "ideal_remaining": 36.0,
+      "actual_remaining": 120.0,
+      "actual_spent": 52.0,
       "daily_spent": null,
-      "status": "future",
+      "status": "no_submission",
       "missing_members": []
     },
     {
       "day": 11,
       "date": "2026-12-03",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
+      "ideal_remaining": 36.0,
+      "actual_remaining": 120.0,
+      "actual_spent": 52.0,
       "daily_spent": null,
-      "status": "future",
+      "status": "no_submission",
       "missing_members": []
     },
     {
       "day": 12,
       "date": "2026-12-04",
-      "ideal_remaining": null,
-      "actual_remaining": null,
-      "actual_spent": null,
+      "ideal_remaining": 36.0,
+      "actual_remaining": 120.0,
+      "actual_spent": 52.0,
       "daily_spent": null,
-      "status": "future",
+      "status": "no_submission",
       "missing_members": []
     },
     {
@@ -208,11 +532,41 @@
   "reports": [
     {
       "day": 1,
-      "date": "2026-11-25",
+      "date": "2026-11-24",
       "member": "A",
       "path": "燃尽图/S02/daily-scrum/Day01-A.md",
       "valid": true,
-      "sha256": "2ef0f6b92d7a66f5f6b8b2ec00d6dab1e3603ac57d385677100d3f1103a30f68",
+      "sha256": "045d70e0225785e5adf89cce9a5d166bfbc2adb30f667f6b661b84d3e3ef9713",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-11-24",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+      "valid": true,
+      "sha256": "eea71647d034d28522e1c57eeeea8f46e98b0fe96db8c230d1d9b0bfcd11d5cf",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-11-25",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day02-A.md",
+      "valid": true,
+      "sha256": "96c4b6dc4591d1890b0a5e410bdc43d14462da38044ca53d4cdd6a0c00060948",
       "expected_task_count": 20,
       "present": true,
       "parsed": true,
@@ -222,18 +576,168 @@
       ]
     },
     {
-      "day": 1,
+      "day": 2,
       "date": "2026-11-25",
       "member": "B",
-      "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+      "path": "燃尽图/S02/daily-scrum/Day02-B.md",
       "valid": true,
-      "sha256": "af6ed1229f0ae696dbc7ff9fe0cd047aff51a0f6307d2feb5825fb05851315a6",
+      "sha256": "fd9fff34fa5697eb5cf3001ad83dea07228b3f6c52a942694ada07c9b3de07f7",
       "expected_task_count": 20,
       "present": true,
       "parsed": true,
       "submitted_task_count": 1,
       "format_repairs": [
         "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-11-26",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+      "valid": true,
+      "sha256": "13ea1786d0d5d77460c52230f207e6c547a9a6aef53d6da0118a50b4749951cd",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-11-26",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+      "valid": true,
+      "sha256": "de66f9dc367f3a7d9c7c2e532fff89d9c77d09606d6216355cdd86d307c14d56",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-11-27",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+      "valid": true,
+      "sha256": "702607e70e298525e60df9f352eb58e47933f348f9df87bfb9dcba22956824a6",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-11-27",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+      "valid": true,
+      "sha256": "ef9be9ac782b08a22b42c479c81fb539808677b41195fba5e3ad47abdc804a06",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-11-28",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+      "valid": true,
+      "sha256": "081a34500dea6166db80c35b2cccba99e37a7f47cd7a95c8a986df6e28eaed22",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-11-28",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+      "valid": true,
+      "sha256": "f61146a0ac5547dce2c63fa040ba7827fc165594b403eb913f8159f65af0c3bc",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-29",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+      "valid": true,
+      "sha256": "3ec5c5bf0cc7b528beb5d145883d77fe705b182ce26a30d2b37f06c95afd7f7f",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-29",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+      "valid": true,
+      "sha256": "69abadd2e38477bc99d51bf61733941a0bf16ef7ffa15b3c34a68383e7ef7a2f",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-11-30",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+      "valid": true,
+      "sha256": "50c6a482196c82d3f4899dc546e06c246fce961d183e530537be439be5121b93",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-11-30",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+      "valid": true,
+      "sha256": "4dc4417a7609fa21f2e27fd199181f4b148a4354067fa058feb0e94277021cc2",
+      "expected_task_count": 20,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_SUMMARY_PROSE"
       ]
     }
   ],
@@ -555,25 +1059,14 @@
     {
       "day": 2,
       "date": "2026-11-24",
-      "entries": {},
-      "active_days": {
-        "A": 0,
-        "B": 0
-      },
-      "reference_day": 0,
-      "rejected_members": []
-    },
-    {
-      "day": 3,
-      "date": "2026-11-25",
       "entries": {
         "A": {
           "day": 1,
           "member": "A",
           "path": "燃尽图/S02/daily-scrum/Day01-A.md",
-          "date": "2026-11-25",
+          "date": "2026-11-24",
           "present": true,
-          "sha256": "2ef0f6b92d7a66f5f6b8b2ec00d6dab1e3603ac57d385677100d3f1103a30f68",
+          "sha256": "045d70e0225785e5adf89cce9a5d166bfbc2adb30f667f6b661b84d3e3ef9713",
           "valid": false,
           "expected_task_count": 0,
           "submitted_task_count": 1,
@@ -587,9 +1080,9 @@
           "day": 1,
           "member": "B",
           "path": "燃尽图/S02/daily-scrum/Day01-B.md",
-          "date": "2026-11-25",
+          "date": "2026-11-24",
           "present": true,
-          "sha256": "af6ed1229f0ae696dbc7ff9fe0cd047aff51a0f6307d2feb5825fb05851315a6",
+          "sha256": "eea71647d034d28522e1c57eeeea8f46e98b0fe96db8c230d1d9b0bfcd11d5cf",
           "valid": false,
           "expected_task_count": 0,
           "submitted_task_count": 1,
@@ -608,58 +1101,267 @@
       "rejected_members": []
     },
     {
+      "day": 3,
+      "date": "2026-11-25",
+      "entries": {
+        "A": {
+          "day": 2,
+          "member": "A",
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
+          "date": "2026-11-25",
+          "present": true,
+          "sha256": "96c4b6dc4591d1890b0a5e410bdc43d14462da38044ca53d4cdd6a0c00060948",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 2,
+          "member": "B",
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
+          "date": "2026-11-25",
+          "present": true,
+          "sha256": "fd9fff34fa5697eb5cf3001ad83dea07228b3f6c52a942694ada07c9b3de07f7",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
+      "active_days": {
+        "A": 2,
+        "B": 2
+      },
+      "reference_day": 2,
+      "rejected_members": []
+    },
+    {
       "day": 4,
       "date": "2026-11-26",
-      "entries": {},
-      "active_days": {
-        "A": 1,
-        "B": 1
+      "entries": {
+        "A": {
+          "day": 3,
+          "member": "A",
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+          "date": "2026-11-26",
+          "present": true,
+          "sha256": "13ea1786d0d5d77460c52230f207e6c547a9a6aef53d6da0118a50b4749951cd",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 3,
+          "member": "B",
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+          "date": "2026-11-26",
+          "present": true,
+          "sha256": "de66f9dc367f3a7d9c7c2e532fff89d9c77d09606d6216355cdd86d307c14d56",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 3,
+        "B": 3
+      },
+      "reference_day": 3,
       "rejected_members": []
     },
     {
       "day": 5,
       "date": "2026-11-27",
-      "entries": {},
-      "active_days": {
-        "A": 1,
-        "B": 1
+      "entries": {
+        "A": {
+          "day": 4,
+          "member": "A",
+          "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+          "date": "2026-11-27",
+          "present": true,
+          "sha256": "702607e70e298525e60df9f352eb58e47933f348f9df87bfb9dcba22956824a6",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 4,
+          "member": "B",
+          "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+          "date": "2026-11-27",
+          "present": true,
+          "sha256": "ef9be9ac782b08a22b42c479c81fb539808677b41195fba5e3ad47abdc804a06",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 4,
+        "B": 4
+      },
+      "reference_day": 4,
       "rejected_members": []
     },
     {
       "day": 6,
       "date": "2026-11-28",
-      "entries": {},
-      "active_days": {
-        "A": 1,
-        "B": 1
+      "entries": {
+        "A": {
+          "day": 5,
+          "member": "A",
+          "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+          "date": "2026-11-28",
+          "present": true,
+          "sha256": "081a34500dea6166db80c35b2cccba99e37a7f47cd7a95c8a986df6e28eaed22",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 5,
+          "member": "B",
+          "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+          "date": "2026-11-28",
+          "present": true,
+          "sha256": "f61146a0ac5547dce2c63fa040ba7827fc165594b403eb913f8159f65af0c3bc",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 5,
+        "B": 5
+      },
+      "reference_day": 5,
       "rejected_members": []
     },
     {
       "day": 7,
       "date": "2026-11-29",
-      "entries": {},
-      "active_days": {
-        "A": 1,
-        "B": 1
+      "entries": {
+        "A": {
+          "day": 6,
+          "member": "A",
+          "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+          "date": "2026-11-29",
+          "present": true,
+          "sha256": "3ec5c5bf0cc7b528beb5d145883d77fe705b182ce26a30d2b37f06c95afd7f7f",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 6,
+          "member": "B",
+          "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+          "date": "2026-11-29",
+          "present": true,
+          "sha256": "69abadd2e38477bc99d51bf61733941a0bf16ef7ffa15b3c34a68383e7ef7a2f",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 6,
+        "B": 6
+      },
+      "reference_day": 6,
       "rejected_members": []
     },
     {
       "day": 8,
       "date": "2026-11-30",
-      "entries": {},
-      "active_days": {
-        "A": 1,
-        "B": 1
+      "entries": {
+        "A": {
+          "day": 7,
+          "member": "A",
+          "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+          "date": "2026-11-30",
+          "present": true,
+          "sha256": "50c6a482196c82d3f4899dc546e06c246fce961d183e530537be439be5121b93",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 7,
+          "member": "B",
+          "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+          "date": "2026-11-30",
+          "present": true,
+          "sha256": "4dc4417a7609fa21f2e27fd199181f4b148a4354067fa058feb0e94277021cc2",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 7,
+        "B": 7
+      },
+      "reference_day": 7,
       "rejected_members": []
     },
     {
@@ -667,10 +1369,10 @@
       "date": "2026-12-01",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 7,
+        "B": 7
       },
-      "reference_day": 1,
+      "reference_day": 7,
       "rejected_members": []
     },
     {
@@ -678,10 +1380,10 @@
       "date": "2026-12-02",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 7,
+        "B": 7
       },
-      "reference_day": 1,
+      "reference_day": 7,
       "rejected_members": []
     },
     {
@@ -689,10 +1391,10 @@
       "date": "2026-12-03",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 7,
+        "B": 7
       },
-      "reference_day": 1,
+      "reference_day": 7,
       "rejected_members": []
     },
     {
@@ -700,10 +1402,10 @@
       "date": "2026-12-04",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 7,
+        "B": 7
       },
-      "reference_day": 1,
+      "reference_day": 7,
       "rejected_members": []
     },
     {
@@ -711,10 +1413,10 @@
       "date": "2026-12-05",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 7,
+        "B": 7
       },
-      "reference_day": 1,
+      "reference_day": 7,
       "rejected_members": []
     },
     {
@@ -722,28 +1424,34 @@
       "date": "2026-12-06",
       "entries": {},
       "active_days": {
-        "A": 1,
-        "B": 1
+        "A": 7,
+        "B": 7
       },
-      "reference_day": 1,
+      "reference_day": 7,
       "rejected_members": []
     }
   ],
   "submission_progress": {
     "required_days": 10,
-    "complete_days": 1,
+    "complete_days": 7,
     "complete_dates": [
-      "2026-11-25"
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
     ],
     "member_days": {
-      "A": 1,
-      "B": 1
+      "A": 7,
+      "B": 7
     },
     "deadline": "2026-12-06",
     "deadline_reached": false,
     "status": "in_progress"
   },
-  "plan_sha256": "ba0a8b734a703b10f5f555001dfd9533f77ef41712d552bab91d000b2ee7cbd7",
+  "plan_sha256": "3de0d4f54c42d67e2867dcf1f96ed086710375f029c473590dc1e29fc43c4bca",
   "display_series": [
     {
       "day": 0,
@@ -1102,348 +1810,10 @@
     {
       "day": 2,
       "date": "2026-11-24",
-      "ideal_remaining": 120.0,
-      "remaining_hours": 120,
-      "reported_spent_hours": 0.0,
-      "reported_daily_spent": null,
-      "status": "carried",
-      "remaining_quality": "carried",
-      "spent_quality": "baseline",
-      "carried_tasks": [
-        "S02-A01",
-        "S02-A02",
-        "S02-A03",
-        "S02-A04",
-        "S02-A05",
-        "S02-A06",
-        "S02-A07",
-        "S02-A08",
-        "S02-A09",
-        "S02-A10",
-        "S02-A11",
-        "S02-A12",
-        "S02-A13",
-        "S02-A14",
-        "S02-A15",
-        "S02-A16",
-        "S02-A17",
-        "S02-A18",
-        "S02-A19",
-        "S02-A20",
-        "S02-B01",
-        "S02-B02",
-        "S02-B03",
-        "S02-B04",
-        "S02-B05",
-        "S02-B06",
-        "S02-B07",
-        "S02-B08",
-        "S02-B09",
-        "S02-B10",
-        "S02-B11",
-        "S02-B12",
-        "S02-B13",
-        "S02-B14",
-        "S02-B15",
-        "S02-B16",
-        "S02-B17",
-        "S02-B18",
-        "S02-B19",
-        "S02-B20"
-      ],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 40,
-      "remaining_sources": [
-        {
-          "id": "S02-A01",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A02",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A03",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A04",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A06",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A07",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A08",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A09",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A10",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A11",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A12",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A13",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A14",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A15",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A16",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A17",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A18",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A19",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-A20",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B01",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B02",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B03",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B04",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B06",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B07",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B08",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B09",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B10",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B11",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B12",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B13",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B14",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B15",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B16",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B17",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B18",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B19",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        },
-        {
-          "id": "S02-B20",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
-        }
-      ],
-      "excluded_members": []
-    },
-    {
-      "day": 3,
-      "date": "2026-11-25",
       "ideal_remaining": 108.0,
       "remaining_hours": 120.0,
-      "reported_spent_hours": 7.0,
-      "reported_daily_spent": 7.0,
+      "reported_spent_hours": 5.0,
+      "reported_daily_spent": 5.0,
       "status": "verified",
       "remaining_quality": "reported",
       "spent_quality": "reported",
@@ -1735,65 +2105,324 @@
       "excluded_members": []
     },
     {
-      "day": 4,
-      "date": "2026-11-26",
-      "ideal_remaining": 108.0,
+      "day": 3,
+      "date": "2026-11-25",
+      "ideal_remaining": 96.0,
       "remaining_hours": 120.0,
-      "reported_spent_hours": 7.0,
-      "reported_daily_spent": null,
-      "status": "carried",
-      "remaining_quality": "carried",
+      "reported_spent_hours": 12.0,
+      "reported_daily_spent": 7.0,
+      "status": "verified",
+      "remaining_quality": "reported",
       "spent_quality": "reported",
-      "carried_tasks": [
-        "S02-A01",
-        "S02-A02",
-        "S02-A03",
-        "S02-A04",
-        "S02-A05",
-        "S02-A06",
-        "S02-A07",
-        "S02-A08",
-        "S02-A09",
-        "S02-A10",
-        "S02-A11",
-        "S02-A12",
-        "S02-A13",
-        "S02-A14",
-        "S02-A15",
-        "S02-A16",
-        "S02-A17",
-        "S02-A18",
-        "S02-A19",
-        "S02-A20",
-        "S02-B01",
-        "S02-B02",
-        "S02-B03",
-        "S02-B04",
-        "S02-B05",
-        "S02-B06",
-        "S02-B07",
-        "S02-B08",
-        "S02-B09",
-        "S02-B10",
-        "S02-B11",
-        "S02-B12",
-        "S02-B13",
-        "S02-B14",
-        "S02-B15",
-        "S02-B16",
-        "S02-B17",
-        "S02-B18",
-        "S02-B19",
-        "S02-B20"
-      ],
-      "observed_remaining_tasks": 0,
+      "carried_tasks": [],
+      "observed_remaining_tasks": 40,
       "eligible_tasks": 40,
       "remaining_sources": [
         {
           "id": "S02-A01",
           "hours": 3.0,
-          "observed_day": 1,
-          "path": "燃尽图/S02/daily-scrum/Day01-A.md",
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A11",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A12",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B11",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B12",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        }
+      ],
+      "excluded_members": []
+    },
+    {
+      "day": 4,
+      "date": "2026-11-26",
+      "ideal_remaining": 84.0,
+      "remaining_hours": 120.0,
+      "reported_spent_hours": 23.0,
+      "reported_daily_spent": 11.0,
+      "status": "verified",
+      "remaining_quality": "estimated",
+      "spent_quality": "reported",
+      "carried_tasks": [
+        "S02-A01",
+        "S02-B01"
+      ],
+      "observed_remaining_tasks": 38,
+      "eligible_tasks": 40,
+      "remaining_sources": [
+        {
+          "id": "S02-A01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
           "carried": true
         },
         {
@@ -1801,139 +2430,139 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A03",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A04",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+          "carried": false
         },
         {
           "id": "S02-A06",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A07",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A08",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A09",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A10",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A11",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A12",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A13",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A14",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A15",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A16",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A17",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A18",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A19",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A20",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B01",
           "hours": 3.0,
-          "observed_day": 1,
-          "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
           "carried": true
         },
         {
@@ -1941,133 +2570,133 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B03",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B04",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+          "carried": false
         },
         {
           "id": "S02-B06",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B07",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B08",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B09",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B10",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B11",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B12",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B13",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B14",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B15",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B16",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B17",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B18",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B19",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B20",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         }
       ],
       "excluded_members": []
@@ -2075,63 +2704,27 @@
     {
       "day": 5,
       "date": "2026-11-27",
-      "ideal_remaining": 108.0,
+      "ideal_remaining": 72.0,
       "remaining_hours": 120.0,
-      "reported_spent_hours": 7.0,
-      "reported_daily_spent": null,
-      "status": "carried",
-      "remaining_quality": "carried",
+      "reported_spent_hours": 29.0,
+      "reported_daily_spent": 6.0,
+      "status": "verified",
+      "remaining_quality": "estimated",
       "spent_quality": "reported",
       "carried_tasks": [
         "S02-A01",
-        "S02-A02",
-        "S02-A03",
-        "S02-A04",
         "S02-A05",
-        "S02-A06",
-        "S02-A07",
-        "S02-A08",
-        "S02-A09",
-        "S02-A10",
-        "S02-A11",
-        "S02-A12",
-        "S02-A13",
-        "S02-A14",
-        "S02-A15",
-        "S02-A16",
-        "S02-A17",
-        "S02-A18",
-        "S02-A19",
-        "S02-A20",
         "S02-B01",
-        "S02-B02",
-        "S02-B03",
-        "S02-B04",
-        "S02-B05",
-        "S02-B06",
-        "S02-B07",
-        "S02-B08",
-        "S02-B09",
-        "S02-B10",
-        "S02-B11",
-        "S02-B12",
-        "S02-B13",
-        "S02-B14",
-        "S02-B15",
-        "S02-B16",
-        "S02-B17",
-        "S02-B18",
-        "S02-B19",
-        "S02-B20"
+        "S02-B05"
       ],
-      "observed_remaining_tasks": 0,
+      "observed_remaining_tasks": 36,
       "eligible_tasks": 40,
       "remaining_sources": [
         {
           "id": "S02-A01",
           "hours": 3.0,
-          "observed_day": 1,
-          "path": "燃尽图/S02/daily-scrum/Day01-A.md",
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
           "carried": true
         },
         {
@@ -2139,27 +2732,27 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A03",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A04",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
           "carried": true
         },
         {
@@ -2167,111 +2760,111 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A07",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+          "carried": false
         },
         {
           "id": "S02-A08",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A09",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A10",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A11",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A12",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A13",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A14",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A15",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A16",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A17",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A18",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A19",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A20",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B01",
           "hours": 3.0,
-          "observed_day": 1,
-          "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
           "carried": true
         },
         {
@@ -2279,27 +2872,27 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B03",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B04",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
           "carried": true
         },
         {
@@ -2307,105 +2900,105 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B07",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+          "carried": false
         },
         {
           "id": "S02-B08",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B09",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B10",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B11",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B12",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B13",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B14",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B15",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B16",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B17",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B18",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B19",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B20",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         }
       ],
       "excluded_members": []
@@ -2413,63 +3006,29 @@
     {
       "day": 6,
       "date": "2026-11-28",
-      "ideal_remaining": 108.0,
+      "ideal_remaining": 60.0,
       "remaining_hours": 120.0,
-      "reported_spent_hours": 7.0,
-      "reported_daily_spent": null,
-      "status": "carried",
-      "remaining_quality": "carried",
+      "reported_spent_hours": 41.0,
+      "reported_daily_spent": 12.0,
+      "status": "verified",
+      "remaining_quality": "estimated",
       "spent_quality": "reported",
       "carried_tasks": [
         "S02-A01",
-        "S02-A02",
-        "S02-A03",
-        "S02-A04",
         "S02-A05",
-        "S02-A06",
         "S02-A07",
-        "S02-A08",
-        "S02-A09",
-        "S02-A10",
-        "S02-A11",
-        "S02-A12",
-        "S02-A13",
-        "S02-A14",
-        "S02-A15",
-        "S02-A16",
-        "S02-A17",
-        "S02-A18",
-        "S02-A19",
-        "S02-A20",
         "S02-B01",
-        "S02-B02",
-        "S02-B03",
-        "S02-B04",
         "S02-B05",
-        "S02-B06",
-        "S02-B07",
-        "S02-B08",
-        "S02-B09",
-        "S02-B10",
-        "S02-B11",
-        "S02-B12",
-        "S02-B13",
-        "S02-B14",
-        "S02-B15",
-        "S02-B16",
-        "S02-B17",
-        "S02-B18",
-        "S02-B19",
-        "S02-B20"
+        "S02-B07"
       ],
-      "observed_remaining_tasks": 0,
+      "observed_remaining_tasks": 34,
       "eligible_tasks": 40,
       "remaining_sources": [
         {
           "id": "S02-A01",
           "hours": 3.0,
-          "observed_day": 1,
-          "path": "燃尽图/S02/daily-scrum/Day01-A.md",
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
           "carried": true
         },
         {
@@ -2477,27 +3036,27 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A03",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A04",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
           "carried": true
         },
         {
@@ -2505,13 +3064,13 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A07",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-A.md",
           "carried": true
         },
         {
@@ -2519,97 +3078,97 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A09",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+          "carried": false
         },
         {
           "id": "S02-A10",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A11",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A12",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A13",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A14",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A15",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A16",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A17",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A18",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A19",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-A20",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B01",
           "hours": 3.0,
-          "observed_day": 1,
-          "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
           "carried": true
         },
         {
@@ -2617,27 +3176,27 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B03",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B04",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
           "carried": true
         },
         {
@@ -2645,13 +3204,13 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B07",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-B.md",
           "carried": true
         },
         {
@@ -2659,91 +3218,91 @@
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B09",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+          "carried": false
         },
         {
           "id": "S02-B10",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B11",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B12",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B13",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B14",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B15",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B16",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B17",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B18",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B19",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "S02-B20",
           "hours": 3,
           "observed_day": null,
           "path": "燃尽图/S02/sprint-plan.md",
-          "carried": true
+          "carried": false
         }
       ],
       "excluded_members": []
@@ -2751,9 +3310,623 @@
     {
       "day": 7,
       "date": "2026-11-29",
-      "ideal_remaining": 108.0,
+      "ideal_remaining": 48.0,
       "remaining_hours": 120.0,
-      "reported_spent_hours": 7.0,
+      "reported_spent_hours": 47.0,
+      "reported_daily_spent": 6.0,
+      "status": "verified",
+      "remaining_quality": "estimated",
+      "spent_quality": "reported",
+      "carried_tasks": [
+        "S02-A01",
+        "S02-A05",
+        "S02-A07",
+        "S02-A09",
+        "S02-B01",
+        "S02-B05",
+        "S02-B07",
+        "S02-B09"
+      ],
+      "observed_remaining_tasks": 32,
+      "eligible_tasks": 40,
+      "remaining_sources": [
+        {
+          "id": "S02-A01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A11",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B11",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        }
+      ],
+      "excluded_members": []
+    },
+    {
+      "day": 8,
+      "date": "2026-11-30",
+      "ideal_remaining": 36.0,
+      "remaining_hours": 120.0,
+      "reported_spent_hours": 52.0,
+      "reported_daily_spent": 5.0,
+      "status": "verified",
+      "remaining_quality": "estimated",
+      "spent_quality": "reported",
+      "carried_tasks": [
+        "S02-A01",
+        "S02-A05",
+        "S02-A07",
+        "S02-A09",
+        "S02-A12",
+        "S02-B01",
+        "S02-B05",
+        "S02-B07",
+        "S02-B09",
+        "S02-B12"
+      ],
+      "observed_remaining_tasks": 30,
+      "eligible_tasks": 40,
+      "remaining_sources": [
+        {
+          "id": "S02-A01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A11",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-A20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B11",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-B20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": false
+        }
+      ],
+      "excluded_members": []
+    },
+    {
+      "day": 9,
+      "date": "2026-12-01",
+      "ideal_remaining": 36.0,
+      "remaining_hours": 120.0,
+      "reported_spent_hours": 52.0,
       "reported_daily_spent": null,
       "status": "carried",
       "remaining_quality": "carried",
@@ -2806,8 +3979,8 @@
         {
           "id": "S02-A01",
           "hours": 3.0,
-          "observed_day": 1,
-          "path": "燃尽图/S02/daily-scrum/Day01-A.md",
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
           "carried": true
         },
         {
@@ -2833,9 +4006,9 @@
         },
         {
           "id": "S02-A05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
           "carried": true
         },
         {
@@ -2847,9 +4020,9 @@
         },
         {
           "id": "S02-A07",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-A.md",
           "carried": true
         },
         {
@@ -2861,9 +4034,9 @@
         },
         {
           "id": "S02-A09",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-A.md",
           "carried": true
         },
         {
@@ -2875,16 +4048,16 @@
         },
         {
           "id": "S02-A11",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-A.md",
           "carried": true
         },
         {
           "id": "S02-A12",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-A.md",
           "carried": true
         },
         {
@@ -2946,8 +4119,8 @@
         {
           "id": "S02-B01",
           "hours": 3.0,
-          "observed_day": 1,
-          "path": "燃尽图/S02/daily-scrum/Day01-B.md",
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
           "carried": true
         },
         {
@@ -2973,9 +4146,9 @@
         },
         {
           "id": "S02-B05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
           "carried": true
         },
         {
@@ -2987,9 +4160,9 @@
         },
         {
           "id": "S02-B07",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-B.md",
           "carried": true
         },
         {
@@ -3001,9 +4174,9 @@
         },
         {
           "id": "S02-B09",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-B.md",
           "carried": true
         },
         {
@@ -3015,16 +4188,16 @@
         },
         {
           "id": "S02-B11",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-B.md",
           "carried": true
         },
         {
           "id": "S02-B12",
-          "hours": 3,
-          "observed_day": null,
-          "path": "燃尽图/S02/sprint-plan.md",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-B.md",
           "carried": true
         },
         {
@@ -3087,83 +4260,1017 @@
       "excluded_members": []
     },
     {
-      "day": 8,
-      "date": "2026-11-30",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 40,
-      "remaining_sources": [],
-      "excluded_members": []
-    },
-    {
-      "day": 9,
-      "date": "2026-12-01",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 40,
-      "remaining_sources": [],
-      "excluded_members": []
-    },
-    {
       "day": 10,
       "date": "2026-12-02",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
+      "ideal_remaining": 36.0,
+      "remaining_hours": 120.0,
+      "reported_spent_hours": 52.0,
       "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
+      "status": "carried",
+      "remaining_quality": "carried",
+      "spent_quality": "reported",
+      "carried_tasks": [
+        "S02-A01",
+        "S02-A02",
+        "S02-A03",
+        "S02-A04",
+        "S02-A05",
+        "S02-A06",
+        "S02-A07",
+        "S02-A08",
+        "S02-A09",
+        "S02-A10",
+        "S02-A11",
+        "S02-A12",
+        "S02-A13",
+        "S02-A14",
+        "S02-A15",
+        "S02-A16",
+        "S02-A17",
+        "S02-A18",
+        "S02-A19",
+        "S02-A20",
+        "S02-B01",
+        "S02-B02",
+        "S02-B03",
+        "S02-B04",
+        "S02-B05",
+        "S02-B06",
+        "S02-B07",
+        "S02-B08",
+        "S02-B09",
+        "S02-B10",
+        "S02-B11",
+        "S02-B12",
+        "S02-B13",
+        "S02-B14",
+        "S02-B15",
+        "S02-B16",
+        "S02-B17",
+        "S02-B18",
+        "S02-B19",
+        "S02-B20"
+      ],
       "observed_remaining_tasks": 0,
       "eligible_tasks": 40,
-      "remaining_sources": [],
+      "remaining_sources": [
+        {
+          "id": "S02-A01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A11",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B11",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        }
+      ],
       "excluded_members": []
     },
     {
       "day": 11,
       "date": "2026-12-03",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
+      "ideal_remaining": 36.0,
+      "remaining_hours": 120.0,
+      "reported_spent_hours": 52.0,
       "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
+      "status": "carried",
+      "remaining_quality": "carried",
+      "spent_quality": "reported",
+      "carried_tasks": [
+        "S02-A01",
+        "S02-A02",
+        "S02-A03",
+        "S02-A04",
+        "S02-A05",
+        "S02-A06",
+        "S02-A07",
+        "S02-A08",
+        "S02-A09",
+        "S02-A10",
+        "S02-A11",
+        "S02-A12",
+        "S02-A13",
+        "S02-A14",
+        "S02-A15",
+        "S02-A16",
+        "S02-A17",
+        "S02-A18",
+        "S02-A19",
+        "S02-A20",
+        "S02-B01",
+        "S02-B02",
+        "S02-B03",
+        "S02-B04",
+        "S02-B05",
+        "S02-B06",
+        "S02-B07",
+        "S02-B08",
+        "S02-B09",
+        "S02-B10",
+        "S02-B11",
+        "S02-B12",
+        "S02-B13",
+        "S02-B14",
+        "S02-B15",
+        "S02-B16",
+        "S02-B17",
+        "S02-B18",
+        "S02-B19",
+        "S02-B20"
+      ],
       "observed_remaining_tasks": 0,
       "eligible_tasks": 40,
-      "remaining_sources": [],
+      "remaining_sources": [
+        {
+          "id": "S02-A01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A11",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B11",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        }
+      ],
       "excluded_members": []
     },
     {
       "day": 12,
       "date": "2026-12-04",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
+      "ideal_remaining": 36.0,
+      "remaining_hours": 120.0,
+      "reported_spent_hours": 52.0,
       "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
+      "status": "carried",
+      "remaining_quality": "carried",
+      "spent_quality": "reported",
+      "carried_tasks": [
+        "S02-A01",
+        "S02-A02",
+        "S02-A03",
+        "S02-A04",
+        "S02-A05",
+        "S02-A06",
+        "S02-A07",
+        "S02-A08",
+        "S02-A09",
+        "S02-A10",
+        "S02-A11",
+        "S02-A12",
+        "S02-A13",
+        "S02-A14",
+        "S02-A15",
+        "S02-A16",
+        "S02-A17",
+        "S02-A18",
+        "S02-A19",
+        "S02-A20",
+        "S02-B01",
+        "S02-B02",
+        "S02-B03",
+        "S02-B04",
+        "S02-B05",
+        "S02-B06",
+        "S02-B07",
+        "S02-B08",
+        "S02-B09",
+        "S02-B10",
+        "S02-B11",
+        "S02-B12",
+        "S02-B13",
+        "S02-B14",
+        "S02-B15",
+        "S02-B16",
+        "S02-B17",
+        "S02-B18",
+        "S02-B19",
+        "S02-B20"
+      ],
       "observed_remaining_tasks": 0,
       "eligible_tasks": 40,
-      "remaining_sources": [],
+      "remaining_sources": [
+        {
+          "id": "S02-A01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A11",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-A20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B01",
+          "hours": 3.0,
+          "observed_day": 2,
+          "path": "燃尽图/S02/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B05",
+          "hours": 3.0,
+          "observed_day": 3,
+          "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B07",
+          "hours": 3.0,
+          "observed_day": 4,
+          "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B09",
+          "hours": 3.0,
+          "observed_day": 5,
+          "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B11",
+          "hours": 3.0,
+          "observed_day": 7,
+          "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B12",
+          "hours": 3.0,
+          "observed_day": 6,
+          "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B13",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B14",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B15",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B16",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B17",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B18",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B19",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-B20",
+          "hours": 3,
+          "observed_day": null,
+          "path": "燃尽图/S02/sprint-plan.md",
+          "carried": true
+        }
+      ],
       "excluded_members": []
     },
     {
@@ -3202,11 +5309,11 @@
   "display_reports": [
     {
       "day": 1,
-      "date": "2026-11-25",
+      "date": "2026-11-24",
       "member": "A",
       "path": "燃尽图/S02/daily-scrum/Day01-A.md",
       "present": true,
-      "sha256": "2ef0f6b92d7a66f5f6b8b2ec00d6dab1e3603ac57d385677100d3f1103a30f68",
+      "sha256": "045d70e0225785e5adf89cce9a5d166bfbc2adb30f667f6b661b84d3e3ef9713",
       "valid": true,
       "expected_task_count": 20,
       "submitted_task_count": 1,
@@ -3218,11 +5325,203 @@
     },
     {
       "day": 1,
-      "date": "2026-11-25",
+      "date": "2026-11-24",
       "member": "B",
       "path": "燃尽图/S02/daily-scrum/Day01-B.md",
       "present": true,
-      "sha256": "af6ed1229f0ae696dbc7ff9fe0cd047aff51a0f6307d2feb5825fb05851315a6",
+      "sha256": "eea71647d034d28522e1c57eeeea8f46e98b0fe96db8c230d1d9b0bfcd11d5cf",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 2,
+      "date": "2026-11-25",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day02-A.md",
+      "present": true,
+      "sha256": "96c4b6dc4591d1890b0a5e410bdc43d14462da38044ca53d4cdd6a0c00060948",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 2,
+      "date": "2026-11-25",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day02-B.md",
+      "present": true,
+      "sha256": "fd9fff34fa5697eb5cf3001ad83dea07228b3f6c52a942694ada07c9b3de07f7",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 3,
+      "date": "2026-11-26",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day03-A.md",
+      "present": true,
+      "sha256": "13ea1786d0d5d77460c52230f207e6c547a9a6aef53d6da0118a50b4749951cd",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 3,
+      "date": "2026-11-26",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day03-B.md",
+      "present": true,
+      "sha256": "de66f9dc367f3a7d9c7c2e532fff89d9c77d09606d6216355cdd86d307c14d56",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 4,
+      "date": "2026-11-27",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day04-A.md",
+      "present": true,
+      "sha256": "702607e70e298525e60df9f352eb58e47933f348f9df87bfb9dcba22956824a6",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 4,
+      "date": "2026-11-27",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day04-B.md",
+      "present": true,
+      "sha256": "ef9be9ac782b08a22b42c479c81fb539808677b41195fba5e3ad47abdc804a06",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 5,
+      "date": "2026-11-28",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day05-A.md",
+      "present": true,
+      "sha256": "081a34500dea6166db80c35b2cccba99e37a7f47cd7a95c8a986df6e28eaed22",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 5,
+      "date": "2026-11-28",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day05-B.md",
+      "present": true,
+      "sha256": "f61146a0ac5547dce2c63fa040ba7827fc165594b403eb913f8159f65af0c3bc",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-29",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day06-A.md",
+      "present": true,
+      "sha256": "3ec5c5bf0cc7b528beb5d145883d77fe705b182ce26a30d2b37f06c95afd7f7f",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-29",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day06-B.md",
+      "present": true,
+      "sha256": "69abadd2e38477bc99d51bf61733941a0bf16ef7ffa15b3c34a68383e7ef7a2f",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 7,
+      "date": "2026-11-30",
+      "member": "A",
+      "path": "燃尽图/S02/daily-scrum/Day07-A.md",
+      "present": true,
+      "sha256": "50c6a482196c82d3f4899dc546e06c246fce961d183e530537be439be5121b93",
+      "valid": true,
+      "expected_task_count": 20,
+      "submitted_task_count": 1,
+      "remaining_task_count": 20,
+      "spent_task_count": 20,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 7,
+      "date": "2026-11-30",
+      "member": "B",
+      "path": "燃尽图/S02/daily-scrum/Day07-B.md",
+      "present": true,
+      "sha256": "4dc4417a7609fa21f2e27fd199181f4b148a4354067fa058feb0e94277021cc2",
       "valid": true,
       "expected_task_count": 20,
       "submitted_task_count": 1,
@@ -3517,6 +5816,6 @@
   ],
   "display_plan_verified": true,
   "display_notes": [],
-  "fetched_at_utc": "2026-11-29T12:20:44.253207+00:00",
-  "generated_at_utc": "2026-11-29T12:21:42.215705+00:00"
+  "fetched_at_utc": "2026-12-04T02:41:30.896571+00:00",
+  "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
 }

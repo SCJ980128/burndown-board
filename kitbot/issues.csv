@@ -1,4 +1,5 @@
 ﻿severity,code,day,member,task,path,message
+error,REPORT_SCHEDULE,8,zhengge,,daily-scrum/S02/Day08-zhengge.md,日期须为 YYYY-MM-DD
 warning,UNPINNED_PLAN,,,,,未锁定计划 SHA256，不能自动识别历史基线被修改；请审查后写入配置。
 warning,FORMAT_PLAN_MARKDOWN_TABLE,,,,sprint-plan.md,已从 Markdown 极简计划表直接建立 Sprint 任务基线。
 warning,FORMAT_PLAN_OWNER_NAME,,,,sprint-plan.md,计划中的负责人姓名/别名已自动映射为标准成员代号。
@@ -41,3 +42,15 @@ warning,FORMAT_MARKDOWN_TABLE,6,weihua,,daily-scrum/S02/Day06-weihua.md,已从 M
 info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
 info,PARTIAL_SUBMISSION,,zhengge,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
 info,PARTIAL_SUBMISSION,,yifan,,,2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,weihua,,,2026-11-30 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,fangzhi,,,2026-11-30 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,6,zhengge,,daily-scrum/S02/Day06-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,6,yifan,,daily-scrum/S02/Day06-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,weihua,,,2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,fangzhi,,,2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,7,zhengge,,daily-scrum/S02/Day07-zhengge.md,已从 Markdown 极简工时表格直接读取日报数据。
+warning,FORMAT_MARKDOWN_TABLE,7,yifan,,daily-scrum/S02/Day07-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。
+info,PARTIAL_SUBMISSION,,weihua,,,2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,fangzhi,,,2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。
+info,PARTIAL_SUBMISSION,,zhengge,,,2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。
+warning,FORMAT_MARKDOWN_TABLE,8,yifan,,daily-scrum/S02/Day08-yifan.md,已从 Markdown 极简工时表格直接读取日报数据。

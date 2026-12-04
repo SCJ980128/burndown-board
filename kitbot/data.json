@@ -15,9 +15,18 @@
     "yifan": "陈轶凡"
   },
   "schema_version": 1,
-  "as_of": "2026-11-29",
-  "snapshot": "466af8289abc02c0de9fa50d1210f0a372ed3589",
+  "as_of": "2026-12-04",
+  "snapshot": "21adf465856b9fefebada3534cde887c8369cc57",
   "issues": [
+    {
+      "severity": "error",
+      "code": "REPORT_SCHEDULE",
+      "message": "日期须为 YYYY-MM-DD",
+      "day": 8,
+      "member": "zhengge",
+      "task": "",
+      "path": "daily-scrum/S02/Day08-zhengge.md"
+    },
     {
       "severity": "warning",
       "code": "UNPINNED_PLAN",
@@ -395,6 +404,114 @@
       "task": "",
       "path": "",
       "message": "2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "weihua",
+      "task": "",
+      "path": "",
+      "message": "2026-11-30 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "fangzhi",
+      "task": "",
+      "path": "",
+      "message": "2026-11-30 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 6,
+      "member": "zhengge",
+      "task": "",
+      "path": "daily-scrum/S02/Day06-zhengge.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 6,
+      "member": "yifan",
+      "task": "",
+      "path": "daily-scrum/S02/Day06-yifan.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "weihua",
+      "task": "",
+      "path": "",
+      "message": "2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "fangzhi",
+      "task": "",
+      "path": "",
+      "message": "2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 7,
+      "member": "zhengge",
+      "task": "",
+      "path": "daily-scrum/S02/Day07-zhengge.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 7,
+      "member": "yifan",
+      "task": "",
+      "path": "daily-scrum/S02/Day07-yifan.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "weihua",
+      "task": "",
+      "path": "",
+      "message": "2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "fangzhi",
+      "task": "",
+      "path": "",
+      "message": "2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "zhengge",
+      "task": "",
+      "path": "",
+      "message": "2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 8,
+      "member": "yifan",
+      "task": "",
+      "path": "daily-scrum/S02/Day08-yifan.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
     }
   ],
   "series": [
@@ -500,51 +617,61 @@
     {
       "day": 8,
       "date": "2026-11-30",
-      "ideal_remaining": null,
+      "ideal_remaining": 96.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "weihua",
+        "fangzhi"
+      ]
     },
     {
       "day": 9,
       "date": "2026-12-01",
-      "ideal_remaining": null,
+      "ideal_remaining": 96.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "weihua",
+        "fangzhi"
+      ]
     },
     {
       "day": 10,
       "date": "2026-12-02",
-      "ideal_remaining": null,
+      "ideal_remaining": 96.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "weihua",
+        "fangzhi",
+        "zhengge"
+      ]
     },
     {
       "day": 11,
       "date": "2026-12-03",
-      "ideal_remaining": null,
+      "ideal_remaining": 96.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
+      "status": "no_submission",
       "missing_members": []
     },
     {
       "day": 12,
       "date": "2026-12-04",
-      "ideal_remaining": null,
+      "ideal_remaining": 96.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
+      "status": "no_submission",
       "missing_members": []
     },
     {
@@ -725,7 +852,7 @@
       "member": "zhengge",
       "path": "daily-scrum/S02/Day04-zhengge.md",
       "valid": true,
-      "sha256": "1ff743187c40ad1b686cd84f81741d6c3873ee64688a96a9075c86df2da2700b",
+      "sha256": "1912bb1fa97a131dc610790bf0e772ee3c8d69c55c95f359e6f7708489784761",
       "expected_task_count": 10,
       "present": true,
       "parsed": true,
@@ -755,7 +882,7 @@
       "member": "zhengge",
       "path": "daily-scrum/S02/Day05-zhengge.md",
       "valid": true,
-      "sha256": "4591370e1084637b9769ead3cbc58e491299a5e58809122937b377f2bfe68fe3",
+      "sha256": "f905eb9f321a8fb7bc060ff52999623fc55ade6a21fdf5bb468e8f129250a6c1",
       "expected_task_count": 10,
       "present": true,
       "parsed": true,
@@ -805,6 +932,81 @@
       "present": true,
       "parsed": true,
       "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "zhengge",
+      "path": "daily-scrum/S02/Day06-zhengge.md",
+      "valid": true,
+      "sha256": "4d0203b674e7fd91c8fde327b3169b3c6bb53043f0eff42f72b85f18921c0634",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "yifan",
+      "path": "daily-scrum/S02/Day06-yifan.md",
+      "valid": true,
+      "sha256": "25e80a0204a080fff7f2f2c218da6f29366d1b44fd4175941aa539d7575816f7",
+      "expected_task_count": 12,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-01",
+      "member": "zhengge",
+      "path": "daily-scrum/S02/Day07-zhengge.md",
+      "valid": true,
+      "sha256": "2e7d153c20a010d3580dd6baa0ad5175c60f866ccb51ea8ff523aa89eb1f3c66",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-01",
+      "member": "yifan",
+      "path": "daily-scrum/S02/Day07-yifan.md",
+      "valid": true,
+      "sha256": "46fdab654ae40def22869a8d3aa4b735a7e07e091dfeac336ba30a41f8f47812",
+      "expected_task_count": 12,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-12-02",
+      "member": "yifan",
+      "path": "daily-scrum/S02/Day08-yifan.md",
+      "valid": true,
+      "sha256": "3ce69d5ef950755b1fea9612d0d343ad87d80f8c9ce410c37c701439ac348e23",
+      "expected_task_count": 12,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 2,
       "format_repairs": [
         "FORMAT_MARKDOWN_TABLE"
       ]
@@ -1176,7 +1378,24 @@
   "ideal_workday_count": 14,
   "reporting_mode": "flexible",
   "required_report_days": 10,
-  "unmapped_reports": [],
+  "unmapped_reports": [
+    {
+      "day": 8,
+      "member": "zhengge",
+      "path": "daily-scrum/S02/Day08-zhengge.md",
+      "date": null,
+      "present": true,
+      "sha256": "b7ac0573a7a39cd30293695d569bd328099455e52765bc0db6dcff4c480cdfac",
+      "valid": false,
+      "expected_task_count": 0,
+      "submitted_task_count": null,
+      "remaining_task_count": 0,
+      "spent_task_count": 0,
+      "excluded_tasks": [],
+      "exclusion_reason": "日期须为 YYYY-MM-DD",
+      "filename_repairs": []
+    }
+  ],
   "report_schedule": [
     {
       "day": 1,
@@ -1390,7 +1609,7 @@
           "path": "daily-scrum/S02/Day04-zhengge.md",
           "date": "2026-11-26",
           "present": true,
-          "sha256": "1ff743187c40ad1b686cd84f81741d6c3873ee64688a96a9075c86df2da2700b",
+          "sha256": "1912bb1fa97a131dc610790bf0e772ee3c8d69c55c95f359e6f7708489784761",
           "valid": false,
           "expected_task_count": 0,
           "submitted_task_count": 1,
@@ -1436,7 +1655,7 @@
           "path": "daily-scrum/S02/Day05-zhengge.md",
           "date": "2026-11-27",
           "present": true,
-          "sha256": "4591370e1084637b9769ead3cbc58e491299a5e58809122937b377f2bfe68fe3",
+          "sha256": "f905eb9f321a8fb7bc060ff52999623fc55ade6a21fdf5bb468e8f129250a6c1",
           "valid": false,
           "expected_task_count": 0,
           "submitted_task_count": 1,
@@ -1535,12 +1754,45 @@
     {
       "day": 8,
       "date": "2026-11-30",
-      "entries": {},
+      "entries": {
+        "zhengge": {
+          "day": 6,
+          "member": "zhengge",
+          "path": "daily-scrum/S02/Day06-zhengge.md",
+          "date": "2026-11-30",
+          "present": true,
+          "sha256": "4d0203b674e7fd91c8fde327b3169b3c6bb53043f0eff42f72b85f18921c0634",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "yifan": {
+          "day": 6,
+          "member": "yifan",
+          "path": "daily-scrum/S02/Day06-yifan.md",
+          "date": "2026-11-30",
+          "present": true,
+          "sha256": "25e80a0204a080fff7f2f2c218da6f29366d1b44fd4175941aa539d7575816f7",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
       "active_days": {
         "weihua": 6,
         "fangzhi": 0,
-        "zhengge": 5,
-        "yifan": 5
+        "zhengge": 6,
+        "yifan": 6
       },
       "reference_day": 0,
       "rejected_members": []
@@ -1548,12 +1800,45 @@
     {
       "day": 9,
       "date": "2026-12-01",
-      "entries": {},
+      "entries": {
+        "zhengge": {
+          "day": 7,
+          "member": "zhengge",
+          "path": "daily-scrum/S02/Day07-zhengge.md",
+          "date": "2026-12-01",
+          "present": true,
+          "sha256": "2e7d153c20a010d3580dd6baa0ad5175c60f866ccb51ea8ff523aa89eb1f3c66",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "yifan": {
+          "day": 7,
+          "member": "yifan",
+          "path": "daily-scrum/S02/Day07-yifan.md",
+          "date": "2026-12-01",
+          "present": true,
+          "sha256": "46fdab654ae40def22869a8d3aa4b735a7e07e091dfeac336ba30a41f8f47812",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
       "active_days": {
         "weihua": 6,
         "fangzhi": 0,
-        "zhengge": 5,
-        "yifan": 5
+        "zhengge": 7,
+        "yifan": 7
       },
       "reference_day": 0,
       "rejected_members": []
@@ -1561,12 +1846,29 @@
     {
       "day": 10,
       "date": "2026-12-02",
-      "entries": {},
+      "entries": {
+        "yifan": {
+          "day": 8,
+          "member": "yifan",
+          "path": "daily-scrum/S02/Day08-yifan.md",
+          "date": "2026-12-02",
+          "present": true,
+          "sha256": "3ce69d5ef950755b1fea9612d0d343ad87d80f8c9ce410c37c701439ac348e23",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 2,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
+      },
       "active_days": {
         "weihua": 6,
         "fangzhi": 0,
-        "zhengge": 5,
-        "yifan": 5
+        "zhengge": 7,
+        "yifan": 8
       },
       "reference_day": 0,
       "rejected_members": []
@@ -1578,8 +1880,8 @@
       "active_days": {
         "weihua": 6,
         "fangzhi": 0,
-        "zhengge": 5,
-        "yifan": 5
+        "zhengge": 7,
+        "yifan": 8
       },
       "reference_day": 0,
       "rejected_members": []
@@ -1591,8 +1893,8 @@
       "active_days": {
         "weihua": 6,
         "fangzhi": 0,
-        "zhengge": 5,
-        "yifan": 5
+        "zhengge": 7,
+        "yifan": 8
       },
       "reference_day": 0,
       "rejected_members": []
@@ -1604,8 +1906,8 @@
       "active_days": {
         "weihua": 6,
         "fangzhi": 0,
-        "zhengge": 5,
-        "yifan": 5
+        "zhengge": 7,
+        "yifan": 8
       },
       "reference_day": 0,
       "rejected_members": []
@@ -1617,8 +1919,8 @@
       "active_days": {
         "weihua": 6,
         "fangzhi": 0,
-        "zhengge": 5,
-        "yifan": 5
+        "zhengge": 7,
+        "yifan": 8
       },
       "reference_day": 0,
       "rejected_members": []
@@ -1631,8 +1933,8 @@
     "member_days": {
       "weihua": 6,
       "fangzhi": 0,
-      "zhengge": 5,
-      "yifan": 5
+      "zhengge": 7,
+      "yifan": 8
     },
     "deadline": "2026-12-06",
     "deadline_reached": false,
@@ -4192,81 +4494,1995 @@
     {
       "day": 8,
       "date": "2026-11-30",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
+      "ideal_remaining": 96.0,
+      "remaining_hours": 77.0,
+      "reported_spent_hours": 51.0,
+      "reported_daily_spent": 6.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "S02-D01-CLASS-WEIHUA",
+        "S02-D01-CLASS-YIFAN",
+        "S02-D01-FANGZHI",
+        "S02-D01-WEIHUA",
+        "S02-D01-YIFAN",
+        "S02-D02-CAD-WEIHUA",
+        "S02-D02-FANGZHI",
+        "S02-D02-PLAY-YIFAN",
+        "S02-D02-WEIHUA",
+        "S02-D02-YIFAN",
+        "S02-D02-ZHENGGE",
+        "S02-D03-CAD-WEIHUA",
+        "S02-D03-FANGZHI",
+        "S02-D03-WEIHUA",
+        "S02-D03-YIFAN",
+        "S02-D03-ZHENGGE",
+        "S02-D04-CAD-WEIHUA",
+        "S02-D04-FANGZHI",
+        "S02-D04-WEIHUA",
+        "S02-D04-YIFAN",
+        "S02-D04-ZHENGGE",
+        "S02-D05-FANGZHI",
+        "S02-D05-PRINT-WEIHUA",
+        "S02-D05-WEIHUA",
+        "S02-D05-ZHENGGE",
+        "S02-D06-FANGZHI",
+        "S02-D06-R34-WEIHUA",
+        "S02-D06-WEIHUA",
+        "S02-D07-FANGZHI",
+        "S02-D07-WEIHUA",
+        "S02-D08-FANGZHI",
+        "S02-D08-WEIHUA",
+        "S02-D09-FANGZHI",
+        "S02-D09-WEIHUA",
+        "S02-D10-FANGZHI",
+        "S02-D10-WEIHUA"
+      ],
+      "observed_remaining_tasks": 12,
       "eligible_tasks": 48,
-      "remaining_sources": [],
-      "excluded_members": []
+      "remaining_sources": [
+        {
+          "id": "S02-D01-CLASS-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-CLASS-YIFAN",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-YIFAN",
+          "hours": 1.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D02-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-PLAY-YIFAN",
+          "hours": 4.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-YIFAN",
+          "hours": 2.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-YIFAN",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-YIFAN",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-PRINT-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-YIFAN",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-yifan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D05-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-R34-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D06-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-zhengge.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D07-FANGZHI",
+          "hours": 1,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-YIFAN",
+          "hours": 1,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D07-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D08-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D08-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D09-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D09-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D10-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D10-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        }
+      ],
+      "excluded_members": [
+        "weihua",
+        "fangzhi"
+      ]
     },
     {
       "day": 9,
       "date": "2026-12-01",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
+      "ideal_remaining": 96.0,
+      "remaining_hours": 74.0,
+      "reported_spent_hours": 55.0,
+      "reported_daily_spent": 4.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "S02-D01-CLASS-WEIHUA",
+        "S02-D01-CLASS-YIFAN",
+        "S02-D01-FANGZHI",
+        "S02-D01-WEIHUA",
+        "S02-D01-YIFAN",
+        "S02-D02-CAD-WEIHUA",
+        "S02-D02-FANGZHI",
+        "S02-D02-PLAY-YIFAN",
+        "S02-D02-WEIHUA",
+        "S02-D02-YIFAN",
+        "S02-D02-ZHENGGE",
+        "S02-D03-CAD-WEIHUA",
+        "S02-D03-FANGZHI",
+        "S02-D03-WEIHUA",
+        "S02-D03-YIFAN",
+        "S02-D03-ZHENGGE",
+        "S02-D04-CAD-WEIHUA",
+        "S02-D04-FANGZHI",
+        "S02-D04-WEIHUA",
+        "S02-D04-YIFAN",
+        "S02-D04-ZHENGGE",
+        "S02-D05-FANGZHI",
+        "S02-D05-PRINT-WEIHUA",
+        "S02-D05-WEIHUA",
+        "S02-D05-YIFAN",
+        "S02-D05-ZHENGGE",
+        "S02-D06-FANGZHI",
+        "S02-D06-R34-WEIHUA",
+        "S02-D06-WEIHUA",
+        "S02-D06-ZHENGGE",
+        "S02-D07-FANGZHI",
+        "S02-D07-WEIHUA",
+        "S02-D08-FANGZHI",
+        "S02-D08-WEIHUA",
+        "S02-D09-FANGZHI",
+        "S02-D09-WEIHUA",
+        "S02-D10-FANGZHI",
+        "S02-D10-WEIHUA"
+      ],
+      "observed_remaining_tasks": 10,
       "eligible_tasks": 48,
-      "remaining_sources": [],
-      "excluded_members": []
+      "remaining_sources": [
+        {
+          "id": "S02-D01-CLASS-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-CLASS-YIFAN",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-YIFAN",
+          "hours": 1.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D02-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-PLAY-YIFAN",
+          "hours": 4.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-YIFAN",
+          "hours": 2.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-YIFAN",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-YIFAN",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-PRINT-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-YIFAN",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-R34-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-YIFAN",
+          "hours": 1.0,
+          "observed_day": 7,
+          "path": "daily-scrum/S02/Day07-yifan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D06-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-FANGZHI",
+          "hours": 1,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-YIFAN",
+          "hours": 1,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D07-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "daily-scrum/S02/Day07-zhengge.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D08-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D08-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D09-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D09-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D10-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D10-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        }
+      ],
+      "excluded_members": [
+        "weihua",
+        "fangzhi"
+      ]
     },
     {
       "day": 10,
       "date": "2026-12-02",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
+      "ideal_remaining": 96.0,
+      "remaining_hours": 72.0,
+      "reported_spent_hours": 58.0,
+      "reported_daily_spent": 3.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "S02-D01-CLASS-WEIHUA",
+        "S02-D01-CLASS-YIFAN",
+        "S02-D01-FANGZHI",
+        "S02-D01-WEIHUA",
+        "S02-D01-YIFAN",
+        "S02-D01-ZHENGGE",
+        "S02-D02-CAD-WEIHUA",
+        "S02-D02-FANGZHI",
+        "S02-D02-PLAY-YIFAN",
+        "S02-D02-WEIHUA",
+        "S02-D02-YIFAN",
+        "S02-D02-ZHENGGE",
+        "S02-D03-CAD-WEIHUA",
+        "S02-D03-FANGZHI",
+        "S02-D03-WEIHUA",
+        "S02-D03-YIFAN",
+        "S02-D03-ZHENGGE",
+        "S02-D04-CAD-WEIHUA",
+        "S02-D04-FANGZHI",
+        "S02-D04-WEIHUA",
+        "S02-D04-YIFAN",
+        "S02-D04-ZHENGGE",
+        "S02-D05-FANGZHI",
+        "S02-D05-PRINT-WEIHUA",
+        "S02-D05-WEIHUA",
+        "S02-D05-YIFAN",
+        "S02-D05-ZHENGGE",
+        "S02-D06-FANGZHI",
+        "S02-D06-R34-WEIHUA",
+        "S02-D06-WEIHUA",
+        "S02-D06-YIFAN",
+        "S02-D06-ZHENGGE",
+        "S02-D07-FANGZHI",
+        "S02-D07-WEIHUA",
+        "S02-D07-ZHENGGE",
+        "S02-D08-FANGZHI",
+        "S02-D08-WEIHUA",
+        "S02-D08-ZHENGGE",
+        "S02-D09-FANGZHI",
+        "S02-D09-WEIHUA",
+        "S02-D09-ZHENGGE",
+        "S02-D10-FANGZHI",
+        "S02-D10-WEIHUA",
+        "S02-D10-ZHENGGE"
+      ],
+      "observed_remaining_tasks": 4,
       "eligible_tasks": 48,
-      "remaining_sources": [],
-      "excluded_members": []
+      "remaining_sources": [
+        {
+          "id": "S02-D01-CLASS-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-CLASS-YIFAN",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-YIFAN",
+          "hours": 1.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-PLAY-YIFAN",
+          "hours": 4.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-YIFAN",
+          "hours": 2.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-YIFAN",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-YIFAN",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-PRINT-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-YIFAN",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-R34-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-YIFAN",
+          "hours": 1.0,
+          "observed_day": 7,
+          "path": "daily-scrum/S02/Day07-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-FANGZHI",
+          "hours": 1,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-YIFAN",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "daily-scrum/S02/Day08-yifan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D07-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "daily-scrum/S02/Day07-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-YIFAN",
+          "hours": 1.0,
+          "observed_day": 8,
+          "path": "daily-scrum/S02/Day08-yifan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D08-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D09-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "S02-D10-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "weihua",
+        "fangzhi",
+        "zhengge"
+      ]
     },
     {
       "day": 11,
       "date": "2026-12-03",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
+      "ideal_remaining": 96.0,
+      "remaining_hours": 72.0,
+      "reported_spent_hours": 58.0,
       "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
+      "status": "carried",
+      "remaining_quality": "carried",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "S02-D01-CLASS-WEIHUA",
+        "S02-D01-CLASS-YIFAN",
+        "S02-D01-FANGZHI",
+        "S02-D01-WEIHUA",
+        "S02-D01-YIFAN",
+        "S02-D01-ZHENGGE",
+        "S02-D02-CAD-WEIHUA",
+        "S02-D02-FANGZHI",
+        "S02-D02-PLAY-YIFAN",
+        "S02-D02-WEIHUA",
+        "S02-D02-YIFAN",
+        "S02-D02-ZHENGGE",
+        "S02-D03-CAD-WEIHUA",
+        "S02-D03-FANGZHI",
+        "S02-D03-WEIHUA",
+        "S02-D03-YIFAN",
+        "S02-D03-ZHENGGE",
+        "S02-D04-CAD-WEIHUA",
+        "S02-D04-FANGZHI",
+        "S02-D04-WEIHUA",
+        "S02-D04-YIFAN",
+        "S02-D04-ZHENGGE",
+        "S02-D05-FANGZHI",
+        "S02-D05-PRINT-WEIHUA",
+        "S02-D05-WEIHUA",
+        "S02-D05-YIFAN",
+        "S02-D05-ZHENGGE",
+        "S02-D06-FANGZHI",
+        "S02-D06-R34-WEIHUA",
+        "S02-D06-WEIHUA",
+        "S02-D06-YIFAN",
+        "S02-D06-ZHENGGE",
+        "S02-D07-FANGZHI",
+        "S02-D07-WEIHUA",
+        "S02-D07-YIFAN",
+        "S02-D07-ZHENGGE",
+        "S02-D08-FANGZHI",
+        "S02-D08-WEIHUA",
+        "S02-D08-YIFAN",
+        "S02-D08-ZHENGGE",
+        "S02-D09-FANGZHI",
+        "S02-D09-WEIHUA",
+        "S02-D09-YIFAN",
+        "S02-D09-ZHENGGE",
+        "S02-D10-FANGZHI",
+        "S02-D10-WEIHUA",
+        "S02-D10-YIFAN",
+        "S02-D10-ZHENGGE"
+      ],
       "observed_remaining_tasks": 0,
       "eligible_tasks": 48,
-      "remaining_sources": [],
+      "remaining_sources": [
+        {
+          "id": "S02-D01-CLASS-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-CLASS-YIFAN",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-YIFAN",
+          "hours": 1.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-PLAY-YIFAN",
+          "hours": 4.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-YIFAN",
+          "hours": 2.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-YIFAN",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-YIFAN",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-PRINT-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-YIFAN",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-R34-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-YIFAN",
+          "hours": 1.0,
+          "observed_day": 7,
+          "path": "daily-scrum/S02/Day07-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-FANGZHI",
+          "hours": 1,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-YIFAN",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "daily-scrum/S02/Day08-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "daily-scrum/S02/Day07-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-YIFAN",
+          "hours": 1.0,
+          "observed_day": 8,
+          "path": "daily-scrum/S02/Day08-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        }
+      ],
       "excluded_members": []
     },
     {
       "day": 12,
       "date": "2026-12-04",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
+      "ideal_remaining": 96.0,
+      "remaining_hours": 72.0,
+      "reported_spent_hours": 58.0,
       "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
+      "status": "carried",
+      "remaining_quality": "carried",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "S02-D01-CLASS-WEIHUA",
+        "S02-D01-CLASS-YIFAN",
+        "S02-D01-FANGZHI",
+        "S02-D01-WEIHUA",
+        "S02-D01-YIFAN",
+        "S02-D01-ZHENGGE",
+        "S02-D02-CAD-WEIHUA",
+        "S02-D02-FANGZHI",
+        "S02-D02-PLAY-YIFAN",
+        "S02-D02-WEIHUA",
+        "S02-D02-YIFAN",
+        "S02-D02-ZHENGGE",
+        "S02-D03-CAD-WEIHUA",
+        "S02-D03-FANGZHI",
+        "S02-D03-WEIHUA",
+        "S02-D03-YIFAN",
+        "S02-D03-ZHENGGE",
+        "S02-D04-CAD-WEIHUA",
+        "S02-D04-FANGZHI",
+        "S02-D04-WEIHUA",
+        "S02-D04-YIFAN",
+        "S02-D04-ZHENGGE",
+        "S02-D05-FANGZHI",
+        "S02-D05-PRINT-WEIHUA",
+        "S02-D05-WEIHUA",
+        "S02-D05-YIFAN",
+        "S02-D05-ZHENGGE",
+        "S02-D06-FANGZHI",
+        "S02-D06-R34-WEIHUA",
+        "S02-D06-WEIHUA",
+        "S02-D06-YIFAN",
+        "S02-D06-ZHENGGE",
+        "S02-D07-FANGZHI",
+        "S02-D07-WEIHUA",
+        "S02-D07-YIFAN",
+        "S02-D07-ZHENGGE",
+        "S02-D08-FANGZHI",
+        "S02-D08-WEIHUA",
+        "S02-D08-YIFAN",
+        "S02-D08-ZHENGGE",
+        "S02-D09-FANGZHI",
+        "S02-D09-WEIHUA",
+        "S02-D09-YIFAN",
+        "S02-D09-ZHENGGE",
+        "S02-D10-FANGZHI",
+        "S02-D10-WEIHUA",
+        "S02-D10-YIFAN",
+        "S02-D10-ZHENGGE"
+      ],
       "observed_remaining_tasks": 0,
       "eligible_tasks": 48,
-      "remaining_sources": [],
+      "remaining_sources": [
+        {
+          "id": "S02-D01-CLASS-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-CLASS-YIFAN",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "daily-scrum/S02/Day01-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-YIFAN",
+          "hours": 1.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D01-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-PLAY-YIFAN",
+          "hours": 4.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-YIFAN",
+          "hours": 2.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D02-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "daily-scrum/S02/Day02-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-YIFAN",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D03-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 3,
+          "path": "daily-scrum/S02/Day03-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-CAD-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-YIFAN",
+          "hours": 1.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D04-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 4,
+          "path": "daily-scrum/S02/Day04-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-FANGZHI",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-PRINT-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-YIFAN",
+          "hours": 1.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D05-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "daily-scrum/S02/Day05-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-R34-WEIHUA",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-weihua.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-YIFAN",
+          "hours": 1.0,
+          "observed_day": 7,
+          "path": "daily-scrum/S02/Day07-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D06-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "daily-scrum/S02/Day06-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-FANGZHI",
+          "hours": 1,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-WEIHUA",
+          "hours": 3,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-YIFAN",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "daily-scrum/S02/Day08-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D07-ZHENGGE",
+          "hours": 0.0,
+          "observed_day": 7,
+          "path": "daily-scrum/S02/Day07-zhengge.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-YIFAN",
+          "hours": 1.0,
+          "observed_day": 8,
+          "path": "daily-scrum/S02/Day08-yifan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D08-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D09-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-FANGZHI",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-WEIHUA",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-YIFAN",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "S02-D10-ZHENGGE",
+          "hours": 2,
+          "observed_day": null,
+          "path": "sprint-plan.md",
+          "carried": true
+        }
+      ],
       "excluded_members": []
     },
     {
@@ -4303,6 +6519,22 @@
     }
   ],
   "display_reports": [
+    {
+      "day": 8,
+      "member": "zhengge",
+      "path": "daily-scrum/S02/Day08-zhengge.md",
+      "date": null,
+      "present": true,
+      "sha256": "b7ac0573a7a39cd30293695d569bd328099455e52765bc0db6dcff4c480cdfac",
+      "valid": false,
+      "expected_task_count": 0,
+      "submitted_task_count": null,
+      "remaining_task_count": 0,
+      "spent_task_count": 0,
+      "excluded_tasks": [],
+      "exclusion_reason": "日期须为 YYYY-MM-DD",
+      "filename_repairs": []
+    },
     {
       "day": 1,
       "date": "2026-11-23",
@@ -4469,7 +6701,7 @@
       "member": "zhengge",
       "path": "daily-scrum/S02/Day04-zhengge.md",
       "present": true,
-      "sha256": "1ff743187c40ad1b686cd84f81741d6c3873ee64688a96a9075c86df2da2700b",
+      "sha256": "1912bb1fa97a131dc610790bf0e772ee3c8d69c55c95f359e6f7708489784761",
       "valid": true,
       "expected_task_count": 10,
       "submitted_task_count": 1,
@@ -4501,7 +6733,7 @@
       "member": "zhengge",
       "path": "daily-scrum/S02/Day05-zhengge.md",
       "present": true,
-      "sha256": "4591370e1084637b9769ead3cbc58e491299a5e58809122937b377f2bfe68fe3",
+      "sha256": "f905eb9f321a8fb7bc060ff52999623fc55ade6a21fdf5bb468e8f129250a6c1",
       "valid": true,
       "expected_task_count": 10,
       "submitted_task_count": 1,
@@ -4555,6 +6787,86 @@
       "submitted_task_count": 1,
       "remaining_task_count": 16,
       "spent_task_count": 16,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "zhengge",
+      "path": "daily-scrum/S02/Day06-zhengge.md",
+      "present": true,
+      "sha256": "4d0203b674e7fd91c8fde327b3169b3c6bb53043f0eff42f72b85f18921c0634",
+      "valid": true,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "yifan",
+      "path": "daily-scrum/S02/Day06-yifan.md",
+      "present": true,
+      "sha256": "25e80a0204a080fff7f2f2c218da6f29366d1b44fd4175941aa539d7575816f7",
+      "valid": true,
+      "expected_task_count": 12,
+      "submitted_task_count": 1,
+      "remaining_task_count": 12,
+      "spent_task_count": 12,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 7,
+      "date": "2026-12-01",
+      "member": "zhengge",
+      "path": "daily-scrum/S02/Day07-zhengge.md",
+      "present": true,
+      "sha256": "2e7d153c20a010d3580dd6baa0ad5175c60f866ccb51ea8ff523aa89eb1f3c66",
+      "valid": true,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 7,
+      "date": "2026-12-01",
+      "member": "yifan",
+      "path": "daily-scrum/S02/Day07-yifan.md",
+      "present": true,
+      "sha256": "46fdab654ae40def22869a8d3aa4b735a7e07e091dfeac336ba30a41f8f47812",
+      "valid": true,
+      "expected_task_count": 12,
+      "submitted_task_count": 1,
+      "remaining_task_count": 12,
+      "spent_task_count": 12,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 8,
+      "date": "2026-12-02",
+      "member": "yifan",
+      "path": "daily-scrum/S02/Day08-yifan.md",
+      "present": true,
+      "sha256": "3ce69d5ef950755b1fea9612d0d343ad87d80f8c9ce410c37c701439ac348e23",
+      "valid": true,
+      "expected_task_count": 12,
+      "submitted_task_count": 2,
+      "remaining_task_count": 12,
+      "spent_task_count": 12,
       "excluded_tasks": [],
       "exclusion_reason": "",
       "parsed": true
@@ -4908,6 +7220,6 @@
   ],
   "display_plan_verified": true,
   "display_notes": [],
-  "fetched_at_utc": "2026-11-29T12:21:38.935060+00:00",
-  "generated_at_utc": "2026-11-29T12:21:42.215705+00:00"
+  "fetched_at_utc": "2026-12-04T02:41:59.167960+00:00",
+  "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
 }

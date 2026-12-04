@@ -14,7 +14,7 @@
     "C": "杨凯辰"
   },
   "schema_version": 1,
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-04",
   "snapshot": "e184a52faf27d681fc0d0d1d023d52f98e3d3bb4",
   "issues": [
     {
@@ -310,6 +310,6 @@
   ],
   "display_tasks": [],
   "display_notes": [],
-  "fetched_at_utc": "2026-11-29T12:20:14.163412+00:00",
-  "generated_at_utc": "2026-11-29T12:21:42.215705+00:00"
+  "fetched_at_utc": "2026-12-04T02:40:47.864408+00:00",
+  "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
 }

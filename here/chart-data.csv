@@ -4,13 +4,13 @@
 2,2026-11-24,81.0,78.0,12.0,3.0,estimated,partial,unverified,9,30,"HW-01, HW-02, HW-03, HW-04, HW-05, HW-06, HW-07, HW-08, HW-09, HW-10, SW-01, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10","A, C"
 3,2026-11-25,81.0,73.0,18.0,6.0,estimated,partial,unverified,17,30,"HW-01, SW-01, SW-02, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10",C
 4,2026-11-26,81.0,71.0,21.0,3.0,estimated,partial,unverified,7,30,"HW-01, HW-02, HW-03, HW-04, HW-05, HW-06, HW-07, HW-08, HW-09, HW-10, SW-01, SW-02, SW-03, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10","A, C"
-5,2026-11-27,81.0,71.0,24.0,3.0,estimated,partial,unverified,8,30,"HW-01, HW-02, SW-01, SW-02, SW-03, SW-04, SW-05, SW-06, SW-07, SW-08, SW-09, SW-10, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10","B, C"
-6,2026-11-28,81.0,69.0,26.0,2.0,estimated,partial,unverified,8,30,"HW-01, HW-02, SW-01, SW-02, SW-03, SW-04, SW-05, SW-06, SW-07, SW-08, SW-09, SW-10, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10","B, C"
-7,2026-11-29,81.0,68.0,29.0,3.0,estimated,partial,unverified,8,30,"HW-01, HW-02, SW-01, SW-02, SW-03, SW-04, SW-05, SW-06, SW-07, SW-08, SW-09, SW-10, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10","B, C"
-8,2026-11-30,,,,,future,future,future,0,30,,
-9,2026-12-01,,,,,future,future,future,0,30,,
-10,2026-12-02,,,,,future,future,future,0,30,,
-11,2026-12-03,,,,,future,future,future,0,30,,
-12,2026-12-04,,,,,future,future,future,0,30,,
-13,2026-12-05,,,,,future,future,future,0,30,,
-14,2026-12-06,,,,,future,future,future,0,30,,
+5,2026-11-27,81.0,70.0,25.0,4.0,estimated,partial,unverified,14,30,"HW-01, HW-02, SW-01, SW-02, SW-03, SW-04, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10",C
+6,2026-11-28,81.0,68.0,27.0,2.0,estimated,partial,unverified,8,30,"HW-01, HW-02, SW-01, SW-02, SW-03, SW-04, SW-05, SW-06, SW-07, SW-08, SW-09, SW-10, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10","B, C"
+7,2026-11-29,81.0,67.0,30.0,3.0,estimated,partial,unverified,8,30,"HW-01, HW-02, SW-01, SW-02, SW-03, SW-04, SW-05, SW-06, SW-07, SW-08, SW-09, SW-10, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10","B, C"
+8,2026-11-30,72.0,67.0,39.0,9.0,estimated,partial,unverified,24,33,"HW-01, HW-02, HW-03, SW-01, SW-02, SW-03, SW-04, SW-05, UX-01",
+9,2026-12-01,72.0,65.0,42.0,3.0,estimated,partial,unverified,5,33,"HW-01, HW-02, HW-03, HW-04, HW-05, HW-06, HW-07, HW-08, HW-09, HW-10, HW-11, SW-01, SW-02, SW-03, SW-04, SW-05, SW-11, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10, UX-11","A, C"
+10,2026-12-02,72.0,62.0,45.0,3.0,estimated,partial,unverified,11,33,"HW-01, HW-02, HW-03, HW-11, SW-01, SW-02, SW-03, SW-04, SW-05, SW-06, SW-11, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10, UX-11",C
+11,2026-12-03,72.0,59.0,48.0,3.0,estimated,partial,unverified,3,33,"HW-01, HW-02, HW-03, HW-04, HW-05, HW-06, HW-07, HW-08, HW-09, HW-10, HW-11, SW-01, SW-02, SW-03, SW-04, SW-05, SW-06, SW-07, SW-11, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10, UX-11","A, C"
+12,2026-12-04,72.0,56.0,51.0,3.0,estimated,partial,unverified,2,33,"HW-01, HW-02, HW-03, HW-04, HW-05, HW-06, HW-07, HW-08, HW-09, HW-10, HW-11, SW-01, SW-02, SW-03, SW-04, SW-05, SW-06, SW-07, SW-08, SW-11, UX-01, UX-02, UX-03, UX-04, UX-05, UX-06, UX-07, UX-08, UX-09, UX-10, UX-11","A, C"
+13,2026-12-05,,,,,future,future,future,0,33,,
+14,2026-12-06,,,,,future,future,future,0,33,,

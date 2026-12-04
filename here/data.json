@@ -14,8 +14,8 @@
     "C": "林沂蒙"
   },
   "schema_version": 1,
-  "as_of": "2026-11-29",
-  "snapshot": "62cca754f69841025a5157cc9c057c387c256ea9",
+  "as_of": "2026-12-04",
+  "snapshot": "4224eda6b814e6199f1b3bce95ef42693d1a2f5c",
   "issues": [
     {
       "severity": "warning",
@@ -225,13 +225,13 @@
       "message": "已从 Markdown 极简工时表格直接读取日报数据。"
     },
     {
-      "severity": "info",
-      "code": "PARTIAL_SUBMISSION",
-      "day": null,
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 5,
       "member": "B",
       "task": "",
-      "path": "",
-      "message": "2026-11-27 尚未见该成员日报，保留最近状态；不算每日缺交。"
+      "path": "Beta Test/daily-scrum/Day05-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
     },
     {
       "severity": "info",
@@ -295,6 +295,222 @@
       "task": "",
       "path": "",
       "message": "2026-11-29 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "SCOPE_ADDED",
+      "day": 6,
+      "member": "B",
+      "task": "SW-11",
+      "path": "",
+      "message": "新增 3h；课程安排：11/30 为课程学习与计划讨论；原 Day06 起各项任务顺延一天（见执行口径）。；理想线基线保持不变。"
+    },
+    {
+      "severity": "info",
+      "code": "SCOPE_ADDED",
+      "day": 6,
+      "member": "A",
+      "task": "HW-11",
+      "path": "",
+      "message": "新增 3h；课程安排：11/30 为课程学习与计划讨论；原 Day06 起各项任务顺延一天（见执行口径）。；理想线基线保持不变。"
+    },
+    {
+      "severity": "info",
+      "code": "SCOPE_ADDED",
+      "day": 6,
+      "member": "C",
+      "task": "UX-11",
+      "path": "",
+      "message": "新增 3h；课程安排：11/30 为课程学习与计划讨论；原 Day06 起各项任务顺延一天（见执行口径）。；理想线基线保持不变。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 6,
+      "member": "A",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day06-A.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 6,
+      "member": "A",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day06-A.md",
+      "message": "HW-11: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 6,
+      "member": "B",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day06-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 6,
+      "member": "C",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day06-C.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 6,
+      "member": "C",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day06-C.md",
+      "message": "UX-11: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "A",
+      "task": "",
+      "path": "",
+      "message": "2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 7,
+      "member": "B",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day07-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "C",
+      "task": "",
+      "path": "",
+      "message": "2026-12-01 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FUTURE_SCOPE_TASK_IGNORED",
+      "day": 7,
+      "member": "A",
+      "task": "HW-12",
+      "path": "Beta Test/daily-scrum/Day07-A.md",
+      "message": "任务 HW-12 纳入日为 Day08，当前 Day07 尚未纳入范围，已自动忽略。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 7,
+      "member": "A",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day07-A.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 8,
+      "member": "B",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day08-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 8,
+      "member": "B",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day08-B.md",
+      "message": "SW-07: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "C",
+      "task": "",
+      "path": "",
+      "message": "2026-12-02 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "A",
+      "task": "",
+      "path": "",
+      "message": "2026-12-03 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 9,
+      "member": "B",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day09-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 9,
+      "member": "B",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day09-B.md",
+      "message": "SW-08: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "C",
+      "task": "",
+      "path": "",
+      "message": "2026-12-03 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "A",
+      "task": "",
+      "path": "",
+      "message": "2026-12-04 尚未见该成员日报，保留最近状态；不算每日缺交。"
+    },
+    {
+      "severity": "warning",
+      "code": "FORMAT_MARKDOWN_TABLE",
+      "day": 10,
+      "member": "B",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day10-B.md",
+      "message": "已从 Markdown 极简工时表格直接读取日报数据。"
+    },
+    {
+      "severity": "error",
+      "code": "INVALID_REPORT",
+      "day": 10,
+      "member": "B",
+      "task": "",
+      "path": "Beta Test/daily-scrum/Day10-B.md",
+      "message": "SW-09: 完成任务必须有证据及验证方式"
+    },
+    {
+      "severity": "info",
+      "code": "PARTIAL_SUBMISSION",
+      "day": null,
+      "member": "C",
+      "task": "",
+      "path": "",
+      "message": "2026-12-04 尚未见该成员日报，保留最近状态；不算每日缺交。"
     }
   ],
   "series": [
@@ -369,7 +585,6 @@
       "daily_spent": null,
       "status": "incomplete",
       "missing_members": [
-        "B",
         "C"
       ]
     },
@@ -402,52 +617,69 @@
     {
       "day": 8,
       "date": "2026-11-30",
-      "ideal_remaining": null,
+      "ideal_remaining": 72.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "A",
+        "C"
+      ]
     },
     {
       "day": 9,
       "date": "2026-12-01",
-      "ideal_remaining": null,
+      "ideal_remaining": 72.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "A",
+        "C"
+      ]
     },
     {
       "day": 10,
       "date": "2026-12-02",
-      "ideal_remaining": null,
+      "ideal_remaining": 72.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "B",
+        "C"
+      ]
     },
     {
       "day": 11,
       "date": "2026-12-03",
-      "ideal_remaining": null,
+      "ideal_remaining": 72.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "day": 12,
       "date": "2026-12-04",
-      "ideal_remaining": null,
+      "ideal_remaining": 72.0,
       "actual_remaining": null,
       "actual_spent": null,
       "daily_spent": null,
-      "status": "future",
-      "missing_members": []
+      "status": "incomplete",
+      "missing_members": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "day": 13,
@@ -592,6 +824,21 @@
       ]
     },
     {
+      "day": 5,
+      "date": "2026-11-27",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day05-B.md",
+      "valid": true,
+      "sha256": "975e31fc9ef4b568571d6871e8c1420003bcf68a88cbbdde1c726f208be366fb",
+      "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
       "day": 4,
       "date": "2026-11-28",
       "member": "A",
@@ -614,6 +861,126 @@
       "valid": true,
       "sha256": "fc6718be5becc476332a36018eadaf6c34734aed2309573a00215f35be48e348",
       "expected_task_count": 10,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "A",
+      "path": "Beta Test/daily-scrum/Day06-A.md",
+      "valid": false,
+      "sha256": "5ef60f1bd292458b57beca580fba4b9fe732ef2be0ab1935f4bab1845fe40e92",
+      "expected_task_count": 11,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day06-B.md",
+      "valid": true,
+      "sha256": "e3b2e4845ded1204f5de848c2976eda0c740d5a447127a453d6d1f45e0e4b905",
+      "expected_task_count": 11,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "C",
+      "path": "Beta Test/daily-scrum/Day06-C.md",
+      "valid": false,
+      "sha256": "a26af28ad29fa56bcf41a0632b4e3d65aeb0a5c3edefb2faceef29803d19d6d1",
+      "expected_task_count": 11,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-01",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day07-B.md",
+      "valid": true,
+      "sha256": "56089f0bf344b9f08553f91d45f0cb99d1c1594fecd9b67cff4673bad0b37ed7",
+      "expected_task_count": 11,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-02",
+      "member": "A",
+      "path": "Beta Test/daily-scrum/Day07-A.md",
+      "valid": true,
+      "sha256": "5d8f8b342e7958ec105a97fcea11ee1c0ce72d32f363df6fff604956c9df1b62",
+      "expected_task_count": 11,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-12-02",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day08-B.md",
+      "valid": false,
+      "sha256": "e29bbf221fdf587191ebaf93bbda5d6bcd545a0c217a6f80012548ef38f9c4d7",
+      "expected_task_count": 11,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2026-12-03",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day09-B.md",
+      "valid": false,
+      "sha256": "9a576fcfa8c6ed0c785a5c590da416b6b4dc70b7906698d0012100e2c5eab87e",
+      "expected_task_count": 11,
+      "present": true,
+      "parsed": true,
+      "submitted_task_count": 1,
+      "format_repairs": [
+        "FORMAT_MARKDOWN_TABLE"
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2026-12-04",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day10-B.md",
+      "valid": false,
+      "sha256": "4318f1dd1ede24f93ab62573bbc61896e5a3f7cd23d612c6a055529a43c1f17f",
+      "expected_task_count": 11,
       "present": true,
       "parsed": true,
       "submitted_task_count": 1,
@@ -731,107 +1098,139 @@
     {
       "id": "SW-06",
       "owner": "B",
-      "name": "Day06（11-30）接通云端分析开关，验证用户授权、失败提示和调用统计，按同一批语料复测推送",
+      "name": "Day07（12-01）接通云端分析开关，验证用户授权、失败提示和调用统计，按同一批语料复测推送",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-06",
       "owner": "A",
-      "name": "Day06（11-30）对比金属试样与非金属壳的拾音、联网、重量和温升，确定成品用料",
+      "name": "Day07（12-01）对比金属试样与非金属壳的拾音、联网、重量和温升，确定成品用料",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-06",
       "owner": "C",
-      "name": "Day06（11-30）核对本地与云端数据去向、保留和删除操作，开始 Here 与手机备忘录的配对测试",
+      "name": "Day07（12-01）核对本地与云端数据去向、保留和删除操作，开始 Here 与手机备忘录的配对测试",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "SW-07",
       "owner": "B",
-      "name": "Day07（12-01）实现并联调降雨、温变和久坐提醒，验证录音期间仍可显示，启动接电 24 小时测试",
+      "name": "Day08（12-02）实现并联调降雨、温变和久坐提醒，验证录音期间仍可显示，启动接电 24 小时测试",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-07",
       "owner": "A",
-      "name": "Day07（12-01）完成成品外壳粘合、按钮和磁吸修订，准备固定与供电耐久测试",
+      "name": "Day08（12-02）完成成品外壳粘合、按钮和磁吸修订，准备固定与供电耐久测试",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-07",
       "owner": "C",
-      "name": "Day07（12-01）逐项复核环境提醒的触发、重复抑制和取消，记录实况或注明模拟数据",
+      "name": "Day08（12-02）逐项复核环境提醒的触发、重复抑制和取消，记录实况或注明模拟数据",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "SW-08",
       "owner": "B",
-      "name": "Day08（12-02）核对 24 小时连续录音、缺段和重启记录，修复 UI 显示、掉线恢复中的阻塞",
+      "name": "Day09（12-03）核对 24 小时连续录音、缺段和重启记录，修复 UI 显示、掉线恢复中的阻塞",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-08",
       "owner": "A",
-      "name": "Day08（12-02）核对每个按键、装拆和磁吸耐久，记录实机电池运行时间及新旧壳测量对比",
+      "name": "Day09（12-03）核对每个按键、装拆和磁吸耐久，记录实机电池运行时间及新旧壳测量对比",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-08",
       "owner": "C",
-      "name": "Day08（12-02）安排新用户无提示复测，完成 Here 与手机备忘录对照，复核改版 UI",
+      "name": "Day09（12-03）安排新用户无提示复测，完成 Here 与手机备忘录对照，复核改版 UI",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "SW-09",
       "owner": "B",
-      "name": "Day09（12-03）对修订版回归录音、双模式推送、异常恢复和三类生活提醒，修复关键缺陷",
+      "name": "Day10（12-04）对修订版回归录音、双模式推送、异常恢复和三类生活提醒，修复关键缺陷",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-09",
       "owner": "A",
-      "name": "Day09（12-03）复测最终装配与携带，确认开关、拾音、USB 及磁铁固定，整理图纸和物料成本",
+      "name": "Day10（12-04）复测最终装配与携带，确认开关、拾音、USB 及磁铁固定，整理图纸和物料成本",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-09",
       "owner": "C",
-      "name": "Day09（12-03）汇总正确提取、误推、速度、耗电和云端费用样本，核对看板真实曲线",
+      "name": "Day10（12-04）汇总正确提取、误推、速度、耗电和云端费用样本，核对看板真实曲线",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "SW-10",
       "owner": "B",
-      "name": "Day10（12-04）用现场随机语句完成录音到背屏显示的验收，发布可试用版本及复现步骤",
+      "name": "Day11（12-07）用现场随机语句完成录音到背屏显示的验收，发布可试用版本及复现步骤",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-10",
       "owner": "A",
-      "name": "Day10（12-04）交付实物、装配图和耐久记录，演示安装、携带与录音开关操作",
+      "name": "Day11（12-07）交付实物、装配图和耐久记录，演示安装、携带与录音开关操作",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-10",
       "owner": "C",
-      "name": "Day10（12-04）完成端到端验收与缺陷清单，核对日报、燃尽图和对应证据",
+      "name": "Day11（12-07）完成端到端验收与缺陷清单，核对日报、燃尽图和对应证据",
       "initial_hours": 3,
       "added_day": 0
+    },
+    {
+      "id": "SW-11",
+      "owner": "B",
+      "name": "Day06（11-30）课程学习与计划讨论",
+      "initial_hours": 3,
+      "added_day": 6,
+      "scope_reason": "课程安排：11/30 为课程学习与计划讨论；原 Day06 起各项任务顺延一天（见执行口径）。"
+    },
+    {
+      "id": "HW-11",
+      "owner": "A",
+      "name": "Day06（11-30）课程学习与计划讨论",
+      "initial_hours": 3,
+      "added_day": 6,
+      "scope_reason": "课程安排：11/30 为课程学习与计划讨论；原 Day06 起各项任务顺延一天（见执行口径）。"
+    },
+    {
+      "id": "UX-11",
+      "owner": "C",
+      "name": "Day06（11-30）课程学习与计划讨论",
+      "initial_hours": 3,
+      "added_day": 6,
+      "scope_reason": "课程安排：11/30 为课程学习与计划讨论；原 Day06 起各项任务顺延一天（见执行口径）。"
+    },
+    {
+      "id": "HW-12",
+      "owner": "A",
+      "name": "重新设计核心客户与使用场景，具体内容于 Beta review 公布",
+      "initial_hours": 3,
+      "added_day": 8,
+      "scope_reason": "12/02 新增客户与场景重新设计工作，负责人确认初估3h；Day08为计划日历编号。"
     }
   ],
   "report_format": "concise",
@@ -1039,11 +1438,27 @@
           "excluded_tasks": [],
           "exclusion_reason": "",
           "filename_repairs": []
+        },
+        "B": {
+          "day": 5,
+          "member": "B",
+          "path": "Beta Test/daily-scrum/Day05-B.md",
+          "date": "2026-11-27",
+          "present": true,
+          "sha256": "975e31fc9ef4b568571d6871e8c1420003bcf68a88cbbdde1c726f208be366fb",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
         }
       },
       "active_days": {
         "A": 3,
-        "B": 4,
+        "B": 5,
         "C": 1
       },
       "reference_day": 1,
@@ -1072,7 +1487,7 @@
       },
       "active_days": {
         "A": 4,
-        "B": 4,
+        "B": 5,
         "C": 1
       },
       "reference_day": 1,
@@ -1101,7 +1516,7 @@
       },
       "active_days": {
         "A": 5,
-        "B": 4,
+        "B": 5,
         "C": 1
       },
       "reference_day": 1,
@@ -1110,61 +1525,194 @@
     {
       "day": 8,
       "date": "2026-11-30",
-      "entries": {},
-      "active_days": {
-        "A": 5,
-        "B": 4,
-        "C": 1
+      "entries": {
+        "A": {
+          "day": 6,
+          "member": "A",
+          "path": "Beta Test/daily-scrum/Day06-A.md",
+          "date": "2026-11-30",
+          "present": true,
+          "sha256": "5ef60f1bd292458b57beca580fba4b9fe732ef2be0ab1935f4bab1845fe40e92",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 6,
+          "member": "B",
+          "path": "Beta Test/daily-scrum/Day06-B.md",
+          "date": "2026-11-30",
+          "present": true,
+          "sha256": "e3b2e4845ded1204f5de848c2976eda0c740d5a447127a453d6d1f45e0e4b905",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "C": {
+          "day": 6,
+          "member": "C",
+          "path": "Beta Test/daily-scrum/Day06-C.md",
+          "date": "2026-11-30",
+          "present": true,
+          "sha256": "a26af28ad29fa56bcf41a0632b4e3d65aeb0a5c3edefb2faceef29803d19d6d1",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 6,
+        "B": 6,
+        "C": 6
+      },
+      "reference_day": 2,
       "rejected_members": []
     },
     {
       "day": 9,
       "date": "2026-12-01",
-      "entries": {},
-      "active_days": {
-        "A": 5,
-        "B": 4,
-        "C": 1
+      "entries": {
+        "B": {
+          "day": 7,
+          "member": "B",
+          "path": "Beta Test/daily-scrum/Day07-B.md",
+          "date": "2026-12-01",
+          "present": true,
+          "sha256": "56089f0bf344b9f08553f91d45f0cb99d1c1594fecd9b67cff4673bad0b37ed7",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 6,
+        "B": 7,
+        "C": 6
+      },
+      "reference_day": 2,
       "rejected_members": []
     },
     {
       "day": 10,
       "date": "2026-12-02",
-      "entries": {},
-      "active_days": {
-        "A": 5,
-        "B": 4,
-        "C": 1
+      "entries": {
+        "A": {
+          "day": 7,
+          "member": "A",
+          "path": "Beta Test/daily-scrum/Day07-A.md",
+          "date": "2026-12-02",
+          "present": true,
+          "sha256": "5d8f8b342e7958ec105a97fcea11ee1c0ce72d32f363df6fff604956c9df1b62",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        },
+        "B": {
+          "day": 8,
+          "member": "B",
+          "path": "Beta Test/daily-scrum/Day08-B.md",
+          "date": "2026-12-02",
+          "present": true,
+          "sha256": "e29bbf221fdf587191ebaf93bbda5d6bcd545a0c217a6f80012548ef38f9c4d7",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 7,
+        "B": 8,
+        "C": 6
+      },
+      "reference_day": 2,
       "rejected_members": []
     },
     {
       "day": 11,
       "date": "2026-12-03",
-      "entries": {},
-      "active_days": {
-        "A": 5,
-        "B": 4,
-        "C": 1
+      "entries": {
+        "B": {
+          "day": 9,
+          "member": "B",
+          "path": "Beta Test/daily-scrum/Day09-B.md",
+          "date": "2026-12-03",
+          "present": true,
+          "sha256": "9a576fcfa8c6ed0c785a5c590da416b6b4dc70b7906698d0012100e2c5eab87e",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 7,
+        "B": 9,
+        "C": 6
+      },
+      "reference_day": 2,
       "rejected_members": []
     },
     {
       "day": 12,
       "date": "2026-12-04",
-      "entries": {},
-      "active_days": {
-        "A": 5,
-        "B": 4,
-        "C": 1
+      "entries": {
+        "B": {
+          "day": 10,
+          "member": "B",
+          "path": "Beta Test/daily-scrum/Day10-B.md",
+          "date": "2026-12-04",
+          "present": true,
+          "sha256": "4318f1dd1ede24f93ab62573bbc61896e5a3f7cd23d612c6a055529a43c1f17f",
+          "valid": false,
+          "expected_task_count": 0,
+          "submitted_task_count": 1,
+          "remaining_task_count": 0,
+          "spent_task_count": 0,
+          "excluded_tasks": [],
+          "exclusion_reason": "",
+          "filename_repairs": []
+        }
       },
-      "reference_day": 1,
+      "active_days": {
+        "A": 7,
+        "B": 10,
+        "C": 6
+      },
+      "reference_day": 2,
       "rejected_members": []
     },
     {
@@ -1172,11 +1720,11 @@
       "date": "2026-12-05",
       "entries": {},
       "active_days": {
-        "A": 5,
-        "B": 4,
-        "C": 1
+        "A": 7,
+        "B": 10,
+        "C": 6
       },
-      "reference_day": 1,
+      "reference_day": 2,
       "rejected_members": []
     },
     {
@@ -1184,30 +1732,31 @@
       "date": "2026-12-06",
       "entries": {},
       "active_days": {
-        "A": 5,
-        "B": 4,
-        "C": 1
+        "A": 7,
+        "B": 10,
+        "C": 6
       },
-      "reference_day": 1,
+      "reference_day": 2,
       "rejected_members": []
     }
   ],
   "submission_progress": {
     "required_days": 10,
-    "complete_days": 1,
+    "complete_days": 2,
     "complete_dates": [
-      "2026-11-23"
+      "2026-11-23",
+      "2026-11-30"
     ],
     "member_days": {
-      "A": 5,
-      "B": 4,
-      "C": 1
+      "A": 7,
+      "B": 10,
+      "C": 2
     },
     "deadline": "2026-12-06",
     "deadline_reached": false,
     "status": "in_progress"
   },
-  "plan_sha256": "690ebd13b90324652674b50c86938bd74956b1849ea9aa20e6e0d40dfb3599f9",
+  "plan_sha256": "1d37c8cef63aa87c6a6b97c98e127408506dc9caaa55b3d2e993210cf5edd121",
   "display_series": [
     {
       "day": 0,
@@ -2205,9 +2754,9 @@
       "day": 5,
       "date": "2026-11-27",
       "ideal_remaining": 81.0,
-      "remaining_hours": 71.0,
-      "reported_spent_hours": 24.0,
-      "reported_daily_spent": 3.0,
+      "remaining_hours": 70.0,
+      "reported_spent_hours": 25.0,
+      "reported_daily_spent": 4.0,
       "status": "unverified",
       "remaining_quality": "estimated",
       "spent_quality": "partial",
@@ -2218,12 +2767,6 @@
         "SW-02",
         "SW-03",
         "SW-04",
-        "SW-05",
-        "SW-06",
-        "SW-07",
-        "SW-08",
-        "SW-09",
-        "SW-10",
         "UX-01",
         "UX-02",
         "UX-03",
@@ -2235,7 +2778,7 @@
         "UX-09",
         "UX-10"
       ],
-      "observed_remaining_tasks": 8,
+      "observed_remaining_tasks": 14,
       "eligible_tasks": 30,
       "remaining_sources": [
         {
@@ -2338,45 +2881,45 @@
         },
         {
           "id": "SW-05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "Beta Test/sprint-plan.md",
-          "carried": true
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-B.md",
+          "carried": false
         },
         {
           "id": "SW-06",
           "hours": 3,
           "observed_day": null,
           "path": "Beta Test/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "SW-07",
           "hours": 3,
           "observed_day": null,
           "path": "Beta Test/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "SW-08",
           "hours": 3,
           "observed_day": null,
           "path": "Beta Test/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "SW-09",
           "hours": 3,
           "observed_day": null,
           "path": "Beta Test/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "SW-10",
           "hours": 3,
           "observed_day": null,
           "path": "Beta Test/sprint-plan.md",
-          "carried": true
+          "carried": false
         },
         {
           "id": "UX-01",
@@ -2450,7 +2993,6 @@
         }
       ],
       "excluded_members": [
-        "B",
         "C"
       ]
     },
@@ -2458,8 +3000,8 @@
       "day": 6,
       "date": "2026-11-28",
       "ideal_remaining": 81.0,
-      "remaining_hours": 69.0,
-      "reported_spent_hours": 26.0,
+      "remaining_hours": 68.0,
+      "reported_spent_hours": 27.0,
       "reported_daily_spent": 2.0,
       "status": "unverified",
       "remaining_quality": "estimated",
@@ -2591,9 +3133,9 @@
         },
         {
           "id": "SW-05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "Beta Test/sprint-plan.md",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-B.md",
           "carried": true
         },
         {
@@ -2711,8 +3253,8 @@
       "day": 7,
       "date": "2026-11-29",
       "ideal_remaining": 81.0,
-      "remaining_hours": 68.0,
-      "reported_spent_hours": 29.0,
+      "remaining_hours": 67.0,
+      "reported_spent_hours": 30.0,
       "reported_daily_spent": 3.0,
       "status": "unverified",
       "remaining_quality": "estimated",
@@ -2844,9 +3386,9 @@
         },
         {
           "id": "SW-05",
-          "hours": 3,
-          "observed_day": null,
-          "path": "Beta Test/sprint-plan.md",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-B.md",
           "carried": true
         },
         {
@@ -2963,82 +3505,1378 @@
     {
       "day": 8,
       "date": "2026-11-30",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 30,
-      "remaining_sources": [],
+      "ideal_remaining": 72.0,
+      "remaining_hours": 67.0,
+      "reported_spent_hours": 39.0,
+      "reported_daily_spent": 9.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "HW-01",
+        "HW-02",
+        "HW-03",
+        "SW-01",
+        "SW-02",
+        "SW-03",
+        "SW-04",
+        "SW-05",
+        "UX-01"
+      ],
+      "observed_remaining_tasks": 24,
+      "eligible_tasks": 33,
+      "remaining_sources": [
+        {
+          "id": "HW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-03",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-A.md",
+          "carried": false
+        },
+        {
+          "id": "SW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-03",
+          "hours": 1.0,
+          "observed_day": 3,
+          "path": "Beta Test/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-04",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "Beta Test/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-05",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-B.md",
+          "carried": false
+        },
+        {
+          "id": "UX-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-C.md",
+          "carried": true
+        },
+        {
+          "id": "UX-02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "UX-03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "UX-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "UX-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "UX-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "UX-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "UX-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "UX-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "UX-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "UX-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-C.md",
+          "carried": false
+        }
+      ],
       "excluded_members": []
     },
     {
       "day": 9,
       "date": "2026-12-01",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 30,
-      "remaining_sources": [],
-      "excluded_members": []
+      "ideal_remaining": 72.0,
+      "remaining_hours": 65.0,
+      "reported_spent_hours": 42.0,
+      "reported_daily_spent": 3.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "HW-01",
+        "HW-02",
+        "HW-03",
+        "HW-04",
+        "HW-05",
+        "HW-06",
+        "HW-07",
+        "HW-08",
+        "HW-09",
+        "HW-10",
+        "HW-11",
+        "SW-01",
+        "SW-02",
+        "SW-03",
+        "SW-04",
+        "SW-05",
+        "SW-11",
+        "UX-01",
+        "UX-02",
+        "UX-03",
+        "UX-04",
+        "UX-05",
+        "UX-06",
+        "UX-07",
+        "UX-08",
+        "UX-09",
+        "UX-10",
+        "UX-11"
+      ],
+      "observed_remaining_tasks": 5,
+      "eligible_tasks": 33,
+      "remaining_sources": [
+        {
+          "id": "HW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-03",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-A.md",
+          "carried": true
+        },
+        {
+          "id": "SW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-03",
+          "hours": 1.0,
+          "observed_day": 3,
+          "path": "Beta Test/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-04",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "Beta Test/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-05",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-06",
+          "hours": 1.0,
+          "observed_day": 7,
+          "path": "Beta Test/daily-scrum/Day07-B.md",
+          "carried": false
+        },
+        {
+          "id": "SW-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "UX-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-C.md",
+          "carried": true
+        },
+        {
+          "id": "UX-02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-C.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "A",
+        "C"
+      ]
     },
     {
       "day": 10,
       "date": "2026-12-02",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 30,
-      "remaining_sources": [],
-      "excluded_members": []
+      "ideal_remaining": 72.0,
+      "remaining_hours": 62.0,
+      "reported_spent_hours": 45.0,
+      "reported_daily_spent": 3.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "HW-01",
+        "HW-02",
+        "HW-03",
+        "HW-11",
+        "SW-01",
+        "SW-02",
+        "SW-03",
+        "SW-04",
+        "SW-05",
+        "SW-06",
+        "SW-11",
+        "UX-01",
+        "UX-02",
+        "UX-03",
+        "UX-04",
+        "UX-05",
+        "UX-06",
+        "UX-07",
+        "UX-08",
+        "UX-09",
+        "UX-10",
+        "UX-11"
+      ],
+      "observed_remaining_tasks": 11,
+      "eligible_tasks": 33,
+      "remaining_sources": [
+        {
+          "id": "HW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-03",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "HW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-A.md",
+          "carried": true
+        },
+        {
+          "id": "SW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-03",
+          "hours": 1.0,
+          "observed_day": 3,
+          "path": "Beta Test/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-04",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "Beta Test/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-05",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-06",
+          "hours": 1.0,
+          "observed_day": 7,
+          "path": "Beta Test/daily-scrum/Day07-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-07",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "Beta Test/daily-scrum/Day08-B.md",
+          "carried": false
+        },
+        {
+          "id": "SW-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "UX-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-C.md",
+          "carried": true
+        },
+        {
+          "id": "UX-02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-C.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "C"
+      ]
     },
     {
       "day": 11,
       "date": "2026-12-03",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 30,
-      "remaining_sources": [],
-      "excluded_members": []
+      "ideal_remaining": 72.0,
+      "remaining_hours": 59.0,
+      "reported_spent_hours": 48.0,
+      "reported_daily_spent": 3.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "HW-01",
+        "HW-02",
+        "HW-03",
+        "HW-04",
+        "HW-05",
+        "HW-06",
+        "HW-07",
+        "HW-08",
+        "HW-09",
+        "HW-10",
+        "HW-11",
+        "SW-01",
+        "SW-02",
+        "SW-03",
+        "SW-04",
+        "SW-05",
+        "SW-06",
+        "SW-07",
+        "SW-11",
+        "UX-01",
+        "UX-02",
+        "UX-03",
+        "UX-04",
+        "UX-05",
+        "UX-06",
+        "UX-07",
+        "UX-08",
+        "UX-09",
+        "UX-10",
+        "UX-11"
+      ],
+      "observed_remaining_tasks": 3,
+      "eligible_tasks": 33,
+      "remaining_sources": [
+        {
+          "id": "HW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-03",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-A.md",
+          "carried": true
+        },
+        {
+          "id": "SW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-03",
+          "hours": 1.0,
+          "observed_day": 3,
+          "path": "Beta Test/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-04",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "Beta Test/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-05",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-06",
+          "hours": 1.0,
+          "observed_day": 7,
+          "path": "Beta Test/daily-scrum/Day07-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-07",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "Beta Test/daily-scrum/Day08-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-08",
+          "hours": 0.0,
+          "observed_day": 9,
+          "path": "Beta Test/daily-scrum/Day09-B.md",
+          "carried": false
+        },
+        {
+          "id": "SW-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "UX-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-C.md",
+          "carried": true
+        },
+        {
+          "id": "UX-02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-C.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "A",
+        "C"
+      ]
     },
     {
       "day": 12,
       "date": "2026-12-04",
-      "ideal_remaining": null,
-      "remaining_hours": null,
-      "reported_spent_hours": null,
-      "reported_daily_spent": null,
-      "status": "future",
-      "remaining_quality": "future",
-      "spent_quality": "future",
-      "carried_tasks": [],
-      "observed_remaining_tasks": 0,
-      "eligible_tasks": 30,
-      "remaining_sources": [],
-      "excluded_members": []
+      "ideal_remaining": 72.0,
+      "remaining_hours": 56.0,
+      "reported_spent_hours": 51.0,
+      "reported_daily_spent": 3.0,
+      "status": "unverified",
+      "remaining_quality": "estimated",
+      "spent_quality": "partial",
+      "carried_tasks": [
+        "HW-01",
+        "HW-02",
+        "HW-03",
+        "HW-04",
+        "HW-05",
+        "HW-06",
+        "HW-07",
+        "HW-08",
+        "HW-09",
+        "HW-10",
+        "HW-11",
+        "SW-01",
+        "SW-02",
+        "SW-03",
+        "SW-04",
+        "SW-05",
+        "SW-06",
+        "SW-07",
+        "SW-08",
+        "SW-11",
+        "UX-01",
+        "UX-02",
+        "UX-03",
+        "UX-04",
+        "UX-05",
+        "UX-06",
+        "UX-07",
+        "UX-08",
+        "UX-09",
+        "UX-10",
+        "UX-11"
+      ],
+      "observed_remaining_tasks": 2,
+      "eligible_tasks": 33,
+      "remaining_sources": [
+        {
+          "id": "HW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-03",
+          "hours": 0.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-A.md",
+          "carried": true
+        },
+        {
+          "id": "HW-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "HW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-A.md",
+          "carried": true
+        },
+        {
+          "id": "SW-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-02",
+          "hours": 0.0,
+          "observed_day": 2,
+          "path": "Beta Test/daily-scrum/Day02-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-03",
+          "hours": 1.0,
+          "observed_day": 3,
+          "path": "Beta Test/daily-scrum/Day03-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-04",
+          "hours": 1.0,
+          "observed_day": 4,
+          "path": "Beta Test/daily-scrum/Day04-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-05",
+          "hours": 2.0,
+          "observed_day": 5,
+          "path": "Beta Test/daily-scrum/Day05-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-06",
+          "hours": 1.0,
+          "observed_day": 7,
+          "path": "Beta Test/daily-scrum/Day07-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-07",
+          "hours": 0.0,
+          "observed_day": 8,
+          "path": "Beta Test/daily-scrum/Day08-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-08",
+          "hours": 0.0,
+          "observed_day": 9,
+          "path": "Beta Test/daily-scrum/Day09-B.md",
+          "carried": true
+        },
+        {
+          "id": "SW-09",
+          "hours": 0.0,
+          "observed_day": 10,
+          "path": "Beta Test/daily-scrum/Day10-B.md",
+          "carried": false
+        },
+        {
+          "id": "SW-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": false
+        },
+        {
+          "id": "SW-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-B.md",
+          "carried": true
+        },
+        {
+          "id": "UX-01",
+          "hours": 0.0,
+          "observed_day": 1,
+          "path": "Beta Test/daily-scrum/Day01-C.md",
+          "carried": true
+        },
+        {
+          "id": "UX-02",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-03",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-04",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-05",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-06",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-07",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-08",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-09",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-10",
+          "hours": 3,
+          "observed_day": null,
+          "path": "Beta Test/sprint-plan.md",
+          "carried": true
+        },
+        {
+          "id": "UX-11",
+          "hours": 0.0,
+          "observed_day": 6,
+          "path": "Beta Test/daily-scrum/Day06-C.md",
+          "carried": true
+        }
+      ],
+      "excluded_members": [
+        "A",
+        "C"
+      ]
     },
     {
       "day": 13,
@@ -3052,7 +4890,7 @@
       "spent_quality": "future",
       "carried_tasks": [],
       "observed_remaining_tasks": 0,
-      "eligible_tasks": 30,
+      "eligible_tasks": 33,
       "remaining_sources": [],
       "excluded_members": []
     },
@@ -3068,7 +4906,7 @@
       "spent_quality": "future",
       "carried_tasks": [],
       "observed_remaining_tasks": 0,
-      "eligible_tasks": 30,
+      "eligible_tasks": 33,
       "remaining_sources": [],
       "excluded_members": []
     }
@@ -3203,6 +5041,22 @@
       "parsed": true
     },
     {
+      "day": 5,
+      "date": "2026-11-27",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day05-B.md",
+      "present": true,
+      "sha256": "975e31fc9ef4b568571d6871e8c1420003bcf68a88cbbdde1c726f208be366fb",
+      "valid": true,
+      "expected_task_count": 10,
+      "submitted_task_count": 1,
+      "remaining_task_count": 10,
+      "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
       "day": 4,
       "date": "2026-11-28",
       "member": "A",
@@ -3230,6 +5084,134 @@
       "submitted_task_count": 1,
       "remaining_task_count": 10,
       "spent_task_count": 10,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "A",
+      "path": "Beta Test/daily-scrum/Day06-A.md",
+      "present": true,
+      "sha256": "5ef60f1bd292458b57beca580fba4b9fe732ef2be0ab1935f4bab1845fe40e92",
+      "valid": false,
+      "expected_task_count": 11,
+      "submitted_task_count": 1,
+      "remaining_task_count": 11,
+      "spent_task_count": 11,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day06-B.md",
+      "present": true,
+      "sha256": "e3b2e4845ded1204f5de848c2976eda0c740d5a447127a453d6d1f45e0e4b905",
+      "valid": true,
+      "expected_task_count": 11,
+      "submitted_task_count": 1,
+      "remaining_task_count": 11,
+      "spent_task_count": 11,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "member": "C",
+      "path": "Beta Test/daily-scrum/Day06-C.md",
+      "present": true,
+      "sha256": "a26af28ad29fa56bcf41a0632b4e3d65aeb0a5c3edefb2faceef29803d19d6d1",
+      "valid": false,
+      "expected_task_count": 11,
+      "submitted_task_count": 1,
+      "remaining_task_count": 11,
+      "spent_task_count": 11,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 7,
+      "date": "2026-12-01",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day07-B.md",
+      "present": true,
+      "sha256": "56089f0bf344b9f08553f91d45f0cb99d1c1594fecd9b67cff4673bad0b37ed7",
+      "valid": true,
+      "expected_task_count": 11,
+      "submitted_task_count": 1,
+      "remaining_task_count": 11,
+      "spent_task_count": 11,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 7,
+      "date": "2026-12-02",
+      "member": "A",
+      "path": "Beta Test/daily-scrum/Day07-A.md",
+      "present": true,
+      "sha256": "5d8f8b342e7958ec105a97fcea11ee1c0ce72d32f363df6fff604956c9df1b62",
+      "valid": true,
+      "expected_task_count": 11,
+      "submitted_task_count": 1,
+      "remaining_task_count": 11,
+      "spent_task_count": 11,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 8,
+      "date": "2026-12-02",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day08-B.md",
+      "present": true,
+      "sha256": "e29bbf221fdf587191ebaf93bbda5d6bcd545a0c217a6f80012548ef38f9c4d7",
+      "valid": false,
+      "expected_task_count": 11,
+      "submitted_task_count": 1,
+      "remaining_task_count": 11,
+      "spent_task_count": 11,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 9,
+      "date": "2026-12-03",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day09-B.md",
+      "present": true,
+      "sha256": "9a576fcfa8c6ed0c785a5c590da416b6b4dc70b7906698d0012100e2c5eab87e",
+      "valid": false,
+      "expected_task_count": 11,
+      "submitted_task_count": 1,
+      "remaining_task_count": 11,
+      "spent_task_count": 11,
+      "excluded_tasks": [],
+      "exclusion_reason": "",
+      "parsed": true
+    },
+    {
+      "day": 10,
+      "date": "2026-12-04",
+      "member": "B",
+      "path": "Beta Test/daily-scrum/Day10-B.md",
+      "present": true,
+      "sha256": "4318f1dd1ede24f93ab62573bbc61896e5a3f7cd23d612c6a055529a43c1f17f",
+      "valid": false,
+      "expected_task_count": 11,
+      "submitted_task_count": 1,
+      "remaining_task_count": 11,
+      "spent_task_count": 11,
       "excluded_tasks": [],
       "exclusion_reason": "",
       "parsed": true
@@ -3344,111 +5326,143 @@
     {
       "id": "SW-06",
       "owner": "B",
-      "name": "Day06（11-30）接通云端分析开关，验证用户授权、失败提示和调用统计，按同一批语料复测推送",
+      "name": "Day07（12-01）接通云端分析开关，验证用户授权、失败提示和调用统计，按同一批语料复测推送",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-06",
       "owner": "A",
-      "name": "Day06（11-30）对比金属试样与非金属壳的拾音、联网、重量和温升，确定成品用料",
+      "name": "Day07（12-01）对比金属试样与非金属壳的拾音、联网、重量和温升，确定成品用料",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-06",
       "owner": "C",
-      "name": "Day06（11-30）核对本地与云端数据去向、保留和删除操作，开始 Here 与手机备忘录的配对测试",
+      "name": "Day07（12-01）核对本地与云端数据去向、保留和删除操作，开始 Here 与手机备忘录的配对测试",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "SW-07",
       "owner": "B",
-      "name": "Day07（12-01）实现并联调降雨、温变和久坐提醒，验证录音期间仍可显示，启动接电 24 小时测试",
+      "name": "Day08（12-02）实现并联调降雨、温变和久坐提醒，验证录音期间仍可显示，启动接电 24 小时测试",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-07",
       "owner": "A",
-      "name": "Day07（12-01）完成成品外壳粘合、按钮和磁吸修订，准备固定与供电耐久测试",
+      "name": "Day08（12-02）完成成品外壳粘合、按钮和磁吸修订，准备固定与供电耐久测试",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-07",
       "owner": "C",
-      "name": "Day07（12-01）逐项复核环境提醒的触发、重复抑制和取消，记录实况或注明模拟数据",
+      "name": "Day08（12-02）逐项复核环境提醒的触发、重复抑制和取消，记录实况或注明模拟数据",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "SW-08",
       "owner": "B",
-      "name": "Day08（12-02）核对 24 小时连续录音、缺段和重启记录，修复 UI 显示、掉线恢复中的阻塞",
+      "name": "Day09（12-03）核对 24 小时连续录音、缺段和重启记录，修复 UI 显示、掉线恢复中的阻塞",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-08",
       "owner": "A",
-      "name": "Day08（12-02）核对每个按键、装拆和磁吸耐久，记录实机电池运行时间及新旧壳测量对比",
+      "name": "Day09（12-03）核对每个按键、装拆和磁吸耐久，记录实机电池运行时间及新旧壳测量对比",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-08",
       "owner": "C",
-      "name": "Day08（12-02）安排新用户无提示复测，完成 Here 与手机备忘录对照，复核改版 UI",
+      "name": "Day09（12-03）安排新用户无提示复测，完成 Here 与手机备忘录对照，复核改版 UI",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "SW-09",
       "owner": "B",
-      "name": "Day09（12-03）对修订版回归录音、双模式推送、异常恢复和三类生活提醒，修复关键缺陷",
+      "name": "Day10（12-04）对修订版回归录音、双模式推送、异常恢复和三类生活提醒，修复关键缺陷",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-09",
       "owner": "A",
-      "name": "Day09（12-03）复测最终装配与携带，确认开关、拾音、USB 及磁铁固定，整理图纸和物料成本",
+      "name": "Day10（12-04）复测最终装配与携带，确认开关、拾音、USB 及磁铁固定，整理图纸和物料成本",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-09",
       "owner": "C",
-      "name": "Day09（12-03）汇总正确提取、误推、速度、耗电和云端费用样本，核对看板真实曲线",
+      "name": "Day10（12-04）汇总正确提取、误推、速度、耗电和云端费用样本，核对看板真实曲线",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "SW-10",
       "owner": "B",
-      "name": "Day10（12-04）用现场随机语句完成录音到背屏显示的验收，发布可试用版本及复现步骤",
+      "name": "Day11（12-07）用现场随机语句完成录音到背屏显示的验收，发布可试用版本及复现步骤",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "HW-10",
       "owner": "A",
-      "name": "Day10（12-04）交付实物、装配图和耐久记录，演示安装、携带与录音开关操作",
+      "name": "Day11（12-07）交付实物、装配图和耐久记录，演示安装、携带与录音开关操作",
       "initial_hours": 3,
       "added_day": 0
     },
     {
       "id": "UX-10",
       "owner": "C",
-      "name": "Day10（12-04）完成端到端验收与缺陷清单，核对日报、燃尽图和对应证据",
+      "name": "Day11（12-07）完成端到端验收与缺陷清单，核对日报、燃尽图和对应证据",
       "initial_hours": 3,
       "added_day": 0
+    },
+    {
+      "id": "SW-11",
+      "owner": "B",
+      "name": "Day06（11-30）课程学习与计划讨论",
+      "initial_hours": 3,
+      "added_day": 6,
+      "scope_reason": "课程安排：11/30 为课程学习与计划讨论；原 Day06 起各项任务顺延一天（见执行口径）。"
+    },
+    {
+      "id": "HW-11",
+      "owner": "A",
+      "name": "Day06（11-30）课程学习与计划讨论",
+      "initial_hours": 3,
+      "added_day": 6,
+      "scope_reason": "课程安排：11/30 为课程学习与计划讨论；原 Day06 起各项任务顺延一天（见执行口径）。"
+    },
+    {
+      "id": "UX-11",
+      "owner": "C",
+      "name": "Day06（11-30）课程学习与计划讨论",
+      "initial_hours": 3,
+      "added_day": 6,
+      "scope_reason": "课程安排：11/30 为课程学习与计划讨论；原 Day06 起各项任务顺延一天（见执行口径）。"
+    },
+    {
+      "id": "HW-12",
+      "owner": "A",
+      "name": "重新设计核心客户与使用场景，具体内容于 Beta review 公布",
+      "initial_hours": 3,
+      "added_day": 8,
+      "scope_reason": "12/02 新增客户与场景重新设计工作，负责人确认初估3h；Day08为计划日历编号。"
     }
   ],
   "display_plan_verified": true,
   "display_notes": [],
-  "fetched_at_utc": "2026-11-29T12:20:40.966886+00:00",
-  "generated_at_utc": "2026-11-29T12:21:42.215705+00:00"
+  "fetched_at_utc": "2026-12-04T02:41:13.544931+00:00",
+  "generated_at_utc": "2026-12-04T02:42:04.197517+00:00"
 }
